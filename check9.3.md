@@ -104,10 +104,10 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
 12.   [*ddl.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ddl.sgml)    [**5.数据定义**](http://postgres.cn/docs/9.3/ddl.html)    共3201行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 13.   [*dml.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dml.sgml)    [**6.数据操作**](http://postgres.cn/docs/9.3/dml.html)    共255行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 14.   [*queries.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/queries.sgml)    [**7.查询**](http://postgres.cn/docs/9.3/queries.html)    共2094行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -128,7 +128,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 20.   [*typeconv.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/typeconv.sgml)    [**10.类型转换**](http://postgres.cn/docs/9.3/typeconv.html)    共1004行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 21.   [*indices.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/indices.sgml)    [**11.索引**](http://postgres.cn/docs/9.3/indexes.html)    共1198行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
