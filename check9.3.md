@@ -110,7 +110,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 14.   [*queries.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/queries.sgml)    [**7.查询**](http://postgres.cn/docs/9.3/queries.html)    共2094行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 15.   [*datatype.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/datatype.sgml)    [**8.数据类型**](http://postgres.cn/docs/9.3/datatype.html)    共4666行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -131,7 +131,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 21.   [*indices.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/indices.sgml)    [**11.索引**](http://postgres.cn/docs/9.3/indexes.html)    共1198行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 22.   [*textsearch.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/textsearch.sgml)    [**12.全文检索**](http://postgres.cn/docs/9.3/textsearch.html)    共3668行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
