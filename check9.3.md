@@ -38,6 +38,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 4. 预定校对作业时，注意sgml文件的大小（行数），不建议一次预定太多，希望量力而行。   
 5. 预定了某个sgml文件并不代表别人不会同时修改这个文件，所以如果克隆了git仓库到本地，仍然要注意及时从远程仓库同步更新。   
 6. 如果某个sgml文件的校对工作进展缓慢，或某个已校对的sgml文件仍有翻译问题，可以对正在校对或已经校对过的sgml文件进行再次校对。   
+7. 有任何问题可以发行Issues，或到翻译QQ群:309292849进行讨论。
 
 
 ## 校对步骤 ##
@@ -134,13 +135,13 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 22.   [*textsearch.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/textsearch.sgml)    [**12.全文检索**](http://postgres.cn/docs/9.3/textsearch.html)    共3668行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
 
 23.   [*mvcc.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/mvcc.sgml)    [**13.并发控制**](http://postgres.cn/docs/9.3/mvcc.html)    共1558行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 24.   [*perform.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/perform.sgml)    [**14.性能提升技巧**](http://postgres.cn/docs/9.3/performance-tips.html)    共1576行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
 
     ### III. Server Administration ###
 
