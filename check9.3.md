@@ -115,8 +115,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 15.   [*datatype.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/datatype.sgml)    [**8.数据类型**](http://postgres.cn/docs/9.3/datatype.html)    共4666行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-16.   [*array.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/array.sgml)    [**8.15.Arrays**](http://postgres.cn/docs/9.3/arrays.html)    共723行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+16.   [*array.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/array.sgml)    [**8.15.Arrays**](http://postgres.cn/docs/9.3/arrays.html)    共723行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@liuyuanyuan    校对完成By:
 
 17.   [*rowtypes.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/rowtypes.sgml)    [**8.16.复合类型**](http://postgres.cn/docs/9.3/rowtypes.html)    共330行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
