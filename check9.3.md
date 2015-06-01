@@ -134,13 +134,13 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 21.   [*indices.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/indices.sgml)    [**11.索引**](http://postgres.cn/docs/9.3/indexes.html)    共1198行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
-22.   [*textsearch.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/textsearch.sgml)    [**12.全文检索**](http://postgres.cn/docs/9.3/textsearch.html)    共3668行   **待校对**    
+22.   [*textsearch.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/textsearch.sgml)    [**12.全文检索**](http://postgres.cn/docs/9.3/textsearch.html)    共3668行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
 
 23.   [*mvcc.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/mvcc.sgml)    [**13.并发控制**](http://postgres.cn/docs/9.3/mvcc.html)    共1558行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-24.   [*perform.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/perform.sgml)    [**14.性能提升技巧**](http://postgres.cn/docs/9.3/performance-tips.html)    共1576行   **待校对**    
+24.   [*perform.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/perform.sgml)    [**14.性能提升技巧**](http://postgres.cn/docs/9.3/performance-tips.html)    共1576行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
 
     ### III. Server Administration ###
