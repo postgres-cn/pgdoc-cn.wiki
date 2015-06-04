@@ -104,13 +104,13 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 11.   [*syntax.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/syntax.sgml)    [**4.SQL语法**](http://postgres.cn/docs/9.3/sql-syntax.html)    共2508行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-12.   [*ddl.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ddl.sgml)    [**5.数据定义**](http://postgres.cn/docs/9.3/ddl.html)    共3201行   **待校对**    
+12.   [*ddl.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ddl.sgml)    [**5.数据定义**](http://postgres.cn/docs/9.3/ddl.html)    共3201行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
-13.   [*dml.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dml.sgml)    [**6.数据操作**](http://postgres.cn/docs/9.3/dml.html)    共255行   **待校对**    
+13.   [*dml.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dml.sgml)    [**6.数据操作**](http://postgres.cn/docs/9.3/dml.html)    共255行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
-14.   [*queries.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/queries.sgml)    [**7.查询**](http://postgres.cn/docs/9.3/queries.html)    共2094行   **待校对**    
+14.   [*queries.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/queries.sgml)    [**7.查询**](http://postgres.cn/docs/9.3/queries.html)    共2094行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 15.   [*datatype.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/datatype.sgml)    [**8.数据类型**](http://postgres.cn/docs/9.3/datatype.html)    共4666行   **待校对**    
@@ -128,17 +128,17 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 19.   [*func.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/func.sgml)    [**9.函数和操作符**](http://postgres.cn/docs/9.3/functions.html)    共16370行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-20.   [*typeconv.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/typeconv.sgml)    [**10.类型转换**](http://postgres.cn/docs/9.3/typeconv.html)    共1004行   **待校对**    
+20.   [*typeconv.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/typeconv.sgml)    [**10.类型转换**](http://postgres.cn/docs/9.3/typeconv.html)    共1004行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
-21.   [*indices.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/indices.sgml)    [**11.索引**](http://postgres.cn/docs/9.3/indexes.html)    共1198行   **待校对**    
+21.   [*indices.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/indices.sgml)    [**11.索引**](http://postgres.cn/docs/9.3/indexes.html)    共1198行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@jiangling581    校对完成By:
 
 22.   [*textsearch.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/textsearch.sgml)    [**12.全文检索**](http://postgres.cn/docs/9.3/textsearch.html)    共3668行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
 
-23.   [*mvcc.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/mvcc.sgml)    [**13.并发控制**](http://postgres.cn/docs/9.3/mvcc.html)    共1558行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+23.   [*mvcc.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/mvcc.sgml)    [**13.并发控制**](http://postgres.cn/docs/9.3/mvcc.html)    共1558行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
 
 24.   [*perform.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/perform.sgml)    [**14.性能提升技巧**](http://postgres.cn/docs/9.3/performance-tips.html)    共1576行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
@@ -825,35 +825,35 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 246.   [*catalogs.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/catalogs.sgml)    [**47.系统表**](http://postgres.cn/docs/9.3/catalogs.html)    共9261行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-247.   [*protocol.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/protocol.sgml)    [**48.前/后端协议**](http://postgres.cn/docs/9.3/protocol.html)    共5001行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+247.   [*protocol.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/protocol.sgml)    [**48.前/后端协议**](http://postgres.cn/docs/9.3/protocol.html)    共5001行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
 248.   [*sources.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/sources.sgml)    [**49.PostgreSQL 编码约定**](http://postgres.cn/docs/9.3/source.html)    共838行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-249.   [*nls.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/nls.sgml)    [**50.本地语言支持**](http://postgres.cn/docs/9.3/nls.html)    共539行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+249.   [*nls.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/nls.sgml)    [**50.本地语言支持**](http://postgres.cn/docs/9.3/nls.html)    共539行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-250.   [*plhandler.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/plhandler.sgml)    [**51.书写一个过程语言处理器**](http://postgres.cn/docs/9.3/plhandler.html)    共242行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+250.   [*plhandler.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/plhandler.sgml)    [**51.书写一个过程语言处理器**](http://postgres.cn/docs/9.3/plhandler.html)    共242行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
 251.   [*fdwhandler.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/fdwhandler.sgml)    [**52.写一个外数据包**](http://postgres.cn/docs/9.3/fdwhandler.html)    共955行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-252.   [*geqo.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/geqo.sgml)    [**53.基因查询优化器**](http://postgres.cn/docs/9.3/geqo.html)    共360行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+252.   [*geqo.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/geqo.sgml)    [**53.基因查询优化器**](http://postgres.cn/docs/9.3/geqo.html)    共360行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-253.   [*indexam.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/indexam.sgml)    [**54.索引访问方法接口定义**](http://postgres.cn/docs/9.3/indexam.html)    共1141行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+253.   [*indexam.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/indexam.sgml)    [**54.索引访问方法接口定义**](http://postgres.cn/docs/9.3/indexam.html)    共1141行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-254.   [*gist.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/gist.sgml)    [**55.1.介绍**](http://postgres.cn/docs/9.3/gist-intro.html)    共762行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+254.   [*gist.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/gist.sgml)    [**55.1.介绍**](http://postgres.cn/docs/9.3/gist-intro.html)    共762行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-255.   [*spgist.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/spgist.sgml)    [**56.SP-GiST索引**](http://postgres.cn/docs/9.3/spgist.html)    共751行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+255.   [*spgist.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/spgist.sgml)    [**56.SP-GiST索引**](http://postgres.cn/docs/9.3/spgist.html)    共751行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-256.   [*gin.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/gin.sgml)    [**57.GIN索引**](http://postgres.cn/docs/9.3/gin.html)    共527行   **待校对**    
-翻译By:@ChenHuajun    校对预定By:@待认领    校对完成By:
+256.   [*gin.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/gin.sgml)    [**57.GIN索引**](http://postgres.cn/docs/9.3/gin.html)    共527行   **完成**    
+翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
 257.   [*storage.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/storage.sgml)    [**58.数据库物理存储**](http://postgres.cn/docs/9.3/storage.html)    共886行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
