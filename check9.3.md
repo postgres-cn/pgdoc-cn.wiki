@@ -819,8 +819,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 
     ### VII. Internals ###
 
-245.   [*arch-dev.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/arch-dev.sgml)    [**46.PostgreSQL内部概述**](http://postgres.cn/docs/9.3/overview.html)    共555行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+245.   [*arch-dev.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/arch-dev.sgml)    [**46.PostgreSQL内部概述**](http://postgres.cn/docs/9.3/overview.html)    共555行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:
 
 246.   [*catalogs.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/catalogs.sgml)    [**47.系统表**](http://postgres.cn/docs/9.3/catalogs.html)    共9261行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
