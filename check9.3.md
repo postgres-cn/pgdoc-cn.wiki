@@ -855,8 +855,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 256.   [*gin.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/gin.sgml)    [**57.GIN索引**](http://postgres.cn/docs/9.3/gin.html)    共527行   **完成**    
 翻译By:@ChenHuajun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-257.   [*storage.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/storage.sgml)    [**58.数据库物理存储**](http://postgres.cn/docs/9.3/storage.html)    共886行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+257.   [*storage.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/storage.sgml)    [**58.数据库物理存储**](http://postgres.cn/docs/9.3/storage.html)    共886行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:
 
 258.   [*bki.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/bki.sgml)    [**59.BKI后端接口**](http://postgres.cn/docs/9.3/bki.html)    共357行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
