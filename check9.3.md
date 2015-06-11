@@ -145,7 +145,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 
     ### III. Server Administration ###
 
-25.   [*installation.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/installation.sgml)    [**15.源码安装**](http://postgres.cn/docs/9.3/install-short.html)    共2973行   **完成**    
+25.   [*installation.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/installation.sgml)    [**15.源码安装**](http://postgres.cn/docs/9.3/installation.html)    共2973行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@CuiK    校对完成By:@CuiK
 
 26.   [*install-windows.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/install-windows.sgml)    [**16.Windows下用源代码安装**](http://postgres.cn/docs/9.3/install-windows.html)    共611行   **待校对**    
