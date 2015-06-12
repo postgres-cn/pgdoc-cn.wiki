@@ -148,8 +148,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 25.   [*installation.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/installation.sgml)    [**15.源码安装**](http://postgres.cn/docs/9.3/installation.html)    共2973行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@CuiK    校对完成By:@CuiK
 
-26.   [*install-windows.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/install-windows.sgml)    [**16.Windows下用源代码安装**](http://postgres.cn/docs/9.3/install-windows.html)    共611行   **待校对**    
-翻译By:北极之北    校对预定By:@待认领    校对完成By:
+26.   [*install-windows.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/install-windows.sgml)    [**16.Windows下用源代码安装**](http://postgres.cn/docs/9.3/install-windows.html)    共611行   **校对中**    
+翻译By:北极之北    校对预定By:@CuiK    校对完成By:
 
 27.   [*runtime.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/runtime.sgml)    [**17.服务器设置和操作**](http://postgres.cn/docs/9.3/runtime.html)    共2290行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
