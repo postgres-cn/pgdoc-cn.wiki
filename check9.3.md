@@ -858,11 +858,11 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 257.   [*storage.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/storage.sgml)    [**58.数据库物理存储**](http://postgres.cn/docs/9.3/storage.html)    共886行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:@ldming
 
-258.   [*bki.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/bki.sgml)    [**59.BKI后端接口**](http://postgres.cn/docs/9.3/bki.html)    共357行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:
+258.   [*bki.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/bki.sgml)    [**59.BKI后端接口**](http://postgres.cn/docs/9.3/bki.html)    共357行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:@ldming
 
-259.   [*planstats.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/planstats.sgml)    [**60.规划器如何使用统计信息**](http://postgres.cn/docs/9.3/planner-stats-details.html)    共451行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:
+259.   [*planstats.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/planstats.sgml)    [**60.规划器如何使用统计信息**](http://postgres.cn/docs/9.3/planner-stats-details.html)    共451行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:@ldming
 
     ### VIII. Appendixes ###
 
