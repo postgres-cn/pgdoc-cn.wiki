@@ -172,11 +172,11 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 33.   [*maintenance.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/maintenance.sgml)    [**23.日常数据库维护工作**](http://postgres.cn/docs/9.3/maintenance.html)    共883行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-34.   [*backup.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/backup.sgml)    [**24.备份与恢复**](http://postgres.cn/docs/9.3/backup.html)    共1426行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+34.   [*backup.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/backup.sgml)    [**24.备份与恢复**](http://postgres.cn/docs/9.3/backup.html)    共1426行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:
 
-35.   [*high-availability.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/high-availability.sgml)    [**25.高可用性与负载均衡，复制**](http://postgres.cn/docs/9.3/high-availability.html)    共2197行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+35.   [*high-availability.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/high-availability.sgml)    [**25.高可用性与负载均衡，复制**](http://postgres.cn/docs/9.3/high-availability.html)    共2197行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:
 
 36.   [*recovery-config.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/recovery-config.sgml)    [**26.恢复配置**](http://postgres.cn/docs/9.3/recovery-config.html)    共361行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@hayleeliu    校对完成By:
