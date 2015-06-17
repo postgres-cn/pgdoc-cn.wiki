@@ -980,8 +980,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 297.   [*ltree.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ltree.sgml)    [**F.21.ltree**](http://postgres.cn/docs/9.3/ltree.html)    共679行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-298.   [*pageinspect.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pageinspect.sgml)    [**F.22.pageinspect**](http://postgres.cn/docs/9.3/pageinspect.html)    共223行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+298.   [*pageinspect.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pageinspect.sgml)    [**F.22.pageinspect**](http://postgres.cn/docs/9.3/pageinspect.html)    共223行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
 299.   [*passwordcheck.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/passwordcheck.sgml)    [**F.23.passwordcheck**](http://postgres.cn/docs/9.3/passwordcheck.html)    共62行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
