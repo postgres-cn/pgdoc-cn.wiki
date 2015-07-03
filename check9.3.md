@@ -1,7 +1,7 @@
 # PostgreSQL 9.3.1 中文手册的翻译校对（志愿者募集中） #
 
 ## 为什么要进行校对 ##
-目前PG的中文手册虽然已经接近翻译完成，但校对工作严重滞后，文档中有很多地方的翻译还不太理想。所以我们希望能有更多人志愿者参与校对工作，进一步完善PG中文手册。
+目前PG的中文手册已经翻译完成，但校对工作严重滞后，文档中有很多地方的翻译还不太理想。所以我们希望能有更多人志愿者参与校对工作，进一步完善PG中文手册。
 
 ## PG手册的构成 ##
 PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成，PG中文手册在翻译时将原始sgml文件中需要翻译的tag用注释包起来，然后再拷贝一份进行翻译。比如下面这个sgml的片段：
@@ -38,7 +38,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 4. 预定校对作业时，注意sgml文件的大小（行数），不建议一次预定太多，希望量力而行。   
 5. 预定了某个sgml文件并不代表别人不会同时修改这个文件，所以如果克隆了git仓库到本地，仍然要注意及时从远程仓库同步更新。   
 6. 如果某个sgml文件的校对工作进展缓慢，或某个已校对的sgml文件仍有翻译问题，可以对正在校对或已经校对过的sgml文件进行再次校对。   
-7. 有任何问题可以发行Issues，或到翻译QQ群:309292849进行讨论。
+7. 有任何问题可以发行Issues，或到翻译QQ群:309292849进行讨论。    
+8. 希望尽量加入翻译QQ群:309292849，便于相关事宜的通知和讨论。
 
 
 ## 校对步骤 ##
@@ -51,7 +52,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
    对照英文原文检查译文。可以点开下面对应sgml文件的链接，对照sgml中被注释的英文原文进行检查(发现问题可以在线修改)；也可以点开下面的章节标题在线浏览翻译后的html，对照[PG官网英文手册](http://www.postgresql.org/docs/9.3/static/index.html)或sgml中被注释的英文原文进行检查。如果釆用后一种方法，请务必在校对完成后再确认一下sgml文件中的所有章节都已经检查过了。
 3. 问题纠正   
    如果发现问题直接修改sgml文件，修改完成后发送pull request请求。对暂时不太好处理的问题可以[发行issues](https://github.com/postgres-cn/pgdoc-cn/issues/new)报告。    
-   修改sgml文件可以在线修改,也可以离线修改后再通过git push推送修改请求。在线修改点开下面对应sgml文件的链接即可。至于离线修改的方法请自行百度github的用法。对大sgml文件的校对修改可能花费几天甚至几十天，推荐釆用离线方式，或者先在自已的github克隆仓库上每天进行零散的在线修改并保存，然后一次性或分几次发行pull request把修改推送到主库。
+   修改sgml文件可以在线修改,也可以离线修改后再通过git push推送修改请求。在线修改点开下面对应sgml文件的链接即可。至于离线修改的方法请自行百度github的用法。对大sgml文件的校对修改，github在线修改的响应比较慢，建议釆用离线方式。
    参考:   
    - [PostgreSQL9.3中文手册的在线纠错](http://blog.chinaunix.net/uid-20726500-id-5056303.html)
    - [校对修改的例子(oid2name.sgml)](https://github.com/postgres-cn/pgdoc-cn/commit/facd6d07278534418d28e0cfccc763c7f2cc0afe)
@@ -294,7 +295,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 71.   [*ref/alter_event_trigger.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_event_trigger.sgml)    [**ALTER EVENT TRIGGER**](http://postgres.cn/docs/9.3/sql-altereventtrigger.html)    共105行   **待校对**    
 翻译By:forone    校对预定By:@待认领    校对完成By:
 
-72.   [*ref/alter_foreign_data_wrapper.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_foreign_data_wrapper.sgml)    [**ALTER FOREIGN DATA WRAPPER**](http://postgres.cn/docs/9.3/sql-alterforeigndatawrapper.html)    共186行   **翻译中**    
+72.   [*ref/alter_foreign_data_wrapper.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_foreign_data_wrapper.sgml)    [**ALTER FOREIGN DATA WRAPPER**](http://postgres.cn/docs/9.3/sql-alterforeigndatawrapper.html)    共186行   **待校对**    
 翻译By:aven    校对预定By:@待认领    校对完成By:
 
 73.   [*ref/alter_foreign_table.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_foreign_table.sgml)    [**ALTER FOREIGN TABLE**](http://postgres.cn/docs/9.3/sql-alterforeigntable.html)    共371行   **完成**    
@@ -441,8 +442,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 120.   [*ref/create_index.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_index.sgml)    [**CREATE INDEX**](http://postgres.cn/docs/9.3/sql-createindex.html)    共650行   **待校对**    
 翻译By:held    校对预定By:@待认领    校对完成By:
 
-121.   [*ref/create_language.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_language.sgml)    [**CREATE LANGUAGE**](http://postgres.cn/docs/9.3/sql-createlanguage.html)    共332行   **翻译中**    
-翻译By:    校对预定By:@待认领    校对完成By:
+121.   [*ref/create_language.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_language.sgml)    [**CREATE LANGUAGE**](http://postgres.cn/docs/9.3/sql-createlanguage.html)    共332行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 122.   [*ref/create_materialized_view.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_materialized_view.sgml)    [**CREATE MATERIALIZED VIEW**](http://postgres.cn/docs/9.3/sql-creatematerializedview.html)    共151行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -456,8 +457,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 125.   [*ref/create_opfamily.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_opfamily.sgml)    [**CREATE OPERATOR FAMILY**](http://postgres.cn/docs/9.3/sql-createopfamily.html)    共118行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-126.   [*ref/create_role.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_role.sgml)    [**CREATE ROLE**](http://postgres.cn/docs/9.3/sql-createrole.html)    共484行   **翻译中**    
-翻译By:soueer    校对预定By:@待认领    校对完成By:
+126.   [*ref/create_role.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_role.sgml)    [**CREATE ROLE**](http://postgres.cn/docs/9.3/sql-createrole.html)    共484行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 127.   [*ref/create_rule.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_rule.sgml)    [**CREATE RULE**](http://postgres.cn/docs/9.3/sql-createrule.html)    共297行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -743,8 +744,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 220.   [*ref/values.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/values.sgml)    [**VALUES**](http://postgres.cn/docs/9.3/sql-values.html)    共247行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:媛媛    校对完成By:媛媛
 
-221.   [*ref/clusterdb.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/clusterdb.sgml)    [**clusterdb**](http://postgres.cn/docs/9.3/app-clusterdb.html)    共332行   **翻译中**    
-翻译By:aven    校对预定By:@待认领    校对完成By:
+221.   [*ref/clusterdb.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/clusterdb.sgml)    [**clusterdb**](http://postgres.cn/docs/9.3/app-clusterdb.html)    共332行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 222.   [*ref/createdb.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/createdb.sgml)    [**createdb**](http://postgres.cn/docs/9.3/app-createdb.html)    共384行   **待校对**    
 翻译By:dai    校对预定By:@待认领    校对完成By:
@@ -779,8 +780,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 232.   [*ref/pg_dumpall.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_dumpall.sgml)    [**pg_dumpall**](http://postgres.cn/docs/9.3/app-pg-dumpall.html)    共623行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-233.   [*ref/pg_isready.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_isready.sgml)    [**pg_isready**](http://postgres.cn/docs/9.3/app-pg-isready.html)    共213行   **翻译中**    
-翻译By:aven    校对预定By:@待认领    校对完成By:
+233.   [*ref/pg_isready.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_isready.sgml)    [**pg_isready**](http://postgres.cn/docs/9.3/app-pg-isready.html)    共213行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 234.   [*ref/pg_receivexlog.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_receivexlog.sgml)    [**pg_receivexlog**](http://postgres.cn/docs/9.3/app-pgreceivexlog.html)    共312行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -788,8 +789,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 235.   [*ref/pg_restore.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_restore.sgml)    [**pg_restore**](http://postgres.cn/docs/9.3/app-pgrestore.html)    共878行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-236.   [*ref/psql-ref.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/psql-ref.sgml)    [**psql**](http://postgres.cn/docs/9.3/app-psql.html)    共3751行   **翻译中**    
-翻译By:swida    校对预定By:@待认领    校对完成By:
+236.   [*ref/psql-ref.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/psql-ref.sgml)    [**psql**](http://postgres.cn/docs/9.3/app-psql.html)    共3751行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 237.   [*ref/reindexdb.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/reindexdb.sgml)    [**reindexdb**](http://postgres.cn/docs/9.3/app-reindexdb.html)    共375行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -1046,20 +1047,20 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 319.   [*oid2name.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/oid2name.sgml)    [**oid2name**](http://postgres.cn/docs/9.3/oid2name.html)    共332行   **完成**    
 翻译By:zhangjun    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-320.   [*pgbench.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgbench.sgml)    [**pgbench**](http://postgres.cn/docs/9.3/pgbench.html)    共954行   **翻译中**    
-翻译By:aven    校对预定By:@待认领    校对完成By:
+320.   [*pgbench.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgbench.sgml)    [**pgbench**](http://postgres.cn/docs/9.3/pgbench.html)    共954行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 321.   [*vacuumlo.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/vacuumlo.sgml)    [**vacuumlo**](http://postgres.cn/docs/9.3/vacuumlo.html)    共193行   **待校对**    
 翻译By:aven    校对预定By:@待认领    校对完成By:
 
-322.   [*pgarchivecleanup.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgarchivecleanup.sgml)    [**pg_archivecleanup**](http://postgres.cn/docs/9.3/pgarchivecleanup.html)    共211行   **翻译中**    
-翻译By:aven    校对预定By:@待认领    校对完成By:
+322.   [*pgarchivecleanup.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgarchivecleanup.sgml)    [**pg_archivecleanup**](http://postgres.cn/docs/9.3/pgarchivecleanup.html)    共211行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-323.   [*pgstandby.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgstandby.sgml)    [**pg_standby**](http://postgres.cn/docs/9.3/pgstandby.html)    共394行   **翻译中**    
-翻译By:aven    校对预定By:@待认领    校对完成By:
+323.   [*pgstandby.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgstandby.sgml)    [**pg_standby**](http://postgres.cn/docs/9.3/pgstandby.html)    共394行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-324.   [*pgtestfsync.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgtestfsync.sgml)    [**pg_test_fsync**](http://postgres.cn/docs/9.3/pgtestfsync.html)    共121行   **翻译中**    
-翻译By:aven    校对预定By:@待认领    校对完成By:
+324.   [*pgtestfsync.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgtestfsync.sgml)    [**pg_test_fsync**](http://postgres.cn/docs/9.3/pgtestfsync.html)    共121行   **待校对**    
+翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 325.   [*pgtesttiming.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgtesttiming.sgml)    [**pg_test_timing**](http://postgres.cn/docs/9.3/pgtesttiming.html)    共308行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
