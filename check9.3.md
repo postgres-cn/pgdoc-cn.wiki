@@ -301,8 +301,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 73.   [*ref/alter_foreign_table.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_foreign_table.sgml)    [**ALTER FOREIGN TABLE**](http://postgres.cn/docs/9.3/sql-alterforeigntable.html)    共371行   **完成**    
 翻译By:山东王瑜    校对预定By:媛媛    校对完成By:媛媛
 
-74.   [*ref/alter_function.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_function.sgml)    [**ALTER FUNCTION**](http://postgres.cn/docs/9.3/sql-alterfunction.html)    共330行   **待校对**    
-翻译By:doudou586    校对预定By:@待认领    校对完成By:
+74.   [*ref/alter_function.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_function.sgml)    [**ALTER FUNCTION**](http://postgres.cn/docs/9.3/sql-alterfunction.html)    共330行   **完成**    
+翻译By:doudou586    校对预定By:韩悦悦   校对完成By:韩悦悦
 
 75.   [*ref/alter_group.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_group.sgml)    [**ALTER GROUP**](http://postgres.cn/docs/9.3/sql-altergroup.html)    共128行   **完成**    
 翻译By:doudou586    校对预定By:阿弟    校对完成By:阿弟
