@@ -259,7 +259,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 61.   [*bgworker.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/bgworker.sgml)    [**45.后台工作进程**](http://postgres.cn/docs/9.3/bgworker.html)    共138行   **待校对**    
-翻译By:motes    校对预定By:@待认领    校对完成By:
+翻译By:motes    校对预定By:@韩悦悦    校对完成By:韩悦悦
 
     ### VI. Reference ###
 
