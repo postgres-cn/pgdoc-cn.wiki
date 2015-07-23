@@ -1068,8 +1068,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 326.   [*pgupgrade.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pgupgrade.sgml)    [**pg_upgrade**](http://postgres.cn/docs/9.3/pgupgrade.html)    共663行   **校对中**    
 翻译By:doom.zhou    校对预定By:@xifanlou    校对完成By:@xifanlou    
 
-327.   [*pg_xlogdump.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pg_xlogdump.sgml)    [**pg_xlogdump**](http://postgres.cn/docs/9.3/pgxlogdump.html)    共205行   **待校对**    
-翻译By:doom.zhou    校对预定By:@待认领    校对完成By:
+327.   [*pg_xlogdump.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/pg_xlogdump.sgml)    [**pg_xlogdump**](http://postgres.cn/docs/9.3/pgxlogdump.html)    共205行   **完成**    
+翻译By:doom.zhou    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
 328.   [*external-projects.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/external-projects.sgml)    [**H.外部项目**](http://postgres.cn/docs/9.3/external-projects.html)    共242行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
