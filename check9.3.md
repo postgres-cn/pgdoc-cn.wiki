@@ -188,8 +188,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 38.   [*diskusage.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/diskusage.sgml)    [**28.监控磁盘使用情况**](http://postgres.cn/docs/9.3/diskusage.html)    共144行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-39.   [*wal.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/wal.sgml)    [**29.可靠性和预写式日志**](http://postgres.cn/docs/9.3/wal.html)    共766行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:
+39.   [*wal.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/wal.sgml)    [**29.可靠性和预写式日志**](http://postgres.cn/docs/9.3/wal.html)    共766行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@ldming    校对完成By:@ldming
 
 40.   [*regress.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/regress.sgml)    [**30.回归测试**](http://postgres.cn/docs/9.3/regress.html)    共605行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
