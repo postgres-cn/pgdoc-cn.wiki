@@ -1014,8 +1014,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 308.   [*seg.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/seg.sgml)    [**F.32.seg**](http://postgres.cn/docs/9.3/seg.html)    共397行   **待校对**    
 翻译By:as6575810    校对预定By:@待认领    校对完成By:
 
-309.   [*sepgsql.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/sepgsql.sgml)    [**F.33.sepgsql**](http://postgres.cn/docs/9.3/sepgsql.html)    共789行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+309.   [*sepgsql.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/sepgsql.sgml)    [**F.33.sepgsql**](http://postgres.cn/docs/9.3/sepgsql.html)    共789行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
 310.   [*contrib-spi.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/contrib-spi.sgml)    [**F.34.spi**](http://postgres.cn/docs/9.3/contrib-spi.html)    共230行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
