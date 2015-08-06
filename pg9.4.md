@@ -1,179 +1,212 @@
-# PostgreSQL 9.4.4 和 9.3.1的sgml变更对比
+# PostgreSQL9.4中文手册的翻译
+
+PostgreSQL9.3中文手册目前处于校对阶段，于此9.3并行，PostgreSQL9.4的翻译工作也开始展开。
+本页面对PostgreSQL9.4中文手册翻译的步骤和注意事项进行说明。
+
+## 9.3翻译项目管理上的约定
+1.  9.4的翻译文档(sgml)以git分支的形式存在，分支名为"9.4",相对应的master分支对应的是9.3。   
+   https://github.com/postgres-cn/pgdoc-cn/tree/9.4
+2.  9.4的分支从master分支，也就是翻译好的9.3文档，拷贝过来。
+3.  9.4的翻译过程如下（由于是只翻译9.4和9.3的差异部分，所以过程更复杂）   
+   3.1 使用工具对比英文版9.3.1和英文版9.4.4中某个要翻译的sgml，看看做了哪些修改    
+   3.2 使用工具对比9.4分支(因为还没有翻译，所以内容就是中文版9.3.1)和英文版9.4.4的同名sgml,找到3.1中的各个差异点，并把9.4.4英文版中的修改内容合并到9.4分支。
+   3.3 合并过程中遵照9.3翻译时的约定，即对需要翻译的部分，英文仍然以注释的形式拿过来，中文部分则需要调整或追加翻译。    
+   可以参考这个翻译好的alter_tablespace.sgml的例子:
+   https://github.com/postgres-cn/pgdoc-cn/pull/31/files
+
+注)对比工具常用的有bcompare，WinMerge和Notepad++的compare插件等。
+   
+4.  翻译中的9.4版手册可以通过以下URL查看，在9.4翻译完成之前，实际上大部分还是9.3的内容。   
+  http://postgres.cn/docs/9.4
+5.  由于校对9.3上的sgml可能会发生修改，这些修改由管理员不定期的合并到9.4中。
+6.  将来等9.4翻译完成后，可以考虑将9.4手册变为master分支，9.3的手册改到9.3分支。9.3上未校对完的部分在9.4上继续校对。
+
+## 翻译步骤
+### 1.登录github
+如果还没有github账号，先注册一个，然后登录。
+
+### 2.翻译预定
+点击本页面右上角的Edit按按钮编辑下面的[作业分工及进度]，在要预定的sgml文件的"翻译者"那一列填上自己的github的用户名，。 同时把sgml文件的的状态从"待翻译"改成”翻译中“ 。 预定时优先预定9.4新增的和9.3已经校对完成的sgml，其次是"待校对"的sgml。
+
+### 3.翻译sgml并提交
+由于9.4的翻译工作面临很多不得不小心处理的问题，不推荐在Github上进行在线翻译，修改量很少可以立即完成的sgml文件可以例外。
+1. 通过git从原始库的9.4分支取sgml
+2. 修改sgml并保存
+3. 通过git将修改push到你的github仓库的9.4分支
+4. 从你的github仓库的9.4分支发pull request到原始库的9.4分支
+具体操作步骤可参考下面。
+http://blog.chinaunix.net/uid-20726500-id-5150100.html
+
+### 4.状态更新
+翻译完成后在[作业分工及进度]中的更新校对状态。把sgml文件的"9.4.4翻译状态"列中的状态从"翻译中"改成”完成“。
+
+
+## 作业分工及进度
+9.4状态:待翻译，翻译中，完成
 
 ```
-
-LANG	ADD	MOD	DEL	A&M	BLK	CMT	NBNC	STATE	BASELINE FILE	TARGET FILE
-XML	2	2	0	4	0	0	4	MOD	advanced.sgml	advanced.sgml
-XML	13	0	0	13	3	0	10	MOD	array.sgml	array.sgml
-XML	3	0	3	3	0	0	3	MOD	auth-delay.sgml	auth-delay.sgml
-XML	54	25	24	79	2	0	77	MOD	auto-explain.sgml	auto-explain.sgml
-XML	40	11	9	51	3	0	48	MOD	backup.sgml	backup.sgml
-XML	94	12	0	106	7	0	99	MOD	bgworker.sgml	bgworker.sgml
-XML	350	55	131	405	34	0	371	MOD	catalogs.sgml	catalogs.sgml
-XML	5	0	0	5	0	0	5	MOD	citext.sgml	citext.sgml
-XML	94	44	190	138	4	0	134	MOD	client-auth.sgml	client-auth.sgml
-XML	959	449	166	1408	63	0	1345	MOD	config.sgml	config.sgml
-XML	3	4	0	7	0	0	7	MOD	contrib.sgml	contrib.sgml
-XML	111	33	57	144	15	0	129	MOD	datatype.sgml	datatype.sgml
-XML	5	15	0	20	0	0	20	MOD	datetime.sgml	datetime.sgml
-XML	2	5	4	7	0	0	7	MOD	ddl.sgml	ddl.sgml
-XML	16	21	14	37	0	0	37	MOD	dfunc.sgml	dfunc.sgml
-XML	0	13	0	13	0	0	13	MOD	diskusage.sgml	diskusage.sgml
-XML	1	17	8	18	0	0	18	MOD	docguide.sgml	docguide.sgml
-XML	5	6	14	11	0	0	11	MOD	ecpg.sgml	ecpg.sgml
-XML	0	2	0	2	0	0	2	MOD	event-trigger.sgml	event-trigger.sgml
-XML	28	10	0	38	2	0	36	MOD	extend.sgml	extend.sgml
-XML	4	23	0	27	0	0	27	MOD	fdwhandler.sgml	fdwhandler.sgml
-XML	15	3	0	18	2	0	16	MOD	file-fdw.sgml	file-fdw.sgml
-XML	11	0	0	11	1	0	10	MOD	filelist.sgml	filelist.sgml
-XML	1398	219	97	1617	76	0	1541	MOD	func.sgml	func.sgml
-XML	0	0	24	0	0	0	0	MOD	geqo.sgml	geqo.sgml
-XML	400	8	0	408	7	0	401	MOD	gin.sgml	gin.sgml
-XML	178	0	0	178	5	0	173	MOD	gist.sgml	gist.sgml
-XML	86	13	0	99	2	0	97	MOD	high-availability.sgml	high-availability.sgml
-XML	0	1	0	1	0	0	1	MOD	hstore.sgml	hstore.sgml
-XML	0	3	0	3	0	0	3	MOD	indexam.sgml	indexam.sgml
-XML	26	1	0	27	1	0	26	MOD	indices.sgml	indices.sgml
-XML	10	2	0	12	1	0	11	MOD	information_schema.sgml	information_schema.sgml
-XML	11	9	0	20	1	0	19	MOD	install-windows.sgml	install-windows.sgml
-XML	65	42	90	107	2	0	105	MOD	installation.sgml	installation.sgml
-XML	2	1	0	3	0	0	3	MOD	isn.sgml	isn.sgml
-XML	540	0	0	540	47	0	493	NEW		json.sgml
-XML	7	4	0	11	0	0	11	MOD	keywords.sgml	keywords.sgml
-XML	34	48	10	82	3	0	79	MOD	libpq.sgml	libpq.sgml
-XML	94	47	12	141	10	0	131	MOD	lobj.sgml	lobj.sgml
-XML	640	0	0	640	74	0	566	NEW		logicaldecoding.sgml
-XML	90	35	7	125	8	0	117	MOD	maintenance.sgml	maintenance.sgml
-XML	17	2	0	19	1	0	18	MOD	manage-ag.sgml	manage-ag.sgml
-XML	96	27	4	123	5	0	118	MOD	monitoring.sgml	monitoring.sgml
-XML	137	31	1	168	4	0	164	MOD	mvcc.sgml	mvcc.sgml
-XML	0	2	7	2	0	0	2	MOD	nls.sgml	nls.sgml
-XML	22	3	21	25	0	0	25	MOD	pageinspect.sgml	pageinspect.sgml
-XML	0	1	0	1	0	0	1	MOD	passwordcheck.sgml	passwordcheck.sgml
-XML	24	14	1	38	3	0	35	MOD	perform.sgml	perform.sgml
-XML	15	0	4	15	2	0	13	MOD	pg_xlogdump.sgml	pg_xlogdump.sgml
-XML	119	6	4	125	7	0	118	MOD	pgbench.sgml	pgbench.sgml
-XML	33	36	4	69	3	0	66	MOD	pgcrypto.sgml	pgcrypto.sgml
-XML	3	0	3	3	0	0	3	MOD	pgfreespacemap.sgml	pgfreespacemap.sgml
-XML	68	0	0	68	11	0	57	NEW		pgprewarm.sgml
-XML	0	1	1	1	0	0	1	MOD	pgrowlocks.sgml	pgrowlocks.sgml
-XML	76	22	5	98	4	0	94	MOD	pgstatstatements.sgml	pgstatstatements.sgml
-XML	36	8	4	44	5	0	39	MOD	pgstattuple.sgml	pgstattuple.sgml
-XML	11	24	7	35	1	0	34	MOD	pgupgrade.sgml	pgupgrade.sgml
-XML	5	6	0	11	0	0	11	MOD	plhandler.sgml	plhandler.sgml
-XML	113	94	27	207	7	0	200	MOD	plperl.sgml	plperl.sgml
-XML	142	18	1	160	14	0	146	MOD	plpgsql.sgml	plpgsql.sgml
-XML	15	12	1	27	1	0	26	MOD	plpython.sgml	plpython.sgml
-XML	64	10	0	74	10	0	64	MOD	pltcl.sgml	pltcl.sgml
-XML	62	0	0	62	10	0	52	MOD	postgres-fdw.sgml	postgres-fdw.sgml
-XML	2	0	0	2	0	0	2	MOD	postgres.sgml	postgres.sgml
-XML	195	18	1	213	9	0	204	MOD	protocol.sgml	protocol.sgml
-XML	155	19	56	174	13	0	161	MOD	queries.sgml	queries.sgml
-XML	122	25	22	147	4	0	143	MOD	recovery-config.sgml	recovery-config.sgml
-XML	4	2	4	6	1	0	5	MOD	abort.sgml	abort.sgml
-XML	2	0	0	2	0	0	2	MOD	allfiles.sgml	allfiles.sgml
-XML	58	8	4	66	9	0	57	MOD	alter_aggregate.sgml	alter_aggregate.sgml
-XML	11	5	16	16	3	0	13	MOD	alter_extension.sgml	alter_extension.sgml
-XML	6	5	4	11	1	0	10	MOD	alter_foreign_data_wrapper.sgml	alter_foreign_data_wrapper.sgml
-XML	50	0	4	50	5	0	45	MOD	alter_foreign_table.sgml	alter_foreign_table.sgml
-XML	17	0	4	17	1	0	16	MOD	alter_index.sgml	alter_index.sgml
-XML	6	0	4	6	1	0	5	MOD	alter_materialized_view.sgml	alter_materialized_view.sgml
-XML	142	0	0	142	23	0	119	NEW		alter_system.sgml
-XML	87	23	5	110	4	0	106	MOD	alter_table.sgml	alter_table.sgml
-XML	6	2	4	8	3	0	5	MOD	alter_tablespace.sgml	alter_tablespace.sgml
-XML	4	1	4	5	1	0	4	MOD	alter_tsdictionary.sgml	alter_tsdictionary.sgml
-XML	25	3	12	28	1	0	27	MOD	alter_view.sgml	alter_view.sgml
-XML	11	8	16	19	3	0	16	MOD	comment.sgml	comment.sgml
-XML	39	7	4	46	4	0	42	MOD	copy.sgml	copy.sgml
-XML	308	14	4	322	27	0	295	MOD	create_aggregate.sgml	create_aggregate.sgml
-XML	4	0	15	4	1	0	3	MOD	create_cast.sgml	create_cast.sgml
-XML	10	0	4	10	2	0	8	MOD	create_database.sgml	create_database.sgml
-XML	4	4	4	8	1	0	7	MOD	create_foreign_data_wrapper.sgml	create_foreign_data_wrapper.sgml
-XML	4	1	4	5	1	0	4	MOD	create_foreign_table.sgml	create_foreign_table.sgml
-XML	5	9	4	14	1	0	13	MOD	create_function.sgml	create_function.sgml
-XML	4	1	4	5	1	0	4	MOD	create_index.sgml	create_index.sgml
-XML	8	0	4	8	3	0	5	MOD	create_rule.sgml	create_rule.sgml
-XML	4	1	7	5	1	0	4	MOD	create_sequence.sgml	create_sequence.sgml
-XML	56	5	4	61	5	0	56	MOD	create_table.sgml	create_table.sgml
-XML	4	2	12	6	1	0	5	MOD	create_table_as.sgml	create_table_as.sgml
-XML	33	1	4	34	4	0	30	MOD	create_tablespace.sgml	create_tablespace.sgml
-XML	13	18	4	31	2	0	29	MOD	create_trigger.sgml	create_trigger.sgml
-XML	173	8	71	181	16	0	165	MOD	create_view.sgml	create_view.sgml
-XML	17	0	4	17	2	0	15	MOD	createuser.sgml	createuser.sgml
-XML	20	9	10	29	2	0	27	MOD	discard.sgml	discard.sgml
-XML	56	3	4	59	10	0	49	MOD	drop_aggregate.sgml	drop_aggregate.sgml
-XML	15	10	11	25	2	0	23	MOD	explain.sgml	explain.sgml
-XML	6	5	4	11	1	0	10	MOD	grant.sgml	grant.sgml
-XML	16	0	4	16	3	0	13	MOD	initdb.sgml	initdb.sgml
-XML	79	9	4	88	6	0	82	MOD	pg_basebackup.sgml	pg_basebackup.sgml
-XML	4	0	19	4	1	0	3	MOD	pg_config-ref.sgml	pg_config-ref.sgml
-XML	5	1	4	6	1	0	5	MOD	pg_ctl-ref.sgml	pg_ctl-ref.sgml
-XML	16	2	4	18	2	0	16	MOD	pg_dump.sgml	pg_dump.sgml
-XML	15	0	4	15	2	0	13	MOD	pg_dumpall.sgml	pg_dumpall.sgml
-XML	5	2	4	7	1	0	6	MOD	pg_isready.sgml	pg_isready.sgml
-XML	37	9	32	46	3	0	43	MOD	pg_receivexlog.sgml	pg_receivexlog.sgml
-XML	373	0	0	373	44	0	329	NEW		pg_recvlogical.sgml
-XML	5	3	4	8	1	0	7	MOD	pg_resetxlog.sgml	pg_resetxlog.sgml
-XML	20	5	4	25	2	0	23	MOD	pg_restore.sgml	pg_restore.sgml
-XML	8	2	5	10	2	0	8	MOD	postgres-ref.sgml	postgres-ref.sgml
-XML	93	116	33	209	5	0	204	MOD	psql-ref.sgml	psql-ref.sgml
-XML	36	1	4	37	2	0	35	MOD	refresh_materialized_view.sgml	refresh_materialized_view.sgml
-XML	4	2	17	6	1	0	5	MOD	reindex.sgml	reindex.sgml
-XML	4	2	4	6	1	0	5	MOD	rollback.sgml	rollback.sgml
-XML	11	7	16	18	3	0	15	MOD	security_label.sgml	security_label.sgml
-XML	142	34	69	176	18	0	158	MOD	select.sgml	select.sgml
-XML	4	3	7	7	1	0	6	MOD	select_into.sgml	select_into.sgml
-XML	13	3	5	16	2	0	14	MOD	set.sgml	set.sgml
-XML	4	2	6	6	1	0	5	MOD	set_constraints.sgml	set_constraints.sgml
-XML	11	2	12	13	2	0	11	MOD	set_transaction.sgml	set_transaction.sgml
-XML	7	2	4	9	1	0	8	MOD	vacuum.sgml	vacuum.sgml
-XML	24	0	4	24	3	0	21	MOD	vacuumdb.sgml	vacuumdb.sgml
-XML	5	0	3	5	0	0	5	MOD	reference.sgml	reference.sgml
-XML	140	62	41	202	14	0	188	MOD	regress.sgml	regress.sgml
-XML	0	34	0	34	0	0	34	MOD	release-7.4.sgml	release-7.4.sgml
-XML	0	35	0	35	0	0	35	MOD	release-8.0.sgml	release-8.0.sgml
-XML	0	21	0	21	0	0	21	MOD	release-8.1.sgml	release-8.1.sgml
-XML	0	17	0	17	0	0	17	MOD	release-8.2.sgml	release-8.2.sgml
-XML	0	22	0	22	0	0	22	MOD	release-8.3.sgml	release-8.3.sgml
-XML	1106	31	4	1137	180	0	957	MOD	release-8.4.sgml	release-8.4.sgml
-XML	2586	30	4	2616	402	0	2214	MOD	release-9.0.sgml	release-9.0.sgml
-XML	2864	34	4	2898	440	0	2458	MOD	release-9.1.sgml	release-9.1.sgml
-XML	3299	32	4	3331	504	0	2827	MOD	release-9.2.sgml	release-9.2.sgml
-XML	6272	7	0	6279	870	0	5409	MOD	release-9.3.sgml	release-9.3.sgml
-XML	4990	0	0	4990	759	0	4231	NEW		release-9.4.sgml
-XML	0	25	0	25	0	0	25	MOD	release-old.sgml	release-old.sgml
-XML	1	1	3	2	0	0	2	MOD	release.sgml	release.sgml
-XML	12	24	6	36	0	0	36	MOD	rules.sgml	rules.sgml
-XML	82	47	4	129	7	0	122	MOD	runtime.sgml	runtime.sgml
-XML	4	8	0	12	0	0	12	MOD	sepgsql.sgml	sepgsql.sgml
-XML	16	0	0	16	1	0	15	MOD	sources.sgml	sources.sgml
-XML	87	0	0	87	5	0	82	MOD	spgist.sgml	spgist.sgml
-XML	88	1	88	89	44	0	45	MOD	spi.sgml	spi.sgml
-XML	27	0	27	27	0	0	27	MOD	sslinfo.sgml	sslinfo.sgml
-XML	0	1	14	1	0	0	1	MOD	standalone-install.sgml	standalone-install.sgml
-XML	28	5	1	33	5	0	28	MOD	storage.sgml	storage.sgml
-XML	147	29	1	176	12	0	164	MOD	syntax.sgml	syntax.sgml
-XML	42	0	0	42	7	0	35	NEW		test-decoding.sgml
-XML	71	0	0	71	10	0	61	NEW		test-shm-mq.sgml
-XML	19	5	13	24	1	0	23	MOD	textsearch.sgml	textsearch.sgml
-XML	3	11	0	14	0	0	14	MOD	trigger.sgml	trigger.sgml
-XML	78	11	2	89	4	0	85	MOD	typeconv.sgml	typeconv.sgml
-XML	33	0	5	33	3	0	30	MOD	uuid-ossp.sgml	uuid-ossp.sgml
-XML	1	4	0	5	0	0	5	MOD	wal.sgml	wal.sgml
-XML	358	23	0	381	45	0	336	MOD	xaggr.sgml	xaggr.sgml
-XML	30	6	2	36	4	0	32	MOD	xfunc.sgml	xfunc.sgml
-XML	11	1	0	12	0	0	12	MOD	xindex.sgml	xindex.sgml
-XML	0	3	0	3	0	0	3	MOD	xml2.sgml	xml2.sgml
-XML	0	1	1	1	0	0	1	MOD	xtypes.sgml	xtypes.sgml
-
-Diffcount [H:\9.4\postgresql-9.3.1_sgml] and [H:\9.4\postgresql-9.4.4_sgml] result:
-
-LANG	ADD	MOD	DEL	A&M	BLK	CMT	NBNC	RATE
------------------------------------------------------------------------
-XML	31476	2455	1793	33931	4055	0	29876	0.12
------------------------------------------------------------------------
-  Convert all NBNC lines to standard C 
-      Total: 3585.12  (standard C lines)
-
+NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
+1	修改	408	0	完成	待翻译	@待认领	gin.sgml	57.GIN索引
+2	修改	213	1	完成	待翻译	@待认领	protocol.sgml	48.前/后端协议
+3	修改	181	71	完成	待翻译	@待认领	ref/create_view.sgml	CREATE VIEW
+4	修改	178	0	完成	待翻译	@待认领	gist.sgml	55.1.介绍
+5	修改	176	1	完成	待翻译	@待认领	syntax.sgml	4.SQL语法
+6	修改	176	69	完成	待翻译	@待认领	ref/select.sgml	SELECT
+7	修改	168	1	完成	待翻译	@待认领	mvcc.sgml	13.并发控制
+8	修改	107	90	完成	待翻译	@待认领	installation.sgml	15.源码安装
+9	修改	106	0	完成	待翻译	@待认领	bgworker.sgml	45.后台工作进程
+10	修改	87	0	完成	待翻译	@待认领	spgist.sgml	56.SP-GiST索引
+11	修改	66	4	完成	待翻译	@待认领	ref/alter_aggregate.sgml	ALTER AGGREGATE
+12	修改	59	4	完成	待翻译	@待认领	ref/drop_aggregate.sgml	DROP AGGREGATE
+13	修改	50	4	完成	待翻译	@待认领	ref/alter_foreign_table.sgml	ALTER FOREIGN TABLE
+14	修改	46	4	完成	待翻译	@待认领	ref/copy.sgml	COPY
+15	修改	34	4	完成	待翻译	@待认领	ref/create_tablespace.sgml	CREATE TABLESPACE
+16	修改	33	1	完成	待翻译	@待认领	storage.sgml	58.数据库物理存储
+17	修改	25	11	完成	待翻译	@待认领	ref/explain.sgml	EXPLAIN
+18	修改	25	21	完成	待翻译	@待认领	pageinspect.sgml	F.22.pageinspect
+19	修改	20	0	完成	待翻译	@待认领	install-windows.sgml	16.Windows下用源代码安装
+20	修改	19	16	完成	待翻译	@待认领	ref/comment.sgml	COMMENT
+21	修改	17	4	完成	待翻译	@待认领	ref/alter_index.sgml	ALTER INDEX
+22	修改	16	16	完成	待翻译	@待认领	ref/alter_extension.sgml	ALTER EXTENSION
+23	修改	15	4	完成	待翻译	@待认领	pg_xlogdump.sgml	pg_xlogdump
+24	修改	13	12	完成	待翻译	@待认领	ref/set_transaction.sgml	SET TRANSACTION
+25	修改	12	0	完成	待翻译	@待认领	sepgsql.sgml	F.33.sepgsql
+26	修改	11	0	完成	待翻译	@待认领	plhandler.sgml	51.书写一个过程语言处理器
+27	修改	11	4	完成	待翻译	@待认领	ref/grant.sgml	GRANT
+28	修改	10	4	完成	待翻译	@待认领	ref/create_database.sgml	CREATE DATABASE
+29	修改	9	4	完成	待翻译	@待认领	ref/vacuum.sgml	VACUUM
+30	修改	8	4	完成	待翻译	@待认领	ref/pg_resetxlog.sgml	pg_resetxlog
+31	修改	8	4	完成	完成	@ChenHuajun	ref/alter_tablespace.sgml	ALTER TABLESPACE
+32	修改	7	7	完成	完成	@ChenHuajun	ref/select_into.sgml	SELECT INTO
+33	修改	6	4	完成	完成	@ChenHuajun	ref/abort.sgml	ABORT
+34	修改	6	4	完成	完成	@ChenHuajun	ref/rollback.sgml	ROLLBACK
+35	修改	5	0	完成	完成	@ChenHuajun	wal.sgml	29.可靠性和预写式日志
+36	修改	4	0	完成	完成	@ChenHuajun	advanced.sgml	3.高级特性
+37	修改	3	0	完成	完成	@ChenHuajun	indexam.sgml	54.索引访问方法接口定义
+38	修改	2	0	完成	完成	@ChenHuajun	postgres.sgml	PostgreSQL 9.3.1 中文手册
+39	修改	2	7	完成	完成	@ChenHuajun	nls.sgml	50.本地语言支持
+40	修改	0	24	完成	完成	@ChenHuajun	geqo.sgml	53.基因查询优化器
+41	修改	6279	0	待校对	待翻译	@待认领	release-9.3.sgml	E.1.版本 9.3.1
+42	修改	3331	4	待校对	待翻译	@待认领	release-9.2.sgml	E.3.版本9.2.5
+43	修改	2898	4	待校对	待翻译	@待认领	release-9.1.sgml	E.9.发布9.1.10
+44	修改	2616	4	待校对	待翻译	@待认领	release-9.0.sgml	E.20.版本 9.0.14
+45	修改	1617	97	待校对	待翻译	@待认领	func.sgml	9.函数和操作符
+46	修改	1408	166	待校对	待翻译	@待认领	config.sgml	18.服务器配置
+47	修改	1137	4	待校对	待翻译	@待认领	release-8.4.sgml	E.35.发布8.4.18
+48	修改	405	131	待校对	待翻译	@待认领	catalogs.sgml	47.系统表
+49	修改	381	0	待校对	待翻译	@待认领	xaggr.sgml	35.10.用户定义聚集
+50	修改	322	4	待校对	待翻译	@待认领	ref/create_aggregate.sgml	CREATE AGGREGATE
+51	修改	209	33	待校对	待翻译	@待认领	ref/psql-ref.sgml	psql
+52	修改	207	27	待校对	待翻译	@待认领	plperl.sgml	42.PL/Perl - Perl 过程语言
+53	修改	202	41	待校对	待翻译	@待认领	regress.sgml	30.回归测试
+54	修改	174	56	待校对	待翻译	@待认领	queries.sgml	7.查询
+55	修改	160	1	待校对	待翻译	@待认领	plpgsql.sgml	40.PL/pgSQL - SQL过程语言
+56	修改	144	57	待校对	待翻译	@待认领	datatype.sgml	8.数据类型
+57	修改	141	12	待校对	待翻译	@待认领	lobj.sgml	32.大对象
+58	修改	138	190	待校对	待翻译	@待认领	client-auth.sgml	19.用户认证
+59	修改	129	4	待校对	待翻译	@待认领	runtime.sgml	17.服务器设置和操作
+60	修改	125	7	待校对	待翻译	@待认领	maintenance.sgml	23.日常数据库维护工作
+61	修改	125	4	待校对	待翻译	@待认领	pgbench.sgml	pgbench
+62	修改	123	4	待校对	待翻译	@待认领	monitoring.sgml	27.监控数据库的活动
+63	修改	110	5	待校对	待翻译	@待认领	ref/alter_table.sgml	ALTER TABLE
+64	修改	98	5	待校对	待翻译	@待认领	pgstatstatements.sgml	F.28.pg_stat_statements
+65	修改	89	88	待校对	待翻译	@待认领	spi.sgml	44.服务器编程接口
+66	修改	89	2	待校对	待翻译	@待认领	typeconv.sgml	10.类型转换
+67	修改	88	4	待校对	待翻译	@待认领	ref/pg_basebackup.sgml	pg_basebackup
+68	修改	82	10	待校对	待翻译	@待认领	libpq.sgml	31.libpq - C 库
+69	修改	79	24	待校对	待翻译	@待认领	auto-explain.sgml	F.3.auto_explain
+70	修改	74	0	待校对	待翻译	@待认领	pltcl.sgml	41.PL/Tcl - Tcl 过程语言
+71	修改	69	4	待校对	待翻译	@待认领	pgcrypto.sgml	F.25.pgcrypto
+72	修改	62	0	待校对	待翻译	@待认领	postgres-fdw.sgml	F.31.postgres_fdw
+73	修改	61	4	待校对	待翻译	@待认领	ref/create_table.sgml	CREATE TABLE
+74	修改	46	32	待校对	待翻译	@待认领	ref/pg_receivexlog.sgml	pg_receivexlog
+75	修改	44	4	待校对	待翻译	@待认领	pgstattuple.sgml	F.29.pgstattuple
+76	修改	38	0	待校对	待翻译	@待认领	extend.sgml	35.扩展SQL
+77	修改	37	4	待校对	待翻译	@待认领	ref/refresh_materialized_view.sgml	REFRESH MATERIALIZED VIEW
+78	修改	37	14	待校对	待翻译	@待认领	dfunc.sgml	编译和链接动态加载的函数
+79	修改	36	2	待校对	待翻译	@待认领	xfunc.sgml	35.3.用户定义的函数
+80	修改	36	6	待校对	待翻译	@待认领	rules.sgml	38.规则系统
+81	修改	35	0	待校对	待翻译	@待认领	release-8.0.sgml	E.126.版本 8.0.26
+82	修改	34	0	待校对	待翻译	@待认领	release-7.4.sgml	E.153.版本 7.4.30
+83	修改	33	5	待校对	待翻译	@待认领	uuid-ossp.sgml	F.41.uuid-ossp
+84	修改	31	4	待校对	待翻译	@待认领	ref/create_trigger.sgml	CREATE TRIGGER
+85	修改	29	10	待校对	待翻译	@待认领	ref/discard.sgml	DISCARD
+86	修改	28	12	待校对	待翻译	@待认领	ref/alter_view.sgml	ALTER VIEW
+87	修改	27	27	待校对	待翻译	@待认领	sslinfo.sgml	F.35.sslinfo
+88	修改	27	1	待校对	待翻译	@待认领	plpython.sgml	43.PL/Python - Python 过程语言
+89	修改	27	0	待校对	待翻译	@待认领	indices.sgml	11.索引
+90	修改	27	0	待校对	待翻译	@待认领	fdwhandler.sgml	52.写一个外数据包
+91	修改	25	4	待校对	待翻译	@待认领	ref/pg_restore.sgml	pg_restore
+92	修改	25	0	待校对	待翻译	@待认领	release-old.sgml	E.184.版本 7.3.21
+93	修改	24	4	待校对	待翻译	@待认领	ref/vacuumdb.sgml	vacuumdb
+94	修改	22	0	待校对	待翻译	@待认领	release-8.3.sgml	E.54.发布8.3.23
+95	修改	21	0	待校对	待翻译	@待认领	release-8.1.sgml	E.102.版本 8.1.23
+96	修改	20	0	待校对	待翻译	@待认领	datetime.sgml	B.日期/时间支持
+97	修改	19	0	待校对	待翻译	@待认领	manage-ag.sgml	21.管理数据库
+98	修改	18	0	待校对	待翻译	@待认领	file-fdw.sgml	F.14.file_fdw
+99	修改	18	8	待校对	待翻译	@待认领	docguide.sgml	J.文档
+100	修改	18	16	待校对	待翻译	@待认领	ref/security_label.sgml	SECURITY LABEL
+101	修改	18	4	待校对	待翻译	@待认领	ref/pg_dump.sgml	pg_dump
+102	修改	17	0	待校对	待翻译	@待认领	release-8.2.sgml	E.78.版本 8.2.23
+103	修改	17	4	待校对	待翻译	@待认领	ref/createuser.sgml	createuser
+104	修改	16	5	待校对	待翻译	@待认领	ref/set.sgml	SET
+105	修改	16	4	待校对	待翻译	@待认领	ref/initdb.sgml	initdb
+106	修改	16	0	待校对	待翻译	@待认领	sources.sgml	49.PostgreSQL 编码约定
+107	修改	15	4	待校对	待翻译	@待认领	ref/pg_dumpall.sgml	pg_dumpall
+108	修改	14	0	待校对	待翻译	@待认领	trigger.sgml	36.触发器
+109	修改	14	4	待校对	待翻译	@待认领	ref/create_function.sgml	CREATE FUNCTION
+110	修改	13	0	待校对	待翻译	@待认领	diskusage.sgml	28.监控磁盘使用情况
+111	修改	12	0	待校对	待翻译	@待认领	information_schema.sgml	34.信息模式
+112	修改	12	0	待校对	待翻译	@待认领	xindex.sgml	35.14.扩展索引接口
+113	修改	11	0	待校对	待翻译	@待认领	keywords.sgml	C.SQL关键字
+114	修改	11	4	待校对	待翻译	@待认领	ref/alter_foreign_data_wrapper.sgml	ALTER FOREIGN DATA WRAPPER
+115	修改	11	14	待校对	待翻译	@待认领	ecpg.sgml	33.ECPG - 在C中嵌入SQL
+116	修改	10	5	待校对	待翻译	@待认领	ref/postgres-ref.sgml	postgres
+117	修改	8	4	待校对	待翻译	@待认领	ref/create_foreign_data_wrapper.sgml	CREATE FOREIGN DATA WRAPPER
+118	修改	8	4	待校对	待翻译	@待认领	ref/create_rule.sgml	CREATE RULE
+119	修改	7	0	待校对	待翻译	@待认领	contrib.sgml	F.额外提供的模块
+120	修改	7	4	待校对	待翻译	@待认领	ref/pg_isready.sgml	pg_isready
+121	修改	7	4	待校对	待翻译	@待认领	ddl.sgml	5.数据定义
+122	修改	6	17	待校对	待翻译	@待认领	ref/reindex.sgml	REINDEX
+123	修改	6	12	待校对	待翻译	@待认领	ref/create_table_as.sgml	CREATE TABLE AS
+124	修改	6	4	待校对	待翻译	@待认领	ref/alter_materialized_view.sgml	ALTER MATERIALIZED VIEW
+125	修改	6	4	待校对	待翻译	@待认领	ref/pg_ctl-ref.sgml	pg_ctl
+126	修改	6	6	待校对	待翻译	@待认领	ref/set_constraints.sgml	SET CONSTRAINTS
+127	修改	5	4	待校对	待翻译	@待认领	ref/create_foreign_table.sgml	CREATE FOREIGN TABLE
+128	修改	5	3	待校对	待翻译	@待认领	reference.sgml	参考手册
+129	修改	5	0	待校对	待翻译	@待认领	citext.sgml	F.7.citext
+130	修改	5	4	待校对	待翻译	@待认领	ref/alter_tsdictionary.sgml	ALTER TEXT SEARCH DICTIONARY
+131	修改	5	7	待校对	待翻译	@待认领	ref/create_sequence.sgml	CREATE SEQUENCE
+132	修改	5	4	待校对	待翻译	@待认领	ref/create_index.sgml	CREATE INDEX
+133	修改	4	15	待校对	待翻译	@待认领	ref/create_cast.sgml	CREATE CAST
+134	修改	4	19	待校对	待翻译	@待认领	ref/pg_config-ref.sgml	pg_config
+135	修改	3	0	待校对	待翻译	@待认领	isn.sgml	F.19.isn
+136	修改	3	0	待校对	待翻译	@待认领	xml2.sgml	F.42.xml2
+137	修改	3	3	待校对	待翻译	@待认领	auth-delay.sgml	F.2.auth_delay
+138	修改	3	3	待校对	待翻译	@待认领	pgfreespacemap.sgml	F.26.pg_freespacemap
+139	修改	2	3	待校对	待翻译	@待认领	release.sgml	E.版本说明
+140	修改	2	0	待校对	待翻译	@待认领	event-trigger.sgml	37.事件触发器
+141	修改	1	0	待校对	待翻译	@待认领	passwordcheck.sgml	F.23.passwordcheck
+142	修改	1	1	待校对	待翻译	@待认领	pgrowlocks.sgml	F.27.pgrowlocks
+143	修改	1	1	待校对	待翻译	@待认领	xtypes.sgml	35.11.用户定义类型
+144	修改	1	0	待校对	待翻译	@待认领	hstore.sgml	F.16.hstore
+145	修改	147	22	校对中	待翻译	@待认领	recovery-config.sgml	26.恢复配置
+146	修改	99	0	校对中	待翻译	@待认领	high-availability.sgml	25.高可用性与负载均衡，复制
+147	修改	51	9	校对中	待翻译	@待认领	backup.sgml	24.备份与恢复
+148	修改	38	1	校对中	待翻译	@待认领	perform.sgml	14.性能提升技巧
+149	修改	35	7	校对中	待翻译	@待认领	pgupgrade.sgml	pg_upgrade
+150	修改	24	13	校对中	待翻译	@待认领	textsearch.sgml	12.全文检索
+151	修改	13	0	校对中	待翻译	@待认领	array.sgml	8.15.Arrays
+152	新增	4990	0		待翻译	@待认领	release-9.4.sgml	
+153	新增	640	0		翻译中	@韩悦悦	logicaldecoding.sgml	
+154	新增	540	0		翻译中	@韩悦悦	json.sgml	
+155	新增	373	0		待翻译	@待认领	ref/pg_recvlogical.sgml	
+156	新增	142	0		翻译中	@韩悦悦	ref/alter_system.sgml	
+157	新增	71	0		待翻译	@待认领	test-shm-mq.sgml	
+158	新增	68	0		待翻译	@待认领	pgprewarm.sgml	
+159	新增	42	0		待翻译	@待认领	test-decoding.sgml	
+160	修改	11	0		完成	@ChenHuajun	filelist.sgml	
+161	修改	2	0		完成	@ChenHuajun	ref/allfiles.sgml	
+162	修改	1	14		完成	@ChenHuajun	standalone-install.sgml	
 
 ```
