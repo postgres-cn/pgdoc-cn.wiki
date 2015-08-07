@@ -198,12 +198,12 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 150	修改	24	13	校对中	待翻译	@待认领	textsearch.sgml	12.全文检索
 151	修改	13	0	校对中	待翻译	@待认领	array.sgml	8.15.Arrays
 152	新增	4990	0		待翻译	@待认领	release-9.4.sgml	
-153	新增	640	0		翻译中	@韩悦悦	logicaldecoding.sgml	
-154	新增	540	0		翻译中	@韩悦悦	json.sgml	
-155	新增	373	0		待翻译	@待认领	ref/pg_recvlogical.sgml	
-156	新增	142	0		翻译中	@韩悦悦	ref/alter_system.sgml	
+153	新增	640	0		完成	@韩悦悦	logicaldecoding.sgml	
+154	新增	540	0		完成	@韩悦悦	json.sgml	
+155	新增	373	0		翻译中	@韩悦悦	ref/pg_recvlogical.sgml	
+156	新增	142	0		完成	@韩悦悦	ref/alter_system.sgml	
 157	新增	71	0		待翻译	@待认领	test-shm-mq.sgml	
-158	新增	68	0		待翻译	@待认领	pgprewarm.sgml	
+158	新增	68	0		完成	@韩悦悦	pgprewarm.sgml	
 159	新增	42	0		待翻译	@待认领	test-decoding.sgml	
 160	修改	11	0		完成	@ChenHuajun	filelist.sgml	
 161	修改	2	0		完成	@ChenHuajun	ref/allfiles.sgml	
