@@ -11,8 +11,8 @@ PostgreSQL9.3中文手册目前处于校对阶段，于此9.3并行，PostgreSQL
    3.1 使用工具对比英文版9.3.1和英文版9.4.4中某个要翻译的sgml，看看做了哪些修改    
    3.2 使用工具对比9.4分支(因为还没有翻译，所以内容就是中文版9.3.1)和英文版9.4.4的同名sgml,找到3.1中的各个差异点，并把9.4.4英文版中的修改内容合并到9.4分支。   
    3.3 合并过程中遵照9.3翻译时的约定，即对需要翻译的部分，英文仍然以注释的形式拿过来，中文部分则需要调整或追加翻译。    
-   可以参考这个翻译好的alter_tablespace.sgml的例子:
-   https://github.com/postgres-cn/pgdoc-cn/pull/31/files
+   可以参考这个翻译好的alter_tablespace.sgml的例子:     
+   https://github.com/postgres-cn/pgdoc-cn/pull/31/files    
    注)对比工具常用的有bcompare，WinMerge和Notepad++的compare插件等。  
 4.  翻译中的9.4版手册可以通过以下URL查看，在9.4翻译完成之前，实际上大部分还是9.3的内容。   
   http://postgres.cn/docs/9.4
