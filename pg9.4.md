@@ -73,7 +73,7 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 26	修改	11	0	完成	待翻译	@待认领	plhandler.sgml	51.书写一个过程语言处理器
 27	修改	11	4	完成	待翻译	@待认领	ref/grant.sgml	GRANT
 28	修改	10	4	完成	待翻译	@待认领	ref/create_database.sgml	CREATE DATABASE
-29	修改	9	4	完成	待翻译	@待认领	ref/vacuum.sgml	VACUUM
+29	修改	9	4	完成	完成	@韩悦悦	ref/vacuum.sgml	VACUUM
 30	修改	8	4	完成	完成	@韩悦悦	ref/pg_resetxlog.sgml	pg_resetxlog
 31	修改	8	4	完成	完成	@ChenHuajun	ref/alter_tablespace.sgml	ALTER TABLESPACE
 32	修改	7	7	完成	完成	@ChenHuajun	ref/select_into.sgml	SELECT INTO
