@@ -66,7 +66,7 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 19	修改	20	0	完成	待翻译	@待认领	install-windows.sgml	16.Windows下用源代码安装
 20	修改	19	16	完成	待翻译	@待认领	ref/comment.sgml	COMMENT
 21	修改	17	4	完成	待翻译	@待认领	ref/alter_index.sgml	ALTER INDEX
-22	修改	16	16	完成	待翻译	@待认领	ref/alter_extension.sgml	ALTER EXTENSION
+22	修改	16	16	完成	翻译中	@韩悦悦	ref/alter_extension.sgml	ALTER EXTENSION
 23	修改	15	4	完成	翻译中	@韩悦悦	pg_xlogdump.sgml	pg_xlogdump
 24	修改	13	12	完成	翻译中	@韩悦悦	ref/set_transaction.sgml	SET TRANSACTION
 25	修改	12	0	完成	翻译中	@韩悦悦	sepgsql.sgml	F.33.sepgsql
