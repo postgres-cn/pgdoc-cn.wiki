@@ -164,13 +164,13 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 30.   [*user-manag.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/user-manag.sgml)    [**20.数据库角色**](http://postgres.cn/docs/9.3/user-manag.html)    共442行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-31.   [*manage-ag.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/manage-ag.sgml)    [**21.管理数据库**](http://postgres.cn/docs/9.3/managing-databases.html)    共510行   **待校对**    
+31.   [*manage-ag.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/manage-ag.sgml)    [**21.管理数据库**](http://postgres.cn/docs/9.3/managing-databases.html)    共510行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@YuGuangHong    校对完成By:
 
 32.   [*charset.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/charset.sgml)    [**22.区域**](http://postgres.cn/docs/9.3/charset.html)    共1540行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-33.   [*maintenance.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/maintenance.sgml)    [**23.日常数据库维护工作**](http://postgres.cn/docs/9.3/maintenance.html)    共883行   **待校对**    
+33.   [*maintenance.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/maintenance.sgml)    [**23.日常数据库维护工作**](http://postgres.cn/docs/9.3/maintenance.html)    共883行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@YuGuangHong    校对完成By:
 
 34.   [*backup.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/backup.sgml)    [**24.备份与恢复**](http://postgres.cn/docs/9.3/backup.html)    共1426行   **校对中**    
@@ -182,7 +182,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 36.   [*recovery-config.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/recovery-config.sgml)    [**26.恢复配置**](http://postgres.cn/docs/9.3/recovery-config.html)    共361行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@hayleeliu    校对完成By:
 
-37.   [*monitoring.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/monitoring.sgml)    [**27.监控数据库的活动**](http://postgres.cn/docs/9.3/monitoring.html)    共2539行   **待校对**    
+37.   [*monitoring.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/monitoring.sgml)    [**27.监控数据库的活动**](http://postgres.cn/docs/9.3/monitoring.html)    共2539行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@YuGuangHong    校对完成By:
 
 38.   [*diskusage.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/diskusage.sgml)    [**28.监控磁盘使用情况**](http://postgres.cn/docs/9.3/diskusage.html)    共144行   **待校对**    
