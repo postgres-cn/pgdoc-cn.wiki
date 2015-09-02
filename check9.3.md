@@ -436,7 +436,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 118.   [*ref/create_function.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_function.sgml)    [**CREATE FUNCTION**](http://postgres.cn/docs/9.3/sql-createfunction.html)    共782行   **待校对**    
 翻译By:swida    校对预定By:@待认领    校对完成By:
 
-119.   [*ref/create_group.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_group.sgml)    [**CREATE GROUP**](http://postgres.cn/docs/9.3/sql-creategroup.html)    共70行   校对中
+119.   [*ref/create_group.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_group.sgml)    [**CREATE GROUP**](http://postgres.cn/docs/9.3/sql-creategroup.html)    共70行   **校对中**    
 翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 120.   [*ref/create_index.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_index.sgml)    [**CREATE INDEX**](http://postgres.cn/docs/9.3/sql-createindex.html)    共650行   **待校对**    
