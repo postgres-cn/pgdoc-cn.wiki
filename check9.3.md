@@ -367,8 +367,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 95.   [*ref/alter_type.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_type.sgml)    [**ALTER TYPE**](http://postgres.cn/docs/9.3/sql-altertype.html)    共344行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
 
-96.   [*ref/alter_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_user.sgml)    [**ALTER USER**](http://postgres.cn/docs/9.3/sql-alteruser.html)    共74行   **待校对**    
-翻译By:doudou586    校对预定By:@待认领    校对完成By:
+96.   [*ref/alter_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_user.sgml)    [**ALTER USER**](http://postgres.cn/docs/9.3/sql-alteruser.html)    共74行   **校对中**    
+翻译By:doudou586    校对预定By:@lyhabc    校对完成By:
 
 97.   [*ref/alter_user_mapping.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_user_mapping.sgml)    [**ALTER USER MAPPING**](http://postgres.cn/docs/9.3/sql-alterusermapping.html)    共124行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
