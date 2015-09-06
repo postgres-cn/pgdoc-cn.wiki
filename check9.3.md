@@ -165,7 +165,7 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
 31.   [*manage-ag.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/manage-ag.sgml)    [**21.管理数据库**](http://postgres.cn/docs/9.3/managing-databases.html)    共510行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@YuGuangHong    校对完成By:
+翻译By:瀚高-韩悦悦    校对预定By:@YuGuangHong    校对完成By:@YuGuangHong
 
 32.   [*charset.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/charset.sgml)    [**22.区域**](http://postgres.cn/docs/9.3/charset.html)    共1540行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
