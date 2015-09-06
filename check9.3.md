@@ -499,8 +499,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 139.   [*ref/create_type.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_type.sgml)    [**CREATE TYPE**](http://postgres.cn/docs/9.3/sql-createtype.html)    共948行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-140.   [*ref/create_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_user.sgml)    [**CREATE USER**](http://postgres.cn/docs/9.3/sql-createuser.html)    共78行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+140.   [*ref/create_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_user.sgml)    [**CREATE USER**](http://postgres.cn/docs/9.3/sql-createuser.html)    共78行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 141.   [*ref/create_user_mapping.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_user_mapping.sgml)    [**CREATE USER MAPPING**](http://postgres.cn/docs/9.3/sql-createusermapping.html)    共120行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
