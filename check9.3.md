@@ -313,8 +313,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 77.   [*ref/alter_language.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_language.sgml)    [**ALTER LANGUAGE**](http://postgres.cn/docs/9.3/sql-alterlanguage.html)    共91行   **完成**    
 翻译By:doudou586    校对预定By:阿弟    校对完成By:阿弟
 
-78.   [*ref/alter_large_object.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_large_object.sgml)    [**ALTER LARGE OBJECT**](http://postgres.cn/docs/9.3/sql-alterlargeobject.html)    共80行   **待校对**    
-翻译By:held    校对预定By:@待认领    校对完成By:
+78.   [*ref/alter_large_object.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_large_object.sgml)    [**ALTER LARGE OBJECT**](http://postgres.cn/docs/9.3/sql-alterlargeobject.html)    共80行   **校对中**    
+翻译By:held    校对预定By:@lyhabc    校对完成By:
 
 79.   [*ref/alter_materialized_view.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_materialized_view.sgml)    [**ALTER MATERIALIZED VIEW**](http://postgres.cn/docs/9.3/sql-altermaterializedview.html)    共167行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
