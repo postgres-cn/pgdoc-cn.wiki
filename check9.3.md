@@ -355,8 +355,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 91.   [*ref/alter_tsdictionary.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tsdictionary.sgml)    [**ALTER TEXT SEARCH DICTIONARY**](http://postgres.cn/docs/9.3/sql-altertsdictionary.html)    共170行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
 
-92.   [*ref/alter_tsparser.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tsparser.sgml)    [**ALTER TEXT SEARCH PARSER**](http://postgres.cn/docs/9.3/sql-altertsparser.html)    共93行   **待校对**    
-翻译By:doudou586    校对预定By:@待认领    校对完成By:
+92.   [*ref/alter_tsparser.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tsparser.sgml)    [**ALTER TEXT SEARCH PARSER**](http://postgres.cn/docs/9.3/sql-altertsparser.html)    共93行   **校对中**    
+翻译By:doudou586    校对预定By:@lyhabc    校对完成By:
 
 93.   [*ref/alter_tstemplate.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tstemplate.sgml)    [**ALTER TEXT SEARCH TEMPLATE**](http://postgres.cn/docs/9.3/sql-altertstemplate.html)    共93行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
