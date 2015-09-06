@@ -918,8 +918,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 276.   [*contrib.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/contrib.sgml)    [**F.额外提供的模块**](http://postgres.cn/docs/9.3/contrib.html)    共212行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-277.   [*adminpack.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/adminpack.sgml)    [**F.1.adminpack**](http://postgres.cn/docs/9.3/adminpack.html)    共40行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+277.   [*adminpack.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/adminpack.sgml)    [**F.1.adminpack**](http://postgres.cn/docs/9.3/adminpack.html)    共40行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 278.   [*auth-delay.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/auth-delay.sgml)    [**F.2.auth_delay**](http://postgres.cn/docs/9.3/auth-delay.html)    共65行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
