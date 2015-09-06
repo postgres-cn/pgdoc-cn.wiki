@@ -815,8 +815,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 243.   [*ref/postgres-ref.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/postgres-ref.sgml)    [**postgres**](http://postgres.cn/docs/9.3/app-postgres.html)    共863行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-244.   [*ref/postmaster.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/postmaster.sgml)    [**postmaster**](http://postgres.cn/docs/9.3/app-postmaster.html)    共44行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+244.   [*ref/postmaster.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/postmaster.sgml)    [**postmaster**](http://postgres.cn/docs/9.3/app-postmaster.html)    共44行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
     ### VII. Internals ###
 
