@@ -803,8 +803,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 239.   [*ref/initdb.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/initdb.sgml)    [**initdb**](http://postgres.cn/docs/9.3/app-initdb.html)    共444行   **待校对**    
 翻译By:dai    校对预定By:@待认领    校对完成By:
 
-240.   [*ref/pg_controldata.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_controldata.sgml)    [**pg_controldata**](http://postgres.cn/docs/9.3/app-pgcontroldata.html)    共67行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+240.   [*ref/pg_controldata.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_controldata.sgml)    [**pg_controldata**](http://postgres.cn/docs/9.3/app-pgcontroldata.html)    共67行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 241.   [*ref/pg_ctl-ref.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_ctl-ref.sgml)    [**pg_ctl**](http://postgres.cn/docs/9.3/app-pg-ctl.html)    共627行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
