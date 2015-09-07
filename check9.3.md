@@ -313,8 +313,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 77.   [*ref/alter_language.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_language.sgml)    [**ALTER LANGUAGE**](http://postgres.cn/docs/9.3/sql-alterlanguage.html)    共91行   **完成**    
 翻译By:doudou586    校对预定By:阿弟    校对完成By:阿弟
 
-78.   [*ref/alter_large_object.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_large_object.sgml)    [**ALTER LARGE OBJECT**](http://postgres.cn/docs/9.3/sql-alterlargeobject.html)    共80行   **校对中**    
-翻译By:held    校对预定By:@lyhabc    校对完成By:
+78.   [*ref/alter_large_object.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_large_object.sgml)    [**ALTER LARGE OBJECT**](http://postgres.cn/docs/9.3/sql-alterlargeobject.html)    共80行   **完成**    
+翻译By:held    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 79.   [*ref/alter_materialized_view.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_materialized_view.sgml)    [**ALTER MATERIALIZED VIEW**](http://postgres.cn/docs/9.3/sql-altermaterializedview.html)    共167行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -355,11 +355,11 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 91.   [*ref/alter_tsdictionary.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tsdictionary.sgml)    [**ALTER TEXT SEARCH DICTIONARY**](http://postgres.cn/docs/9.3/sql-altertsdictionary.html)    共170行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
 
-92.   [*ref/alter_tsparser.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tsparser.sgml)    [**ALTER TEXT SEARCH PARSER**](http://postgres.cn/docs/9.3/sql-altertsparser.html)    共93行   **校对中**    
-翻译By:doudou586    校对预定By:@lyhabc    校对完成By:
+92.   [*ref/alter_tsparser.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tsparser.sgml)    [**ALTER TEXT SEARCH PARSER**](http://postgres.cn/docs/9.3/sql-altertsparser.html)    共93行   **完成**    
+翻译By:doudou586    校对预定By:@lyhabc    校对完成By:@lyhabc
 
-93.   [*ref/alter_tstemplate.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tstemplate.sgml)    [**ALTER TEXT SEARCH TEMPLATE**](http://postgres.cn/docs/9.3/sql-altertstemplate.html)    共93行   **校对中**    
-翻译By:doudou586    校对预定By:@lyhabc    校对完成By:
+93.   [*ref/alter_tstemplate.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_tstemplate.sgml)    [**ALTER TEXT SEARCH TEMPLATE**](http://postgres.cn/docs/9.3/sql-altertstemplate.html)    共93行   **完成**    
+翻译By:doudou586    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 94.   [*ref/alter_trigger.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_trigger.sgml)    [**ALTER TRIGGER**](http://postgres.cn/docs/9.3/sql-altertrigger.html)    共114行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
@@ -367,8 +367,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 95.   [*ref/alter_type.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_type.sgml)    [**ALTER TYPE**](http://postgres.cn/docs/9.3/sql-altertype.html)    共344行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
 
-96.   [*ref/alter_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_user.sgml)    [**ALTER USER**](http://postgres.cn/docs/9.3/sql-alteruser.html)    共74行   **校对中**    
-翻译By:doudou586    校对预定By:@lyhabc    校对完成By:
+96.   [*ref/alter_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_user.sgml)    [**ALTER USER**](http://postgres.cn/docs/9.3/sql-alteruser.html)    共74行   **完成**    
+翻译By:doudou586    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 97.   [*ref/alter_user_mapping.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/alter_user_mapping.sgml)    [**ALTER USER MAPPING**](http://postgres.cn/docs/9.3/sql-alterusermapping.html)    共124行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
@@ -499,8 +499,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 139.   [*ref/create_type.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_type.sgml)    [**CREATE TYPE**](http://postgres.cn/docs/9.3/sql-createtype.html)    共948行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-140.   [*ref/create_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_user.sgml)    [**CREATE USER**](http://postgres.cn/docs/9.3/sql-createuser.html)    共78行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
+140.   [*ref/create_user.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_user.sgml)    [**CREATE USER**](http://postgres.cn/docs/9.3/sql-createuser.html)    共78行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 141.   [*ref/create_user_mapping.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_user_mapping.sgml)    [**CREATE USER MAPPING**](http://postgres.cn/docs/9.3/sql-createusermapping.html)    共120行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -803,8 +803,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 239.   [*ref/initdb.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/initdb.sgml)    [**initdb**](http://postgres.cn/docs/9.3/app-initdb.html)    共444行   **待校对**    
 翻译By:dai    校对预定By:@待认领    校对完成By:
 
-240.   [*ref/pg_controldata.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_controldata.sgml)    [**pg_controldata**](http://postgres.cn/docs/9.3/app-pgcontroldata.html)    共67行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
+240.   [*ref/pg_controldata.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_controldata.sgml)    [**pg_controldata**](http://postgres.cn/docs/9.3/app-pgcontroldata.html)    共67行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 241.   [*ref/pg_ctl-ref.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/pg_ctl-ref.sgml)    [**pg_ctl**](http://postgres.cn/docs/9.3/app-pg-ctl.html)    共627行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -815,8 +815,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 243.   [*ref/postgres-ref.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/postgres-ref.sgml)    [**postgres**](http://postgres.cn/docs/9.3/app-postgres.html)    共863行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-244.   [*ref/postmaster.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/postmaster.sgml)    [**postmaster**](http://postgres.cn/docs/9.3/app-postmaster.html)    共44行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
+244.   [*ref/postmaster.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/postmaster.sgml)    [**postmaster**](http://postgres.cn/docs/9.3/app-postmaster.html)    共44行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:@lyhabc
 
     ### VII. Internals ###
 
@@ -918,8 +918,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 276.   [*contrib.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/contrib.sgml)    [**F.额外提供的模块**](http://postgres.cn/docs/9.3/contrib.html)    共212行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-277.   [*adminpack.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/adminpack.sgml)    [**F.1.adminpack**](http://postgres.cn/docs/9.3/adminpack.html)    共40行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
+277.   [*adminpack.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/adminpack.sgml)    [**F.1.adminpack**](http://postgres.cn/docs/9.3/adminpack.html)    共40行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 278.   [*auth-delay.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/auth-delay.sgml)    [**F.2.auth_delay**](http://postgres.cn/docs/9.3/auth-delay.html)    共65行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
