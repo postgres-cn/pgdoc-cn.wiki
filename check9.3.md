@@ -933,8 +933,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 281.   [*btree-gist.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/btree-gist.sgml)    [**F.5.btree_gist**](http://postgres.cn/docs/9.3/btree-gist.html)    共110行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-282.   [*chkpass.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/chkpass.sgml)    [**F.6.chkpass**](http://postgres.cn/docs/9.3/chkpass.html)    共95行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+282.   [*chkpass.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/chkpass.sgml)    [**F.6.chkpass**](http://postgres.cn/docs/9.3/chkpass.html)    共95行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 283.   [*citext.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/citext.sgml)    [**F.7.citext**](http://postgres.cn/docs/9.3/citext.html)    共255行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
