@@ -1026,8 +1026,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 312.   [*tablefunc.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/tablefunc.sgml)    [**F.36.tablefunc**](http://postgres.cn/docs/9.3/tablefunc.html)    共835行   **待校对**    
 翻译By:held    校对预定By:@待认领    校对完成By:
 
-313.   [*tcn.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/tcn.sgml)    [**F.37.tcn**](http://postgres.cn/docs/9.3/tcn.html)    共71行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+313.   [*tcn.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/tcn.sgml)    [**F.37.tcn**](http://postgres.cn/docs/9.3/tcn.html)    共71行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 314.   [*test-parser.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/test-parser.sgml)    [**F.38.test_parser**](http://postgres.cn/docs/9.3/test-parser.html)    共90行   **待校对**    
 翻译By:中移-zhanggang    校对预定By:@待认领    校对完成By:
