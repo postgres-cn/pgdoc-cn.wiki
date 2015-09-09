@@ -951,8 +951,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 287.   [*dict-xsyn.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dict-xsyn.sgml)    [**F.11.dict_xsyn**](http://postgres.cn/docs/9.3/dict-xsyn.html)    共149行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-288.   [*dummy-seclabel.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dummy-seclabel.sgml)    [**F.12.dummy_seclabel**](http://postgres.cn/docs/9.3/dummy-seclabel.html)    共74行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+288.   [*dummy-seclabel.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dummy-seclabel.sgml)    [**F.12.dummy_seclabel**](http://postgres.cn/docs/9.3/dummy-seclabel.html)    共74行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 289.   [*earthdistance.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/earthdistance.sgml)    [**F.13.earthdistance**](http://postgres.cn/docs/9.3/earthdistance.html)    共193行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
