@@ -945,8 +945,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 285.   [*dblink.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dblink.sgml)    [**F.9.dblink**](http://postgres.cn/docs/9.3/dblink.html)    共2109行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-286.   [*dict-int.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dict-int.sgml)    [**F.10.dict_int**](http://postgres.cn/docs/9.3/dict-int.html)    共85行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+286.   [*dict-int.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dict-int.sgml)    [**F.10.dict_int**](http://postgres.cn/docs/9.3/dict-int.html)    共85行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 287.   [*dict-xsyn.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dict-xsyn.sgml)    [**F.11.dict_xsyn**](http://postgres.cn/docs/9.3/dict-xsyn.html)    共149行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
