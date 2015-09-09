@@ -867,8 +867,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 
     ### VIII. Appendixes ###
 
-260.   [*errcodes.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/errcodes.sgml)    [**A.PostgreSQL 错误代码**](http://postgres.cn/docs/9.3/errcodes-appendix.html)    共89行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+260.   [*errcodes.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/errcodes.sgml)    [**A.PostgreSQL 错误代码**](http://postgres.cn/docs/9.3/errcodes-appendix.html)    共89行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 261.   [*datetime.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/datetime.sgml)    [**B.日期/时间支持**](http://postgres.cn/docs/9.3/datetime-appendix.html)    共594行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -879,8 +879,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 263.   [*features.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/features.sgml)    [**D.SQL兼容性**](http://postgres.cn/docs/9.3/features.html)    共158行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-264.   [*release.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/release.sgml)    [**E.版本说明**](http://postgres.cn/docs/9.3/release.html)    共91行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+264.   [*release.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/release.sgml)    [**E.版本说明**](http://postgres.cn/docs/9.3/release.html)    共91行   **校对中**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
 
 265.   [*release-9.3.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/release-9.3.sgml)    [**E.1.版本 9.3.1**](http://postgres.cn/docs/9.3/release-9-3-1.html)    共2268行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
