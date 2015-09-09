@@ -1074,8 +1074,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 328.   [*external-projects.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/external-projects.sgml)    [**H.外部项目**](http://postgres.cn/docs/9.3/external-projects.html)    共242行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-329.   [*sourcerepo.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/sourcerepo.sgml)    [**I.源代码库**](http://postgres.cn/docs/9.3/sourcerepo.html)    共97行   **待校对**    
-翻译By:doom.zhou    校对预定By:@待认领    校对完成By:
+329.   [*sourcerepo.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/sourcerepo.sgml)    [**I.源代码库**](http://postgres.cn/docs/9.3/sourcerepo.html)    共97行   **校对中**    
+翻译By:doom.zhou    校对预定By:@lyhabc    校对完成By:
 
 330.   [*docguide.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/docguide.sgml)    [**J.文档**](http://postgres.cn/docs/9.3/docguide.html)    共1299行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
