@@ -65,7 +65,7 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 18	修改	25	21	完成	待翻译	@待认领	pageinspect.sgml	F.22.pageinspect
 19	修改	20	0	完成	待翻译	@待认领	install-windows.sgml	16.Windows下用源代码安装
 20	修改	19	16	完成	待翻译	@待认领	ref/comment.sgml	COMMENT
-21	修改	17	4	完成	待翻译	@待认领	ref/alter_index.sgml	ALTER INDEX
+21	修改	17	4	完成	翻译中	@韩悦悦	ref/alter_index.sgml	ALTER INDEX
 22	修改	16	16	完成	完成	@韩悦悦	ref/alter_extension.sgml	ALTER EXTENSION
 23	修改	15	4	完成	完成	@韩悦悦	pg_xlogdump.sgml	pg_xlogdump
 24	修改	13	12	完成	完成	@韩悦悦	ref/set_transaction.sgml	SET TRANSACTION
@@ -196,7 +196,7 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 149	修改	35	7	校对中	待翻译	@待认领	pgupgrade.sgml	pg_upgrade
 150	修改	24	13	校对中	待翻译	@待认领	textsearch.sgml	12.全文检索
 151	修改	13	0	校对中	待翻译	@待认领	array.sgml	8.15.Arrays
-152	新增	4990	0		翻译中	@韩悦悦	release-9.4.sgml	
+152	新增	4990	0		完成	@韩悦悦	release-9.4.sgml	
 153	新增	640	0		完成	@韩悦悦	logicaldecoding.sgml	
 154	新增	540	0		完成	@韩悦悦	json.sgml	
 155	新增	373	0		完成	@韩悦悦	ref/pg_recvlogical.sgml	
