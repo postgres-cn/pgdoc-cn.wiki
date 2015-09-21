@@ -57,9 +57,9 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 10	修改	87	0	完成	待翻译	@待认领	spgist.sgml	56.SP-GiST索引
 11	修改	66	4	完成	待翻译	@待认领	ref/alter_aggregate.sgml	ALTER AGGREGATE
 12	修改	59	4	完成	待翻译	@待认领	ref/drop_aggregate.sgml	DROP AGGREGATE
-13	修改	50	4	完成	待翻译	@待认领	ref/alter_foreign_table.sgml	ALTER FOREIGN TABLE
-14	修改	46	4	完成	待翻译	@待认领	ref/copy.sgml	COPY
-15	修改	34	4	完成	待翻译	@待认领	ref/create_tablespace.sgml	CREATE TABLESPACE
+13	修改	50	4	完成	翻译中	@韩悦悦	ref/alter_foreign_table.sgml	ALTER FOREIGN TABLE
+14	修改	46	4	完成	翻译中	@韩悦悦	ref/copy.sgml	COPY
+15	修改	34	4	完成	翻译中	@韩悦悦	ref/create_tablespace.sgml	CREATE TABLESPACE
 16	修改	33	1	完成	翻译中	@韩悦悦	storage.sgml	58.数据库物理存储
 17	修改	25	11	完成	翻译中	@韩悦悦	ref/explain.sgml	EXPLAIN
 18	修改	25	21	完成	翻译中	@韩悦悦	pageinspect.sgml	F.22.pageinspect
