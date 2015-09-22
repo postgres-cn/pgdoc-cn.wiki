@@ -54,9 +54,9 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 7	修改	168	1	完成	待翻译	@待认领	mvcc.sgml	13.并发控制
 8	修改	107	90	完成	待翻译	@待认领	installation.sgml	15.源码安装
 9	修改	106	0	完成	待翻译	@待认领	bgworker.sgml	45.后台工作进程
-10	修改	87	0	完成	待翻译	@待认领	spgist.sgml	56.SP-GiST索引
-11	修改	66	4	完成	待翻译	@待认领	ref/alter_aggregate.sgml	ALTER AGGREGATE
-12	修改	59	4	完成	待翻译	@待认领	ref/drop_aggregate.sgml	DROP AGGREGATE
+10	修改	87	0	完成	翻译中	@韩悦悦	spgist.sgml	56.SP-GiST索引
+11	修改	66	4	完成	翻译中	@韩悦悦	ref/alter_aggregate.sgml	ALTER AGGREGATE
+12	修改	59	4	完成	翻译中	@韩悦悦	ref/drop_aggregate.sgml	DROP AGGREGATE
 13	修改	50	4	完成	翻译中	@韩悦悦	ref/alter_foreign_table.sgml	ALTER FOREIGN TABLE
 14	修改	46	4	完成	翻译中	@韩悦悦	ref/copy.sgml	COPY
 15	修改	34	4	完成	翻译中	@韩悦悦	ref/create_tablespace.sgml	CREATE TABLESPACE
