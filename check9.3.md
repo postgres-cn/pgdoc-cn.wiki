@@ -867,8 +867,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 
     ### VIII. Appendixes ###
 
-260.   [*errcodes.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/errcodes.sgml)    [**A.PostgreSQL 错误代码**](http://postgres.cn/docs/9.3/errcodes-appendix.html)    共89行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
+260.   [*errcodes.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/errcodes.sgml)    [**A.PostgreSQL 错误代码**](http://postgres.cn/docs/9.3/errcodes-appendix.html)    共89行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 261.   [*datetime.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/datetime.sgml)    [**B.日期/时间支持**](http://postgres.cn/docs/9.3/datetime-appendix.html)    共594行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -933,8 +933,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 281.   [*btree-gist.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/btree-gist.sgml)    [**F.5.btree_gist**](http://postgres.cn/docs/9.3/btree-gist.html)    共110行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-282.   [*chkpass.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/chkpass.sgml)    [**F.6.chkpass**](http://postgres.cn/docs/9.3/chkpass.html)    共95行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
+282.   [*chkpass.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/chkpass.sgml)    [**F.6.chkpass**](http://postgres.cn/docs/9.3/chkpass.html)    共95行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 283.   [*citext.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/citext.sgml)    [**F.7.citext**](http://postgres.cn/docs/9.3/citext.html)    共255行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -945,8 +945,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 285.   [*dblink.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dblink.sgml)    [**F.9.dblink**](http://postgres.cn/docs/9.3/dblink.html)    共2109行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-286.   [*dict-int.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dict-int.sgml)    [**F.10.dict_int**](http://postgres.cn/docs/9.3/dict-int.html)    共85行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:
+286.   [*dict-int.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dict-int.sgml)    [**F.10.dict_int**](http://postgres.cn/docs/9.3/dict-int.html)    共85行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 287.   [*dict-xsyn.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/dict-xsyn.sgml)    [**F.11.dict_xsyn**](http://postgres.cn/docs/9.3/dict-xsyn.html)    共149行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
@@ -1074,8 +1074,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 328.   [*external-projects.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/external-projects.sgml)    [**H.外部项目**](http://postgres.cn/docs/9.3/external-projects.html)    共242行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-329.   [*sourcerepo.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/sourcerepo.sgml)    [**I.源代码库**](http://postgres.cn/docs/9.3/sourcerepo.html)    共97行   **校对中**    
-翻译By:doom.zhou    校对预定By:@lyhabc    校对完成By:
+329.   [*sourcerepo.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/sourcerepo.sgml)    [**I.源代码库**](http://postgres.cn/docs/9.3/sourcerepo.html)    共97行   **完成**    
+翻译By:doom.zhou    校对预定By:@lyhabc    校对完成By:@lyhabc
 
 330.   [*docguide.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/docguide.sgml)    [**J.文档**](http://postgres.cn/docs/9.3/docguide.html)    共1299行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
