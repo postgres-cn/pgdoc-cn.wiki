@@ -141,8 +141,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 23.   [*mvcc.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/mvcc.sgml)    [**13.并发控制**](http://postgres.cn/docs/9.3/mvcc.html)    共1558行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
-24.   [*perform.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/perform.sgml)    [**14.性能提升技巧**](http://postgres.cn/docs/9.3/performance-tips.html)    共1576行   **校对中**    
-翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:
+24.   [*perform.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/perform.sgml)    [**14.性能提升技巧**](http://postgres.cn/docs/9.3/performance-tips.html)    共1576行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
 
     ### III. Server Administration ###
 
