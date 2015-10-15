@@ -47,11 +47,11 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 1	修改	408	0	完成	待翻译	@待认领	gin.sgml	57.GIN索引
 2	修改	213	1	完成	翻译中	@ChenHuajun	protocol.sgml	48.前/后端协议
-3	修改	181	71	完成	待翻译	@待认领	ref/create_view.sgml	CREATE VIEW
-4	修改	178	0	完成	待翻译	@待认领	gist.sgml	55.1.介绍
+3	修改	181	71	完成	翻译中	@韩悦悦	ref/create_view.sgml	CREATE VIEW
+4	修改	178	0	完成	翻译中	@韩悦悦	gist.sgml	55.1.介绍
 5	修改	176	1	完成	翻译中	@ChenHuajun	syntax.sgml	4.SQL语法
-6	修改	176	69	完成	翻译中	@韩悦悦	ref/select.sgml	SELECT
-7	修改	168	1	完成	翻译中	@韩悦悦	mvcc.sgml	13.并发控制
+6	修改	176	69	完成	完成	@韩悦悦	ref/select.sgml	SELECT
+7	修改	168	1	完成	完成	@韩悦悦	mvcc.sgml	13.并发控制
 8	修改	107	90	完成	完成	@韩悦悦	installation.sgml	15.源码安装
 9	修改	106	0	完成	完成	@韩悦悦	bgworker.sgml	45.后台工作进程
 10	修改	87	0	完成	完成	@韩悦悦	spgist.sgml	56.SP-GiST索引
