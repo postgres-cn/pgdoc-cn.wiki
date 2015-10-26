@@ -1080,8 +1080,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 330.   [*docguide.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/docguide.sgml)    [**J.文档**](http://postgres.cn/docs/9.3/docguide.html)    共1299行   **待校对**    
 翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
 
-331.   [*acronyms.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/acronyms.sgml)    [**K.首字母缩略词**](http://postgres.cn/docs/9.3/acronyms.html)    共757行   **待校对**    
-翻译By:瀚高-韩悦悦    校对预定By:@待认领    校对完成By:
+331.   [*acronyms.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/acronyms.sgml)    [**K.首字母缩略词**](http://postgres.cn/docs/9.3/acronyms.html)    共757行   **完成**    
+翻译By:瀚高-韩悦悦    校对预定By:@韩悦悦    校对完成By:韩悦悦
 
 332.   [*biblio.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/biblio.sgml)    [**参考书目**](http://postgres.cn/docs/9.3/biblio.html)    共541行   **完成**    
 翻译By:瀚高-韩悦悦    校对预定By:@ChenHuajun    校对完成By:@ChenHuajun
