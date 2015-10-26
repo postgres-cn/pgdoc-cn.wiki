@@ -189,10 +189,10 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 142	修改	1	1	待校对	待翻译	@待认领	pgrowlocks.sgml	F.27.pgrowlocks
 143	修改	1	1	待校对	待翻译	@待认领	xtypes.sgml	35.11.用户定义类型
 144	修改	1	0	待校对	待翻译	@待认领	hstore.sgml	F.16.hstore
-145	修改	147	22	完成	翻译中	@韩悦悦	recovery-config.sgml	26.恢复配置
+145	修改	147	22	完成	完成	@韩悦悦	recovery-config.sgml	26.恢复配置
 146	修改	99	0	校对中	待翻译	@待认领	high-availability.sgml	25.高可用性与负载均衡，复制
 147	修改	51	9	校对中	待翻译	@待认领	backup.sgml	24.备份与恢复
-148	修改	38	1	完成	翻译中	@韩悦悦	perform.sgml	14.性能提升技巧
+148	修改	38	1	完成	完成	@韩悦悦	perform.sgml	14.性能提升技巧
 149	修改	35	7	校对中	待翻译	@待认领	pgupgrade.sgml	pg_upgrade
 150	修改	24	13	校对中	待翻译	@待认领	textsearch.sgml	12.全文检索
 151	修改	13	0	校对中	待翻译	@待认领	array.sgml	8.15.Arrays
