@@ -168,22 +168,22 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 121	修改	7	4	待校对	待翻译	@待认领	ddl.sgml	5.数据定义
 122	修改	6	17	待校对	待翻译	@待认领	ref/reindex.sgml	REINDEX
 123	修改	6	12	待校对	待翻译	@待认领	ref/create_table_as.sgml	CREATE TABLE AS
-124	修改	6	4	待校对	待翻译	@待认领	ref/alter_materialized_view.sgml	ALTER MATERIALIZED VIEW
-125	修改	6	4	待校对	待翻译	@待认领	ref/pg_ctl-ref.sgml	pg_ctl
-126	修改	6	6	待校对	待翻译	@待认领	ref/set_constraints.sgml	SET CONSTRAINTS
-127	修改	5	4	待校对	待翻译	@待认领	ref/create_foreign_table.sgml	CREATE FOREIGN TABLE
-128	修改	5	3	待校对	待翻译	@待认领	reference.sgml	参考手册
-129	修改	5	0	待校对	待翻译	@待认领	citext.sgml	F.7.citext
-130	修改	5	4	待校对	待翻译	@待认领	ref/alter_tsdictionary.sgml	ALTER TEXT SEARCH DICTIONARY
-131	修改	5	7	待校对	待翻译	@待认领	ref/create_sequence.sgml	CREATE SEQUENCE
-132	修改	5	4	待校对	待翻译	@待认领	ref/create_index.sgml	CREATE INDEX
-133	修改	4	15	待校对	待翻译	@待认领	ref/create_cast.sgml	CREATE CAST
-134	修改	4	19	待校对	待翻译	@待认领	ref/pg_config-ref.sgml	pg_config
-135	修改	3	0	待校对	待翻译	@待认领	isn.sgml	F.19.isn
-136	修改	3	0	待校对	待翻译	@待认领	xml2.sgml	F.42.xml2
-137	修改	3	3	待校对	待翻译	@待认领	auth-delay.sgml	F.2.auth_delay
-138	修改	3	3	待校对	待翻译	@待认领	pgfreespacemap.sgml	F.26.pg_freespacemap
-139	修改	2	3	待校对	待翻译	@待认领	release.sgml	E.版本说明
+124	修改	6	4	待校对	翻译中	@韩悦悦	ref/alter_materialized_view.sgml	ALTER MATERIALIZED VIEW
+125	修改	6	4	待校对	翻译中	@韩悦悦	ref/pg_ctl-ref.sgml	pg_ctl
+126	修改	6	6	待校对	翻译中	@韩悦悦	ref/set_constraints.sgml	SET CONSTRAINTS
+127	修改	5	4	待校对	翻译中	@韩悦悦	ref/create_foreign_table.sgml	CREATE FOREIGN TABLE
+128	修改	5	3	待校对	翻译中	@韩悦悦	reference.sgml	参考手册
+129	修改	5	0	待校对	翻译中	@韩悦悦	citext.sgml	F.7.citext
+130	修改	5	4	待校对	翻译中	@韩悦悦	ref/alter_tsdictionary.sgml	ALTER TEXT SEARCH DICTIONARY
+131	修改	5	7	待校对	翻译中	@韩悦悦	ref/create_sequence.sgml	CREATE SEQUENCE
+132	修改	5	4	待校对	翻译中	@韩悦悦	ref/create_index.sgml	CREATE INDEX
+133	修改	4	15	待校对	翻译中	@韩悦悦	ref/create_cast.sgml	CREATE CAST
+134	修改	4	19	待校对	翻译中	@韩悦悦	ref/pg_config-ref.sgml	pg_config
+135	修改	3	0	待校对	翻译中	@韩悦悦	isn.sgml	F.19.isn
+136	修改	3	0	待校对	翻译中	@韩悦悦	xml2.sgml	F.42.xml2
+137	修改	3	3	待校对	完成	@韩悦悦	auth-delay.sgml	F.2.auth_delay
+138	修改	3	3	待校对	完成	@韩悦悦	pgfreespacemap.sgml	F.26.pg_freespacemap
+139	修改	2	3	待校对	完成	@韩悦悦	release.sgml	E.版本说明
 140	修改	2	0	待校对	完成	@韩悦悦	event-trigger.sgml	37.事件触发器
 141	修改	1	0	待校对	完成	@韩悦悦	passwordcheck.sgml	F.23.passwordcheck
 142	修改	1	1	待校对	完成	@韩悦悦	pgrowlocks.sgml	F.27.pgrowlocks
