@@ -159,28 +159,28 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 112	修改	12	0	待校对	待翻译	@待认领	xindex.sgml	35.14.扩展索引接口
 113	修改	11	0	待校对	待翻译	@待认领	keywords.sgml	C.SQL关键字
 114	修改	11	4	待校对	待翻译	@待认领	ref/alter_foreign_data_wrapper.sgml	ALTER FOREIGN DATA WRAPPER
-115	修改	11	14	待校对	待翻译	@待认领	ecpg.sgml	33.ECPG - 在C中嵌入SQL
-116	修改	10	5	待校对	待翻译	@待认领	ref/postgres-ref.sgml	postgres
-117	修改	8	4	待校对	待翻译	@待认领	ref/create_foreign_data_wrapper.sgml	CREATE FOREIGN DATA WRAPPER
-118	修改	8	4	待校对	待翻译	@待认领	ref/create_rule.sgml	CREATE RULE
-119	修改	7	0	待校对	待翻译	@待认领	contrib.sgml	F.额外提供的模块
-120	修改	7	4	待校对	待翻译	@待认领	ref/pg_isready.sgml	pg_isready
-121	修改	7	4	待校对	待翻译	@待认领	ddl.sgml	5.数据定义
-122	修改	6	17	待校对	待翻译	@待认领	ref/reindex.sgml	REINDEX
-123	修改	6	12	待校对	待翻译	@待认领	ref/create_table_as.sgml	CREATE TABLE AS
-124	修改	6	4	待校对	翻译中	@韩悦悦	ref/alter_materialized_view.sgml	ALTER MATERIALIZED VIEW
-125	修改	6	4	待校对	翻译中	@韩悦悦	ref/pg_ctl-ref.sgml	pg_ctl
-126	修改	6	6	待校对	翻译中	@韩悦悦	ref/set_constraints.sgml	SET CONSTRAINTS
-127	修改	5	4	待校对	翻译中	@韩悦悦	ref/create_foreign_table.sgml	CREATE FOREIGN TABLE
-128	修改	5	3	待校对	翻译中	@韩悦悦	reference.sgml	参考手册
-129	修改	5	0	待校对	翻译中	@韩悦悦	citext.sgml	F.7.citext
-130	修改	5	4	待校对	翻译中	@韩悦悦	ref/alter_tsdictionary.sgml	ALTER TEXT SEARCH DICTIONARY
-131	修改	5	7	待校对	翻译中	@韩悦悦	ref/create_sequence.sgml	CREATE SEQUENCE
-132	修改	5	4	待校对	翻译中	@韩悦悦	ref/create_index.sgml	CREATE INDEX
-133	修改	4	15	待校对	翻译中	@韩悦悦	ref/create_cast.sgml	CREATE CAST
-134	修改	4	19	待校对	翻译中	@韩悦悦	ref/pg_config-ref.sgml	pg_config
-135	修改	3	0	待校对	翻译中	@韩悦悦	isn.sgml	F.19.isn
-136	修改	3	0	待校对	翻译中	@韩悦悦	xml2.sgml	F.42.xml2
+115	修改	11	14	待校对	翻译中	@韩悦悦	ecpg.sgml	33.ECPG - 在C中嵌入SQL
+116	修改	10	5	待校对	翻译中	@韩悦悦	ref/postgres-ref.sgml	postgres
+117	修改	8	4	待校对	翻译中	@韩悦悦	ref/create_foreign_data_wrapper.sgml	CREATE FOREIGN DATA WRAPPER
+118	修改	8	4	待校对	翻译中	@韩悦悦	ref/create_rule.sgml	CREATE RULE
+119	修改	7	0	待校对	翻译中	@韩悦悦	contrib.sgml	F.额外提供的模块
+120	修改	7	4	待校对	翻译中	@韩悦悦	ref/pg_isready.sgml	pg_isready
+121	修改	7	4	待校对	翻译中	@韩悦悦	ddl.sgml	5.数据定义
+122	修改	6	17	待校对	翻译中	@韩悦悦	ref/reindex.sgml	REINDEX
+123	修改	6	12	待校对	翻译中	@韩悦悦	ref/create_table_as.sgml	CREATE TABLE AS
+124	修改	6	4	待校对	完成	@韩悦悦	ref/alter_materialized_view.sgml	ALTER MATERIALIZED VIEW
+125	修改	6	4	待校对	完成	@韩悦悦	ref/pg_ctl-ref.sgml	pg_ctl
+126	修改	6	6	待校对	完成	@韩悦悦	ref/set_constraints.sgml	SET CONSTRAINTS
+127	修改	5	4	待校对	完成	@韩悦悦	ref/create_foreign_table.sgml	CREATE FOREIGN TABLE
+128	修改	5	3	待校对	完成	@韩悦悦	reference.sgml	参考手册
+129	修改	5	0	待校对	完成	@韩悦悦	citext.sgml	F.7.citext
+130	修改	5	4	待校对	完成	@韩悦悦	ref/alter_tsdictionary.sgml	ALTER TEXT SEARCH DICTIONARY
+131	修改	5	7	待校对	完成	@韩悦悦	ref/create_sequence.sgml	CREATE SEQUENCE
+132	修改	5	4	待校对	完成	@韩悦悦	ref/create_index.sgml	CREATE INDEX
+133	修改	4	15	待校对	完成	@韩悦悦	ref/create_cast.sgml	CREATE CAST
+134	修改	4	19	待校对	完成	@韩悦悦	ref/pg_config-ref.sgml	pg_config
+135	修改	3	0	待校对	完成	@韩悦悦	isn.sgml	F.19.isn
+136	修改	3	0	待校对	完成	@韩悦悦	xml2.sgml	F.42.xml2
 137	修改	3	3	待校对	完成	@韩悦悦	auth-delay.sgml	F.2.auth_delay
 138	修改	3	3	待校对	完成	@韩悦悦	pgfreespacemap.sgml	F.26.pg_freespacemap
 139	修改	2	3	待校对	完成	@韩悦悦	release.sgml	E.版本说明
