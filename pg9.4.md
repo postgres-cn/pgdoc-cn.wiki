@@ -3,7 +3,7 @@
 PostgreSQL9.3中文手册目前处于校对阶段，以此同时，PostgreSQL9.4的翻译工作也开始展开。
 本页面对PostgreSQL9.4中文手册翻译的步骤和注意事项进行说明。
 
-## 9.3翻译项目管理上的约定
+## 9.4翻译项目管理上的约定
 1.  9.4的翻译文档(sgml)以git分支的形式存在，分支名为"9.4",而master分支对应的是9.3。   
    https://github.com/postgres-cn/pgdoc-cn/tree/9.4
 2.  9.4的分支从master分支，也就是翻译好的9.3文档，拷贝过来。
