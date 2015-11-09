@@ -139,26 +139,26 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 92	修改	25	0	待校对	待翻译	@待认领	release-old.sgml	E.184.版本 7.3.21
 93	修改	24	4	待校对	待翻译	@待认领	ref/vacuumdb.sgml	vacuumdb
 94	修改	22	0	待校对	待翻译	@待认领	release-8.3.sgml	E.54.发布8.3.23
-95	修改	21	0	待校对	待翻译	@待认领	release-8.1.sgml	E.102.版本 8.1.23
-96	修改	20	0	待校对	待翻译	@待认领	datetime.sgml	B.日期/时间支持
-97	修改	19	0	待校对	待翻译	@待认领	manage-ag.sgml	21.管理数据库
-98	修改	18	0	待校对	待翻译	@待认领	file-fdw.sgml	F.14.file_fdw
-99	修改	18	8	待校对	待翻译	@待认领	docguide.sgml	J.文档
-100	修改	18	16	待校对	待翻译	@待认领	ref/security_label.sgml	SECURITY LABEL
-101	修改	18	4	待校对	待翻译	@待认领	ref/pg_dump.sgml	pg_dump
-102	修改	17	0	待校对	待翻译	@待认领	release-8.2.sgml	E.78.版本 8.2.23
-103	修改	17	4	待校对	待翻译	@待认领	ref/createuser.sgml	createuser
-104	修改	16	5	待校对	待翻译	@待认领	ref/set.sgml	SET
-105	修改	16	4	待校对	翻译中	@韩悦悦	ref/initdb.sgml	initdb
-106	修改	16	0	待校对	翻译中	@韩悦悦	sources.sgml	49.PostgreSQL 编码约定
-107	修改	15	4	待校对	翻译中	@韩悦悦	ref/pg_dumpall.sgml	pg_dumpall
-108	修改	14	0	待校对	翻译中	@韩悦悦	trigger.sgml	36.触发器
-109	修改	14	4	待校对	翻译中	@韩悦悦	ref/create_function.sgml	CREATE FUNCTION
-110	修改	13	0	待校对	翻译中	@韩悦悦	diskusage.sgml	28.监控磁盘使用情况
-111	修改	12	0	待校对	翻译中	@韩悦悦	information_schema.sgml	34.信息模式
-112	修改	12	0	待校对	翻译中	@韩悦悦	xindex.sgml	35.14.扩展索引接口
-113	修改	11	0	待校对	翻译中	@韩悦悦	keywords.sgml	C.SQL关键字
-114	修改	11	4	待校对	翻译中	@韩悦悦	ref/alter_foreign_data_wrapper.sgml	ALTER FOREIGN DATA WRAPPER
+95	修改	21	0	待校对	翻译中	@韩悦悦	release-8.1.sgml	E.102.版本 8.1.23
+96	修改	20	0	待校对	翻译中	@韩悦悦	datetime.sgml	B.日期/时间支持
+97	修改	19	0	待校对	翻译中	@韩悦悦	manage-ag.sgml	21.管理数据库
+98	修改	18	0	待校对	翻译中	@韩悦悦	file-fdw.sgml	F.14.file_fdw
+99	修改	18	8	待校对	翻译中	@韩悦悦	docguide.sgml	J.文档
+100	修改	18	16	待校对	翻译中	@韩悦悦	ref/security_label.sgml	SECURITY LABEL
+101	修改	18	4	待校对	翻译中	@韩悦悦	ref/pg_dump.sgml	pg_dump
+102	修改	17	0	待校对	翻译中	@韩悦悦	release-8.2.sgml	E.78.版本 8.2.23
+103	修改	17	4	待校对	翻译中	@韩悦悦	ref/createuser.sgml	createuser
+104	修改	16	5	待校对	翻译中	@韩悦悦	ref/set.sgml	SET
+105	修改	16	4	待校对	完成	@韩悦悦	ref/initdb.sgml	initdb
+106	修改	16	0	待校对	完成	@韩悦悦	sources.sgml	49.PostgreSQL 编码约定
+107	修改	15	4	待校对	完成	@韩悦悦	ref/pg_dumpall.sgml	pg_dumpall
+108	修改	14	0	待校对	完成	@韩悦悦	trigger.sgml	36.触发器
+109	修改	14	4	待校对	完成	@韩悦悦	ref/create_function.sgml	CREATE FUNCTION
+110	修改	13	0	待校对	完成	@韩悦悦	diskusage.sgml	28.监控磁盘使用情况
+111	修改	12	0	待校对	完成	@韩悦悦	information_schema.sgml	34.信息模式
+112	修改	12	0	待校对	完成	@韩悦悦	xindex.sgml	35.14.扩展索引接口
+113	修改	11	0	待校对	完成	@韩悦悦	keywords.sgml	C.SQL关键字
+114	修改	11	4	待校对	完成	@韩悦悦	ref/alter_foreign_data_wrapper.sgml	ALTER FOREIGN DATA WRAPPER
 115	修改	11	14	待校对	完成	@韩悦悦	ecpg.sgml	33.ECPG - 在C中嵌入SQL
 116	修改	10	5	待校对	完成	@韩悦悦	ref/postgres-ref.sgml	postgres
 117	修改	8	4	待校对	完成	@韩悦悦	ref/create_foreign_data_wrapper.sgml	CREATE FOREIGN DATA WRAPPER
