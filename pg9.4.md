@@ -130,25 +130,25 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 83	修改	33	5	待校对	待翻译	@待认领	uuid-ossp.sgml	F.41.uuid-ossp
 84	修改	31	4	待校对	待翻译	@待认领	ref/create_trigger.sgml	CREATE TRIGGER
 85	修改	29	10	待校对	待翻译	@待认领	ref/discard.sgml	DISCARD
-86	修改	28	12	待校对	待翻译	@待认领	ref/alter_view.sgml	ALTER VIEW
-87	修改	27	27	待校对	待翻译	@待认领	sslinfo.sgml	F.35.sslinfo
-88	修改	27	1	待校对	待翻译	@待认领	plpython.sgml	43.PL/Python - Python 过程语言
-89	修改	27	0	待校对	待翻译	@待认领	indices.sgml	11.索引
-90	修改	27	0	待校对	待翻译	@待认领	fdwhandler.sgml	52.写一个外数据包
-91	修改	25	4	待校对	待翻译	@待认领	ref/pg_restore.sgml	pg_restore
-92	修改	25	0	待校对	待翻译	@待认领	release-old.sgml	E.184.版本 7.3.21
-93	修改	24	4	待校对	待翻译	@待认领	ref/vacuumdb.sgml	vacuumdb
-94	修改	22	0	待校对	待翻译	@待认领	release-8.3.sgml	E.54.发布8.3.23
-95	修改	21	0	待校对	翻译中	@韩悦悦	release-8.1.sgml	E.102.版本 8.1.23
-96	修改	20	0	待校对	翻译中	@韩悦悦	datetime.sgml	B.日期/时间支持
-97	修改	19	0	待校对	翻译中	@韩悦悦	manage-ag.sgml	21.管理数据库
-98	修改	18	0	待校对	翻译中	@韩悦悦	file-fdw.sgml	F.14.file_fdw
-99	修改	18	8	待校对	翻译中	@韩悦悦	docguide.sgml	J.文档
-100	修改	18	16	待校对	翻译中	@韩悦悦	ref/security_label.sgml	SECURITY LABEL
-101	修改	18	4	待校对	翻译中	@韩悦悦	ref/pg_dump.sgml	pg_dump
-102	修改	17	0	待校对	翻译中	@韩悦悦	release-8.2.sgml	E.78.版本 8.2.23
-103	修改	17	4	待校对	翻译中	@韩悦悦	ref/createuser.sgml	createuser
-104	修改	16	5	待校对	翻译中	@韩悦悦	ref/set.sgml	SET
+86	修改	28	12	待校对	翻译中	@韩悦悦	ref/alter_view.sgml	ALTER VIEW
+87	修改	27	27	待校对	翻译中	@韩悦悦	sslinfo.sgml	F.35.sslinfo
+88	修改	27	1	待校对	翻译中	@韩悦悦	plpython.sgml	43.PL/Python - Python 过程语言
+89	修改	27	0	待校对	翻译中	@韩悦悦	indices.sgml	11.索引
+90	修改	27	0	待校对	翻译中	@韩悦悦	fdwhandler.sgml	52.写一个外数据包
+91	修改	25	4	待校对	翻译中	@韩悦悦	ref/pg_restore.sgml	pg_restore
+92	修改	25	0	待校对	翻译中	@韩悦悦	release-old.sgml	E.184.版本 7.3.21
+93	修改	24	4	待校对	翻译中	@韩悦悦	ref/vacuumdb.sgml	vacuumdb
+94	修改	22	0	待校对	翻译中	@韩悦悦	release-8.3.sgml	E.54.发布8.3.23
+95	修改	21	0	待校对	完成	@韩悦悦	release-8.1.sgml	E.102.版本 8.1.23
+96	修改	20	0	待校对	完成	@韩悦悦	datetime.sgml	B.日期/时间支持
+97	修改	19	0	待校对	完成	@韩悦悦	manage-ag.sgml	21.管理数据库
+98	修改	18	0	待校对	完成	@韩悦悦	file-fdw.sgml	F.14.file_fdw
+99	修改	18	8	待校对	完成	@韩悦悦	docguide.sgml	J.文档
+100	修改	18	16	待校对	完成	@韩悦悦	ref/security_label.sgml	SECURITY LABEL
+101	修改	18	4	待校对	完成	@韩悦悦	ref/pg_dump.sgml	pg_dump
+102	修改	17	0	待校对	完成	@韩悦悦	release-8.2.sgml	E.78.版本 8.2.23
+103	修改	17	4	待校对	完成	@韩悦悦	ref/createuser.sgml	createuser
+104	修改	16	5	待校对	完成	@韩悦悦	ref/set.sgml	SET
 105	修改	16	4	待校对	完成	@韩悦悦	ref/initdb.sgml	initdb
 106	修改	16	0	待校对	完成	@韩悦悦	sources.sgml	49.PostgreSQL 编码约定
 107	修改	15	4	待校对	完成	@韩悦悦	ref/pg_dumpall.sgml	pg_dumpall
