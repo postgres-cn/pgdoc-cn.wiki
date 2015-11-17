@@ -115,16 +115,16 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 68	修改	82	10	待校对	待翻译	@待认领	libpq.sgml	31.libpq - C 库
 69	修改	79	24	待校对	待翻译	@待认领	auto-explain.sgml	F.3.auto_explain
 70	修改	74	0	待校对	待翻译	@待认领	pltcl.sgml	41.PL/Tcl - Tcl 过程语言
-71	修改	69	4	待校对	待翻译	@待认领	pgcrypto.sgml	F.25.pgcrypto
-72	修改	62	0	待校对	待翻译	@待认领	postgres-fdw.sgml	F.31.postgres_fdw
-73	修改	61	4	待校对	待翻译	@待认领	ref/create_table.sgml	CREATE TABLE
-74	修改	46	32	待校对	待翻译	@待认领	ref/pg_receivexlog.sgml	pg_receivexlog
-75	修改	44	4	待校对	待翻译	@待认领	pgstattuple.sgml	F.29.pgstattuple
-76	修改	38	0	待校对	翻译中	@韩悦悦	extend.sgml	35.扩展SQL
-77	修改	37	4	待校对	翻译中	@韩悦悦	ref/refresh_materialized_view.sgml	REFRESH MATERIALIZED VIEW
-78	修改	37	14	待校对	翻译中	@韩悦悦	dfunc.sgml	编译和链接动态加载的函数
-79	修改	36	2	待校对	翻译中	@韩悦悦	xfunc.sgml	35.3.用户定义的函数
-80	修改	36	6	待校对	翻译中	@韩悦悦	rules.sgml	38.规则系统
+71	修改	69	4	待校对	翻译中	@韩悦悦	pgcrypto.sgml	F.25.pgcrypto
+72	修改	62	0	待校对	翻译中	@韩悦悦	postgres-fdw.sgml	F.31.postgres_fdw
+73	修改	61	4	待校对	翻译中	@韩悦悦	ref/create_table.sgml	CREATE TABLE
+74	修改	46	32	待校对	翻译中	@韩悦悦	ref/pg_receivexlog.sgml	pg_receivexlog
+75	修改	44	4	待校对	翻译中	@韩悦悦	pgstattuple.sgml	F.29.pgstattuple
+76	修改	38	0	待校对	完成	@韩悦悦	extend.sgml	35.扩展SQL
+77	修改	37	4	待校对	完成	@韩悦悦	ref/refresh_materialized_view.sgml	REFRESH MATERIALIZED VIEW
+78	修改	37	14	待校对	完成	@韩悦悦	dfunc.sgml	编译和链接动态加载的函数
+79	修改	36	2	待校对	完成	@韩悦悦	xfunc.sgml	35.3.用户定义的函数
+80	修改	36	6	待校对	完成	@韩悦悦	rules.sgml	38.规则系统
 81	修改	35	0	待校对	完成	@韩悦悦	release-8.0.sgml	E.126.版本 8.0.26
 82	修改	34	0	待校对	完成	@韩悦悦	release-7.4.sgml	E.153.版本 7.4.30
 83	修改	33	5	待校对	完成	@韩悦悦	uuid-ossp.sgml	F.41.uuid-ossp
