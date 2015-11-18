@@ -115,11 +115,11 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 68	修改	82	10	待校对	待翻译	@待认领	libpq.sgml	31.libpq - C 库
 69	修改	79	24	待校对	待翻译	@待认领	auto-explain.sgml	F.3.auto_explain
 70	修改	74	0	待校对	待翻译	@待认领	pltcl.sgml	41.PL/Tcl - Tcl 过程语言
-71	修改	69	4	待校对	翻译中	@韩悦悦	pgcrypto.sgml	F.25.pgcrypto
-72	修改	62	0	待校对	翻译中	@韩悦悦	postgres-fdw.sgml	F.31.postgres_fdw
-73	修改	61	4	待校对	翻译中	@韩悦悦	ref/create_table.sgml	CREATE TABLE
-74	修改	46	32	待校对	翻译中	@韩悦悦	ref/pg_receivexlog.sgml	pg_receivexlog
-75	修改	44	4	待校对	翻译中	@韩悦悦	pgstattuple.sgml	F.29.pgstattuple
+71	修改	69	4	待校对	完成	@韩悦悦	pgcrypto.sgml	F.25.pgcrypto
+72	修改	62	0	待校对	完成	@韩悦悦	postgres-fdw.sgml	F.31.postgres_fdw
+73	修改	61	4	待校对	完成	@韩悦悦	ref/create_table.sgml	CREATE TABLE
+74	修改	46	32	待校对	完成	@韩悦悦	ref/pg_receivexlog.sgml	pg_receivexlog
+75	修改	44	4	待校对	完成	@韩悦悦	pgstattuple.sgml	F.29.pgstattuple
 76	修改	38	0	待校对	完成	@韩悦悦	extend.sgml	35.扩展SQL
 77	修改	37	4	待校对	完成	@韩悦悦	ref/refresh_materialized_view.sgml	REFRESH MATERIALIZED VIEW
 78	修改	37	14	待校对	完成	@韩悦悦	dfunc.sgml	编译和链接动态加载的函数
@@ -191,10 +191,10 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 144	修改	1	0	待校对	完成	@韩悦悦	hstore.sgml	F.16.hstore
 145	修改	147	22	完成	完成	@韩悦悦	recovery-config.sgml	26.恢复配置
 146	修改	99	0	校对中	完成	@韩悦悦	high-availability.sgml	25.高可用性与负载均衡，复制
-147	修改	51	9	校对中	待翻译	@待认领	backup.sgml	24.备份与恢复
+147	修改	51	9	校对中	翻译中	@韩悦悦	backup.sgml	24.备份与恢复
 148	修改	38	1	完成	完成	@韩悦悦	perform.sgml	14.性能提升技巧
-149	修改	35	7	校对中	待翻译	@待认领	pgupgrade.sgml	pg_upgrade
-150	修改	24	13	校对中	待翻译	@待认领	textsearch.sgml	12.全文检索
+149	修改	35	7	校对中	翻译中	@韩悦悦	pgupgrade.sgml	pg_upgrade
+150	修改	24	13	校对中	翻译中	@韩悦悦	textsearch.sgml	12.全文检索
 151	修改	13	0	校对中	完成	@韩悦悦	array.sgml	8.15.Arrays
 152	新增	4990	0		完成	@韩悦悦	release-9.4.sgml	
 153	新增	640	0		完成	@韩悦悦	logicaldecoding.sgml	
