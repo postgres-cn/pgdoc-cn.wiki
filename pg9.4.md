@@ -109,12 +109,12 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 62	修改	123	4	待校对	待翻译	@待认领	monitoring.sgml	27.监控数据库的活动
 63	修改	110	5	待校对	待翻译	@待认领	ref/alter_table.sgml	ALTER TABLE
 64	修改	98	5	待校对	待翻译	@待认领	pgstatstatements.sgml	F.28.pg_stat_statements
-65	修改	89	88	待校对	待翻译	@待认领	spi.sgml	44.服务器编程接口
-66	修改	89	2	待校对	待翻译	@待认领	typeconv.sgml	10.类型转换
-67	修改	88	4	待校对	待翻译	@待认领	ref/pg_basebackup.sgml	pg_basebackup
-68	修改	82	10	待校对	待翻译	@待认领	libpq.sgml	31.libpq - C 库
-69	修改	79	24	待校对	待翻译	@待认领	auto-explain.sgml	F.3.auto_explain
-70	修改	74	0	待校对	待翻译	@待认领	pltcl.sgml	41.PL/Tcl - Tcl 过程语言
+65	修改	89	88	待校对	翻译中	@韩悦悦	spi.sgml	44.服务器编程接口
+66	修改	89	2	待校对	翻译中	@韩悦悦	typeconv.sgml	10.类型转换
+67	修改	88	4	待校对	翻译中	@韩悦悦	ref/pg_basebackup.sgml	pg_basebackup
+68	修改	82	10	待校对	翻译中	@韩悦悦	libpq.sgml	31.libpq - C 库
+69	修改	79	24	待校对	翻译中	@韩悦悦	auto-explain.sgml	F.3.auto_explain
+70	修改	74	0	待校对	翻译中	@韩悦悦	pltcl.sgml	41.PL/Tcl - Tcl 过程语言
 71	修改	69	4	待校对	完成	@韩悦悦	pgcrypto.sgml	F.25.pgcrypto
 72	修改	62	0	待校对	完成	@韩悦悦	postgres-fdw.sgml	F.31.postgres_fdw
 73	修改	61	4	待校对	完成	@韩悦悦	ref/create_table.sgml	CREATE TABLE
@@ -189,10 +189,10 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 142	修改	1	1	待校对	完成	@韩悦悦	pgrowlocks.sgml	F.27.pgrowlocks
 143	修改	1	1	待校对	完成	@韩悦悦	xtypes.sgml	35.11.用户定义类型
 144	修改	1	0	待校对	完成	@韩悦悦	hstore.sgml	F.16.hstore
-145	修改	147	22	完成  	完成	@韩悦悦	recovery-config.sgml	26.恢复配置
+145	修改	147	22	完成 	完成	@韩悦悦	recovery-config.sgml	26.恢复配置
 146	修改	99	0	校对中	完成	@韩悦悦	high-availability.sgml	25.高可用性与负载均衡，复制
 147	修改	51	9	校对中	完成	@韩悦悦	backup.sgml	24.备份与恢复
-148	修改	38	1	完成  	完成	@韩悦悦	perform.sgml	14.性能提升技巧
+148	修改	38	1	完成 	完成	@韩悦悦	perform.sgml	14.性能提升技巧
 149	修改	35	7	校对中	完成	@韩悦悦	pgupgrade.sgml	pg_upgrade
 150	修改	24	13	校对中	完成	@韩悦悦	textsearch.sgml	12.全文检索
 151	修改	13	0	校对中	完成	@韩悦悦	array.sgml	8.15.Arrays
