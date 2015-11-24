@@ -105,16 +105,16 @@ NO	类型	A&M	DEL	9.3状态	9.4状态	翻译者	sgml	标题
 58	修改	138	190	待校对	待翻译	@待认领	client-auth.sgml	19.用户认证
 59	修改	129	4	待校对	待翻译	@待认领	runtime.sgml	17.服务器设置和操作
 60	修改	125	7	待校对	待翻译	@待认领	maintenance.sgml	23.日常数据库维护工作
-61	修改	125	4	待校对	待翻译	@待认领	pgbench.sgml	pgbench
-62	修改	123	4	待校对	待翻译	@待认领	monitoring.sgml	27.监控数据库的活动
-63	修改	110	5	待校对	待翻译	@待认领	ref/alter_table.sgml	ALTER TABLE
-64	修改	98	5	待校对	待翻译	@待认领	pgstatstatements.sgml	F.28.pg_stat_statements
-65	修改	89	88	待校对	翻译中	@韩悦悦	spi.sgml	44.服务器编程接口
-66	修改	89	2	待校对	翻译中	@韩悦悦	typeconv.sgml	10.类型转换
-67	修改	88	4	待校对	翻译中	@韩悦悦	ref/pg_basebackup.sgml	pg_basebackup
-68	修改	82	10	待校对	翻译中	@韩悦悦	libpq.sgml	31.libpq - C 库
-69	修改	79	24	待校对	翻译中	@韩悦悦	auto-explain.sgml	F.3.auto_explain
-70	修改	74	0	待校对	翻译中	@韩悦悦	pltcl.sgml	41.PL/Tcl - Tcl 过程语言
+61	修改	125	4	待校对	翻译中	@韩悦悦	pgbench.sgml	pgbench
+62	修改	123	4	待校对	翻译中	@韩悦悦	monitoring.sgml	27.监控数据库的活动
+63	修改	110	5	待校对	翻译中	@韩悦悦	ref/alter_table.sgml	ALTER TABLE
+64	修改	98	5	待校对	翻译中	@韩悦悦	pgstatstatements.sgml	F.28.pg_stat_statements
+65	修改	89	88	待校对	完成	@韩悦悦	spi.sgml	44.服务器编程接口
+66	修改	89	2	待校对	完成	@韩悦悦	typeconv.sgml	10.类型转换
+67	修改	88	4	待校对	完成	@韩悦悦	ref/pg_basebackup.sgml	pg_basebackup
+68	修改	82	10	待校对	完成	@韩悦悦	libpq.sgml	31.libpq - C 库
+69	修改	79	24	待校对	完成	@韩悦悦	auto-explain.sgml	F.3.auto_explain
+70	修改	74	0	待校对	完成	@韩悦悦	pltcl.sgml	41.PL/Tcl - Tcl 过程语言
 71	修改	69	4	待校对	完成	@韩悦悦	pgcrypto.sgml	F.25.pgcrypto
 72	修改	62	0	待校对	完成	@韩悦悦	postgres-fdw.sgml	F.31.postgres_fdw
 73	修改	61	4	待校对	完成	@韩悦悦	ref/create_table.sgml	CREATE TABLE
