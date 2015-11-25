@@ -403,8 +403,8 @@ PG手册由若干sgml文件（准确的说应该是sgml格式的docbook）构成
 107.   [*ref/copy.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/copy.sgml)    [**COPY**](http://postgres.cn/docs/9.3/sql-copy.html)    共975行   **完成**    
 翻译By:doudou586    校对预定By:媛媛    校对完成By:媛媛
 
-108.   [*ref/create_aggregate.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_aggregate.sgml)    [**CREATE AGGREGATE**](http://postgres.cn/docs/9.3/sql-createaggregate.html)    共318行   **待校对**    
-翻译By:doudou586    校对预定By:@待认领    校对完成By:
+108.   [*ref/create_aggregate.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_aggregate.sgml)    [**CREATE AGGREGATE**](http://postgres.cn/docs/9.3/sql-createaggregate.html)    共318行   **校对中**    
+翻译By:doudou586    校对预定By:Sterlingwong    校对完成By:
 
 109.   [*ref/create_cast.sgml*](https://github.com/postgres-cn/pgdoc-cn/edit/master/postgresql/doc/src/sgml/ref/create_cast.sgml)    [**CREATE CAST**](http://postgres.cn/docs/9.3/sql-createcast.html)    共430行   **待校对**    
 翻译By:doudou586    校对预定By:@待认领    校对完成By:
