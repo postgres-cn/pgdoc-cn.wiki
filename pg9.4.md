@@ -196,14 +196,14 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |149|修改|35|7|校对中|完成|@韩悦悦|pgupgrade.sgml|pg_upgrade|
 |150|修改|24|13|校对中|完成|@韩悦悦|textsearch.sgml|12.全文检索|
 |151|修改|13|0|校对中|完成|@韩悦悦|array.sgml|8.15.Arrays|
-|152|新增|4990|0| |完成|@韩悦悦|release-9.4.sgml|
-|153|新增|640|0| |完成|@韩悦悦|logicaldecoding.sgml|
-|154|新增|540|0| |完成|@韩悦悦|json.sgml|
-|155|新增|373|0| |完成|@韩悦悦|ref/pg_recvlogical.sgml|
-|156|新增|142|0| |完成|@韩悦悦|ref/alter_system.sgml|
-|157|新增|71|0| |完成|@韩悦悦|test-shm-mq.sgml|
-|158|新增|68|0| |完成|@韩悦悦|pgprewarm.sgml|
-|159|新增|42|0| |完成|@韩悦悦|test-decoding.sgml|
-|160|修改|11|0| |完成|@ChenHuajun|filelist.sgml|
-|161|修改|2|0| |完成|@ChenHuajun|ref/allfiles.sgml|
-|162|修改|1|14| |完成|@ChenHuajun|standalone-install.sgml|
+|152|新增|4990|0| |完成|@韩悦悦|release-9.4.sgml| |
+|153|新增|640|0| |完成|@韩悦悦|logicaldecoding.sgml| |
+|154|新增|540|0| |完成|@韩悦悦|json.sgml| |
+|155|新增|373|0| |完成|@韩悦悦|ref/pg_recvlogical.sgml| |
+|156|新增|142|0| |完成|@韩悦悦|ref/alter_system.sgml| |
+|157|新增|71|0| |完成|@韩悦悦|test-shm-mq.sgml| |
+|158|新增|68|0| |完成|@韩悦悦|pgprewarm.sgml| |
+|159|新增|42|0| |完成|@韩悦悦|test-decoding.sgml| |
+|160|修改|11|0| |完成|@ChenHuajun|filelist.sgml| |
+|161|修改|2|0| |完成|@ChenHuajun|ref/allfiles.sgml| |
+|162|修改|1|14| |完成|@ChenHuajun|standalone-install.sgml| |
