@@ -99,7 +99,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |52|修改|207|27|待校对|待翻译|@待认领|plperl.sgml|42.PL/Perl - Perl 过程语言|
 |53|修改|202|41|待校对|待翻译|@待认领|regress.sgml|30.回归测试|
 |54|修改|174|56|待校对|待翻译|@待认领|queries.sgml|7.查询|
-|55|修改|160|1|待校对|待翻译|@待认领|plpgsql.sgml|40.PL/pgSQL - SQL过程语言|
+|55|修改|160|1|待校对|翻译中|@韩悦悦|plpgsql.sgml|40.PL/pgSQL - SQL过程语言|
 |56|修改|144|57|待校对|翻译中|@韩悦悦|datatype.sgml|8.数据类型|
 |57|修改|141|12|待校对|翻译中|@韩悦悦|lobj.sgml|32.大对象|
 |58|修改|138|190|待校对|翻译中|@韩悦悦|client-auth.sgml|19.用户认证|
