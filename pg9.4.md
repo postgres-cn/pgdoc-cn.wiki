@@ -95,8 +95,8 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |48|修改|405|131|待校对|待翻译|@待认领|catalogs.sgml|47.系统表|
 |49|修改|381|0|待校对|翻译中|@韩悦悦|xaggr.sgml|35.10.用户定义聚集|
 |50|修改|322|4|待校对|翻译中|@韩悦悦|ref/create_aggregate.sgml|CREATE AGGREGATE|
-|51|修改|209|33|待校对|翻译中|@韩悦悦|ref/psql-ref.sgml|psql|
-|52|修改|207|27|待校对|翻译中|@韩悦悦|plperl.sgml|42.PL/Perl - Perl 过程语言|
+|51|修改|209|33|待校对|完成|@韩悦悦|ref/psql-ref.sgml|psql|
+|52|修改|207|27|待校对|完成|@韩悦悦|plperl.sgml|42.PL/Perl - Perl 过程语言|
 |53|修改|202|41|待校对|完成|@韩悦悦|regress.sgml|30.回归测试|
 |54|修改|174|56|待校对|完成|@韩悦悦|queries.sgml|7.查询|
 |55|修改|160|1|待校对|完成|@韩悦悦|plpgsql.sgml|40.PL/pgSQL - SQL过程语言|
