@@ -46,7 +46,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 | NO|类型|A&M|DEL|9.3状态|9.4状态|翻译者|sgml|标题|
 |---|----|---|---|------|-------|-----|-----|---|
 |1|修改|408|0|完成|完成|@韩悦悦|gin.sgml|57.GIN索引|
-|2|修改|213|1|完成|待翻译|@待领|protocol.sgml|48.前/后端协议|
+|2|修改|213|1|完成|翻译中|@韩悦悦|protocol.sgml|48.前/后端协议|
 |3|修改|181|71|完成|完成|@韩悦悦|ref/create_view.sgml|CREATE VIEW|
 |4|修改|178|0|完成|完成|@韩悦悦|gist.sgml|55.1.介绍|
 |5|修改|176|1|完成|翻译中|@ChenHuajun|syntax.sgml|4.SQL语法|
@@ -85,7 +85,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |38|修改|2|0|完成|完成|@ChenHuajun|postgres.sgml|PostgreSQL 9.3.1 中文手册|
 |39|修改|2|7|完成|完成|@ChenHuajun|nls.sgml|50.本地语言支持|
 |40|修改|0|24|完成|完成|@ChenHuajun|geqo.sgml|53.基因查询优化器|
-|41|修改|6279|0|待校对|翻译中|@韩悦悦|release-9.3.sgml|E.1.版本 9.3.1|
+|41|修改|6279|0|待校对|完成|@韩悦悦|release-9.3.sgml|E.1.版本 9.3.1|
 |42|修改|3331|4|待校对|完成|@韩悦悦|release-9.2.sgml|E.3.版本9.2.5|
 |43|修改|2898|4|待校对|完成|@韩悦悦|release-9.1.sgml|E.9.发布9.1.10|
 |44|修改|2616|4|待校对|完成|@韩悦悦|release-9.0.sgml|E.20.版本 9.0.14|
