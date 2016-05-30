@@ -8,7 +8,7 @@
 3. 由于彭老师翻译的版本整体质量更好，翻译基线以彭老师的版本为主，彭老师版本中未翻译的部分采用当前的版本。基线详细参见后面的[作业分工及进度]
 
 ## 9.5翻译项目管理上的约定
-1.  9.5的翻译文档(sgml)当前以master分支的形式存在(原来的master分支已移到"9.3"分支)。    
+1.  9.5的翻译文档(sgml)当前以master分支的形式存在    
    https://github.com/postgres-cn/pgdoc-cn/
 2.  9.5的初始内容为9.4.4已翻译的sgml和9.5.3新增的sgml。
 3.  9.5.3新增sgml的翻译
@@ -33,11 +33,12 @@
 
 ### 3.翻译sgml并提交
 由于翻译工作需要小心处理，不推荐在Github上进行在线翻译，修改量很少可以立即完成的sgml文件可以例外。 
+
 1. 通过git从原始库获取sgml    
 2. 修改sgml并保存本地提交    
 3. 通过git将修改push到你的github仓库的master分支   
 4. 从你的github仓库的master分支发pull request到原始库的master分支   
-基本操作步骤可参考下面(这个例子是针对9.4分支的，务必注意)。   
+具体操作步骤可参考下面。   
 http://blog.chinaunix.net/uid-20726500-id-5150100.html
 
 ### 4.状态更新
@@ -59,7 +60,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |8|1465|MOD|25|0|pengyw|待翻译|待认领|backup.sgml|
 |9|244|MOD|20|0|pengyw|翻译中|Alisa8|bgworker.sgml|
 |10|541|相同|0|0|pengyw|不用翻||biblio.sgml|
-|11|360|MOD|6|0|pengyw|待翻译|待认领|bki.sgml|
+|11|360|MOD|6|0|pengyw|完成|ChenHuajun|bki.sgml|
 |12|813|NEW|813|0|新增|待翻译|待认领|brin.sgml|
 |13|58|相同|0|0|pengyw|不用翻||btree-gin.sgml|
 |14|110|相同|0|0|pengyw|不用翻||btree-gist.sgml|
