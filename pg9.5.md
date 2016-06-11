@@ -24,6 +24,9 @@
     http://postgres.cn/docs/9.5
 6.  有任何问题可以发行Issues，或到翻译QQ群:309292849进行讨论。
 
+## 翻译的注意点
+编辑sgml文件时，有一些必须注意的地方。翻译者务必事先阅读[翻译的注意点](https://github.com/postgres-cn/pgdoc-cn/wiki/translating_rule)。
+
 ## 翻译步骤
 ### 1.登录github
 如果还没有github账号，先注册一个，然后登录。
