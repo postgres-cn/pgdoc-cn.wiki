@@ -60,7 +60,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |5|790|相同|0|0|pengyw|不用翻||array.sgml|
 |6|65|相同|0|0|pengyw|不用翻||auth-delay.sgml|
 |7|263|相同|0|0|pengyw|不用翻||auto-explain.sgml|
-|8|1465|MOD|25|0|pengyw|待翻译|待认领|backup.sgml|
+|8|1465|MOD|25|0|pengyw|翻译中|HighGoDB-yinminmin|backup.sgml|
 |9|244|MOD|20|0|pengyw|完成|HighGoDB-yinminmin|bgworker.sgml|
 |10|541|相同|0|0|pengyw|不用翻||biblio.sgml|
 |11|360|MOD|6|0|pengyw|完成|ChenHuajun|bki.sgml|
