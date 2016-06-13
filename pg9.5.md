@@ -60,14 +60,14 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |5|790|相同|0|0|pengyw|不用翻||array.sgml|
 |6|65|相同|0|0|pengyw|不用翻||auth-delay.sgml|
 |7|263|相同|0|0|pengyw|不用翻||auto-explain.sgml|
-|8|1465|MOD|25|0|pengyw|翻译中|HighGoDB-yinminmin|backup.sgml|
+|8|1465|MOD|25|0|pengyw|完成|HighGoDB-yinminmin|backup.sgml|
 |9|244|MOD|20|0|pengyw|完成|HighGoDB-yinminmin|bgworker.sgml|
 |10|541|相同|0|0|pengyw|不用翻||biblio.sgml|
 |11|360|MOD|6|0|pengyw|完成|ChenHuajun|bki.sgml|
 |12|813|NEW|813|0|新增|待翻译|待认领|brin.sgml|
 |13|58|相同|0|0|pengyw|不用翻||btree-gin.sgml|
 |14|110|相同|0|0|pengyw|不用翻||btree-gist.sgml|
-|15|10041|MOD|717|132|pengyw|待翻译|待认领|catalogs.sgml|
+|15|10041|MOD|717|132|pengyw|翻译中|HighGoDB-yinminmin|catalogs.sgml|
 |16|1540|相同|0|0|pengyw|不用翻||charset.sgml|
 |17|95|相同|0|0|pengyw|不用翻||chkpass.sgml|
 |18|260|相同|0|0|pengyw|不用翻||citext.sgml|
