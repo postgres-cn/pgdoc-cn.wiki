@@ -67,7 +67,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |12|813|NEW|813|0|新增|待翻译|待认领|brin.sgml|
 |13|58|相同|0|0|pengyw|不用翻||btree-gin.sgml|
 |14|110|相同|0|0|pengyw|不用翻||btree-gist.sgml|
-|15|10041|MOD|717|132|pengyw|翻译中|HighGoDB-yinminmin|catalogs.sgml|
+|15|10041|MOD|717|132|pengyw|完成|HighGoDB-yinminmin|catalogs.sgml|
 |16|1540|相同|0|0|pengyw|不用翻||charset.sgml|
 |17|95|相同|0|0|pengyw|不用翻||chkpass.sgml|
 |18|260|相同|0|0|pengyw|不用翻||citext.sgml|
