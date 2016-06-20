@@ -72,10 +72,10 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |17|95|相同|0|0|pengyw|不用翻||chkpass.sgml|
 |18|260|相同|0|0|pengyw|不用翻||citext.sgml|
 |19|1708|MOD|44|10|pengyw|完成|HighGoDB-yinminmin|client-auth.sgml|
-|20|7807|MOD|359|92|pengyw|翻译中|HighGoDB-yinminmin|config.sgml|
+|20|7807|MOD|359|92|pengyw|完成|HighGoDB-yinminmin|config.sgml|
 |21|26|相同|0|0|pengyw|不用翻||contacts.sgml|
 |22|230|相同|0|0|pengyw|不用翻||contrib-spi.sgml|
-|23|208|MOD|2|9|pengyw|待翻译|待认领|contrib.sgml|
+|23|208|MOD|2|9|pengyw|翻译中|HighGoDB-yinminmin|contrib.sgml|
 |24|417|MOD|2|3|pengyw|待翻译|待认领|cube.sgml|
 |25|341|NEW|341|0|新增|待翻译|待认领|custom-scan.sgml|
 |26|4779|MOD|77|0|pengyw|待翻译|待认领|datatype.sgml|
