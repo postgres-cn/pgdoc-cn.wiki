@@ -80,8 +80,8 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |25|341|NEW|341|0|新增|待翻译|待认领|custom-scan.sgml|
 |26|4779|MOD|77|0|pengyw|完成|HighGoDB-yinminmin|datatype.sgml|
 |27|599|相同|0|0|pengyw|不用翻||datetime.sgml|
-|28|2109|MOD|13|0|pengyw|翻译中|HighGoDB-yinminmin|dblink.sgml|
-|29|3625|MOD|460|11|pengyw|待翻译|待认领|ddl.sgml|
+|28|2109|MOD|13|0|pengyw|完成|HighGoDB-yinminmin|dblink.sgml|
+|29|3625|MOD|460|11|pengyw|翻译中|HighGoDB-yinminmin|ddl.sgml|
 |30|280|MOD|0|21|pengyw|待翻译|待认领|dfunc.sgml|
 |31|85|相同|0|0|pengyw|不用翻||dict-int.sgml|
 |32|149|相同|0|0|pengyw|不用翻||dict-xsyn.sgml|
