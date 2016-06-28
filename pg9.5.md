@@ -82,12 +82,12 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |27|599|相同|0|0|pengyw|不用翻||datetime.sgml|
 |28|2109|MOD|13|0|pengyw|完成|HighGoDB-yinminmin|dblink.sgml|
 |29|3625|MOD|460|11|pengyw|完成|HighGoDB-yinminmin|ddl.sgml|
-|30|280|MOD|0|21|pengyw|翻译中|HighGoDB-yinminmin|dfunc.sgml|
+|30|280|MOD|0|21|pengyw|完成|HighGoDB-yinminmin|dfunc.sgml|
 |31|85|相同|0|0|pengyw|不用翻||dict-int.sgml|
 |32|149|相同|0|0|pengyw|不用翻||dict-xsyn.sgml|
 |33|144|相同|0|0|pengyw|不用翻||diskusage.sgml|
 |34|255|相同|0|0|pengyw|不用翻||dml.sgml|
-|35|1288|MOD|28|21|pengyw|待翻译|待认领|docguide.sgml|
+|35|1288|MOD|28|21|pengyw|翻译中|HighGoDB-yinminmin|docguide.sgml|
 |36|193|MOD|1|0|pengyw|待翻译|待认领|earthdistance.sgml|
 |37|9666|MOD|11|0|pengyw|待翻译|待认领|ecpg.sgml|
 |38|89|相同|0|0|pengyw|不用翻||errcodes.sgml|
