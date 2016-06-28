@@ -89,9 +89,9 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |34|255|相同|0|0|pengyw|不用翻||dml.sgml|
 |35|1288|MOD|28|21|pengyw|完成|HighGoDB-yinminmin|docguide.sgml|
 |36|193|MOD|1|0|pengyw|完成|HighGoDB-yinminmin|earthdistance.sgml|
-|37|9666|MOD|11|0|pengyw|翻译中|HighGoDB-yinminmin|ecpg.sgml|
+|37|9666|MOD|11|0|pengyw|完成|HighGoDB-yinminmin|ecpg.sgml|
 |38|89|相同|0|0|pengyw|不用翻||errcodes.sgml|
-|39|1119|MOD|305|2|pengyw|待翻译|待认领|event-trigger.sgml|
+|39|1119|MOD|305|2|pengyw|翻译中|HighGoDB-yinminmin|event-trigger.sgml|
 |40|1234|相同|0|0|pengyw|不用翻||extend.sgml|
 |41|242|MOD|5|0|pengyw|待翻译|待认领|external-projects.sgml|
 |42|1366|MOD|440|0|pengyw|待翻译|待认领|fdwhandler.sgml|
