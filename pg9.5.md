@@ -93,7 +93,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |38|89|相同|0|0|pengyw|不用翻||errcodes.sgml|
 |39|1119|MOD|305|2|pengyw|完成|HighGoDB-yinminmin|event-trigger.sgml|
 |40|1234|相同|0|0|pengyw|不用翻||extend.sgml|
-|41|242|MOD|5|0|pengyw|翻译中|HighGoDB-yinminmin|external-projects.sgml|
+|41|242|MOD|5|0|pengyw|完成|HighGoDB-yinminmin|external-projects.sgml|
 |42|1366|MOD|440|0|pengyw|待翻译|待认领|fdwhandler.sgml|
 |43|158|相同|0|0|pengyw|不用翻||features.sgml|
 |44|249|相同|0|0|pengyw|不用翻||file-fdw.sgml|
