@@ -98,7 +98,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |43|158|相同|0|0|pengyw|不用翻||features.sgml|
 |44|249|相同|0|0|pengyw|不用翻||file-fdw.sgml|
 |45|210|MOD|7|6|9.4.4|完成|Chenhujun|filelist.sgml|
-|46|18720|MOD|1239|57|pengyw|翻译中|HighGoDB-yinminmin|func.sgml|
+|46|18720|MOD|1239|57|pengyw|完成|HighGoDB-yinminmin|func.sgml|
 |47|238|MOD|11|0|pengyw|待翻译|待认领|fuzzystrmatch.sgml|
 |48|336|相同|0|0|pengyw|不用翻||geqo.sgml|
 |49|935|MOD|19|0|pengyw|待翻译|待认领|gin.sgml|
