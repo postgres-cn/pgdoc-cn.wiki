@@ -408,5 +408,5 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |353|467|相同|0|0|pengyw|不用翻||xml2.sgml|
 |354|466|相同|0|0|pengyw|不用翻||xoper.sgml|
 |355|239|相同|0|0|pengyw|不用翻||xplang.sgml|
-|356|376|MOD|101|5|pengyw|待翻译|待认领|xtypes.sgml|
+|356|376|MOD|101|5|pengyw|完成|Chenhuajun|xtypes.sgml|
 ||341870||25534|1102|||||
