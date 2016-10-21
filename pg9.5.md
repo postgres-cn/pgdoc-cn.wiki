@@ -368,7 +368,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |313|9966|MOD|1545|0|9.4.4|待翻译|待认领|release-9.2.sgml|
 |314|10241|MOD|1704|0|9.4.4|待翻译|待认领|release-9.3.sgml|
 |315|8144|MOD|3154|0|9.4.4|待翻译|待认领|release-9.4.sgml|
-|316|4684|NEW|4684|0|新增|待翻译|待认领|release-9.5.sgml|
+|316|4684|NEW|4684|0|新增|翻译中|瀚高-韩悦悦|release-9.5.sgml|
 |317|6657|相同|0|0|9.4.4|不用翻||release-old.sgml|
 |318|90|MOD|2|0|9.4.4|待翻译|待认领|release.sgml|
 |319|96|NEW|96|0|新增|待翻译|待认领|replication-origins.sgml|
