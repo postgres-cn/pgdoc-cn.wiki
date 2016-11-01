@@ -64,7 +64,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |9|244|MOD|20|0|pengyw|完成|HighGoDB-yinminmin|bgworker.sgml|
 |10|541|相同|0|0|pengyw|不用翻||biblio.sgml|
 |11|360|MOD|6|0|pengyw|完成|ChenHuajun|bki.sgml|
-|12|813|NEW|813|0|新增|待翻译|待认领|brin.sgml|
+|12|813|NEW|813|0|新增|翻译中|瀚高-韩悦悦|brin.sgml|
 |13|58|相同|0|0|pengyw|不用翻||btree-gin.sgml|
 |14|110|相同|0|0|pengyw|不用翻||btree-gist.sgml|
 |15|10041|MOD|717|132|pengyw|完成|HighGoDB-yinminmin|catalogs.sgml|
@@ -77,7 +77,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |22|230|相同|0|0|pengyw|不用翻||contrib-spi.sgml|
 |23|208|MOD|2|9|pengyw|完成|HighGoDB-yinminmin|contrib.sgml|
 |24|417|MOD|2|3|pengyw|完成|HighGoDB-yinminmin|cube.sgml|
-|25|341|NEW|341|0|新增|待翻译|待认领|custom-scan.sgml|
+|25|341|NEW|341|0|新增|翻译中|瀚高-韩悦悦|custom-scan.sgml|
 |26|4779|MOD|77|0|pengyw|完成|HighGoDB-yinminmin|datatype.sgml|
 |27|599|相同|0|0|pengyw|不用翻||datetime.sgml|
 |28|2109|MOD|13|0|pengyw|完成|HighGoDB-yinminmin|dblink.sgml|
@@ -178,7 +178,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |123|124|MOD|8|0|pengyw|待翻译|待认领|ref/alter_opclass.sgml|
 |124|131|MOD|5|0|pengyw|待翻译|待认领|ref/alter_operator.sgml|
 |125|358|MOD|14|0|pengyw|待翻译|待认领|ref/alter_opfamily.sgml|
-|126|138|NEW|138|0|新增|待翻译|待认领|ref/alter_policy.sgml|
+|126|138|NEW|138|0|新增|翻译中|瀚高-韩悦悦|ref/alter_policy.sgml|
 |127|354|MOD|33|0|pengyw|待翻译|待认领|ref/alter_role.sgml|
 |128|105|相同|0|0|pengyw|不用翻||ref/alter_rule.sgml|
 |129|100|MOD|1|0|pengyw|待翻译|待认领|ref/alter_schema.sgml|
@@ -368,7 +368,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |313|9966|MOD|1545|0|9.4.4|待翻译|待认领|release-9.2.sgml|
 |314|10241|MOD|1704|0|9.4.4|待翻译|待认领|release-9.3.sgml|
 |315|8144|MOD|3154|0|9.4.4|待翻译|待认领|release-9.4.sgml|
-|316|4684|NEW|4684|0|新增|翻译中|瀚高-韩悦悦|release-9.5.sgml|
+|316|4684|NEW|4684|0|新增|完成|瀚高-韩悦悦|release-9.5.sgml|
 |317|6657|相同|0|0|9.4.4|不用翻||release-old.sgml|
 |318|90|MOD|2|0|9.4.4|完成|Chenhuajun|release.sgml|
 |319|96|NEW|96|0|新增|待翻译|待认领|replication-origins.sgml|
