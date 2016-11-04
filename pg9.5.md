@@ -64,7 +64,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |9|244|MOD|20|0|pengyw|完成|HighGoDB-yinminmin|bgworker.sgml|
 |10|541|相同|0|0|pengyw|不用翻||biblio.sgml|
 |11|360|MOD|6|0|pengyw|完成|ChenHuajun|bki.sgml|
-|12|813|NEW|813|0|新增|翻译中|瀚高-韩悦悦|brin.sgml|
+|12|813|NEW|813|0|新增|完成|瀚高-韩悦悦|brin.sgml|
 |13|58|相同|0|0|pengyw|不用翻||btree-gin.sgml|
 |14|110|相同|0|0|pengyw|不用翻||btree-gist.sgml|
 |15|10041|MOD|717|132|pengyw|完成|HighGoDB-yinminmin|catalogs.sgml|
@@ -77,7 +77,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |22|230|相同|0|0|pengyw|不用翻||contrib-spi.sgml|
 |23|208|MOD|2|9|pengyw|完成|HighGoDB-yinminmin|contrib.sgml|
 |24|417|MOD|2|3|pengyw|完成|HighGoDB-yinminmin|cube.sgml|
-|25|341|NEW|341|0|新增|翻译中|瀚高-韩悦悦|custom-scan.sgml|
+|25|341|NEW|341|0|新增|完成|瀚高-韩悦悦|custom-scan.sgml|
 |26|4779|MOD|77|0|pengyw|完成|HighGoDB-yinminmin|datatype.sgml|
 |27|599|相同|0|0|pengyw|不用翻||datetime.sgml|
 |28|2109|MOD|13|0|pengyw|完成|HighGoDB-yinminmin|dblink.sgml|
@@ -178,7 +178,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |123|124|MOD|8|0|pengyw|待翻译|待认领|ref/alter_opclass.sgml|
 |124|131|MOD|5|0|pengyw|待翻译|待认领|ref/alter_operator.sgml|
 |125|358|MOD|14|0|pengyw|待翻译|待认领|ref/alter_opfamily.sgml|
-|126|138|NEW|138|0|新增|翻译中|瀚高-韩悦悦|ref/alter_policy.sgml|
+|126|138|NEW|138|0|新增|完成|瀚高-韩悦悦|ref/alter_policy.sgml|
 |127|354|MOD|33|0|pengyw|待翻译|待认领|ref/alter_role.sgml|
 |128|105|相同|0|0|pengyw|不用翻||ref/alter_rule.sgml|
 |129|100|MOD|1|0|pengyw|待翻译|待认领|ref/alter_schema.sgml|
@@ -224,7 +224,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |169|323|MOD|2|0|pengyw|待翻译|待认领|ref/create_opclass.sgml|
 |170|296|相同|0|0|pengyw|不用翻||ref/create_operator.sgml|
 |171|118|相同|0|0|pengyw|不用翻||ref/create_opfamily.sgml|
-|172|442|NEW|442|0|新增|待翻译|待认领|ref/create_policy.sgml|
+|172|442|NEW|442|0|新增|翻译中|瀚高-韩悦悦|ref/create_policy.sgml|
 |173|501|MOD|17|0|pengyw|待翻译|待认领|ref/create_role.sgml|
 |174|305|MOD|5|0|pengyw|待翻译|待认领|ref/create_rule.sgml|
 |175|227|MOD|10|0|pengyw|待翻译|待认领|ref/create_schema.sgml|
@@ -233,7 +233,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |178|1534|MOD|92|14|pengyw|待翻译|待认领|ref/create_table.sgml|
 |179|355|MOD|12|0|pengyw|待翻译|待认领|ref/create_table_as.sgml|
 |180|174|MOD|1|0|pengyw|待翻译|待认领|ref/create_tablespace.sgml|
-|181|207|NEW|207|0|新增|待翻译|待认领|ref/create_transform.sgml|
+|181|207|NEW|207|0|新增|翻译中|瀚高-韩悦悦|ref/create_transform.sgml|
 |182|587|MOD|5|0|pengyw|待翻译|待认领|ref/create_trigger.sgml|
 |183|126|相同|0|0|pengyw|不用翻||ref/create_tsconfig.sgml|
 |184|141|相同|0|0|pengyw|不用翻||ref/create_tsdictionary.sgml|
@@ -270,7 +270,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |215|146|相同|0|0|pengyw|不用翻||ref/drop_operator.sgml|
 |216|136|相同|0|0|pengyw|不用翻||ref/drop_opfamily.sgml|
 |217|124|MOD|8|0|pengyw|待翻译|待认领|ref/drop_owned.sgml|
-|218|108|NEW|108|0|新增|待翻译|待认领|ref/drop_policy.sgml|
+|218|108|NEW|108|0|新增|翻译中|瀚高-韩悦悦|ref/drop_policy.sgml|
 |219|122|MOD|4|0|pengyw|待翻译|待认领|ref/drop_role.sgml|
 |220|121|相同|0|0|pengyw|不用翻||ref/drop_rule.sgml|
 |221|120|相同|0|0|pengyw|不用翻||ref/drop_schema.sgml|
@@ -278,7 +278,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |223|112|相同|0|0|pengyw|不用翻||ref/drop_server.sgml|
 |224|127|相同|0|0|pengyw|不用翻||ref/drop_table.sgml|
 |225|110|相同|0|0|pengyw|不用翻||ref/drop_tablespace.sgml|
-|226|123|NEW|123|0|新增|待翻译|待认领|ref/drop_transform.sgml|
+|226|123|NEW|123|0|新增|翻译中|瀚高-韩悦悦|ref/drop_transform.sgml|
 |227|125|相同|0|0|pengyw|不用翻||ref/drop_trigger.sgml|
 |228|119|相同|0|0|pengyw|不用翻||ref/drop_tsconfig.sgml|
 |229|118|相同|0|0|pengyw|不用翻||ref/drop_tsdictionary.sgml|
@@ -297,7 +297,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |242|440|相同|0|0|pengyw|不用翻||ref/explain.sgml|
 |243|418|相同|0|0|pengyw|不用翻||ref/fetch.sgml|
 |244|681|MOD|20|0|pengyw|待翻译|待认领|ref/grant.sgml|
-|245|168|NEW|168|0|新增|待翻译|待认领|ref/import_foreign_schema.sgml|
+|245|168|NEW|168|0|新增|翻译中|瀚高-韩悦悦|ref/import_foreign_schema.sgml|
 |246|456|相同|0|0|pengyw|不用翻||ref/initdb.sgml|
 |247|709|MOD|494|0|pengyw|待翻译|待认领|ref/insert.sgml|
 |248|136|相同|0|0|pengyw|不用翻||ref/listen.sgml|
