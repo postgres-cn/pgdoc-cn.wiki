@@ -224,7 +224,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |169|323|MOD|2|0|pengyw|待翻译|待认领|ref/create_opclass.sgml|
 |170|296|相同|0|0|pengyw|不用翻||ref/create_operator.sgml|
 |171|118|相同|0|0|pengyw|不用翻||ref/create_opfamily.sgml|
-|172|442|NEW|442|0|新增|翻译中|瀚高-韩悦悦|ref/create_policy.sgml|
+|172|442|NEW|442|0|新增|完成|瀚高-韩悦悦|ref/create_policy.sgml|
 |173|501|MOD|17|0|pengyw|待翻译|待认领|ref/create_role.sgml|
 |174|305|MOD|5|0|pengyw|待翻译|待认领|ref/create_rule.sgml|
 |175|227|MOD|10|0|pengyw|待翻译|待认领|ref/create_schema.sgml|
@@ -233,7 +233,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |178|1534|MOD|92|14|pengyw|待翻译|待认领|ref/create_table.sgml|
 |179|355|MOD|12|0|pengyw|待翻译|待认领|ref/create_table_as.sgml|
 |180|174|MOD|1|0|pengyw|待翻译|待认领|ref/create_tablespace.sgml|
-|181|207|NEW|207|0|新增|翻译中|瀚高-韩悦悦|ref/create_transform.sgml|
+|181|207|NEW|207|0|新增|完成|瀚高-韩悦悦|ref/create_transform.sgml|
 |182|587|MOD|5|0|pengyw|待翻译|待认领|ref/create_trigger.sgml|
 |183|126|相同|0|0|pengyw|不用翻||ref/create_tsconfig.sgml|
 |184|141|相同|0|0|pengyw|不用翻||ref/create_tsdictionary.sgml|
@@ -270,7 +270,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |215|146|相同|0|0|pengyw|不用翻||ref/drop_operator.sgml|
 |216|136|相同|0|0|pengyw|不用翻||ref/drop_opfamily.sgml|
 |217|124|MOD|8|0|pengyw|待翻译|待认领|ref/drop_owned.sgml|
-|218|108|NEW|108|0|新增|翻译中|瀚高-韩悦悦|ref/drop_policy.sgml|
+|218|108|NEW|108|0|新增|完成|瀚高-韩悦悦|ref/drop_policy.sgml|
 |219|122|MOD|4|0|pengyw|待翻译|待认领|ref/drop_role.sgml|
 |220|121|相同|0|0|pengyw|不用翻||ref/drop_rule.sgml|
 |221|120|相同|0|0|pengyw|不用翻||ref/drop_schema.sgml|
@@ -278,7 +278,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |223|112|相同|0|0|pengyw|不用翻||ref/drop_server.sgml|
 |224|127|相同|0|0|pengyw|不用翻||ref/drop_table.sgml|
 |225|110|相同|0|0|pengyw|不用翻||ref/drop_tablespace.sgml|
-|226|123|NEW|123|0|新增|翻译中|瀚高-韩悦悦|ref/drop_transform.sgml|
+|226|123|NEW|123|0|新增|完成|瀚高-韩悦悦|ref/drop_transform.sgml|
 |227|125|相同|0|0|pengyw|不用翻||ref/drop_trigger.sgml|
 |228|119|相同|0|0|pengyw|不用翻||ref/drop_tsconfig.sgml|
 |229|118|相同|0|0|pengyw|不用翻||ref/drop_tsdictionary.sgml|
@@ -297,7 +297,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |242|440|相同|0|0|pengyw|不用翻||ref/explain.sgml|
 |243|418|相同|0|0|pengyw|不用翻||ref/fetch.sgml|
 |244|681|MOD|20|0|pengyw|待翻译|待认领|ref/grant.sgml|
-|245|168|NEW|168|0|新增|翻译中|瀚高-韩悦悦|ref/import_foreign_schema.sgml|
+|245|168|NEW|168|0|新增|完成|瀚高-韩悦悦|ref/import_foreign_schema.sgml|
 |246|456|相同|0|0|pengyw|不用翻||ref/initdb.sgml|
 |247|709|MOD|494|0|pengyw|待翻译|待认领|ref/insert.sgml|
 |248|136|相同|0|0|pengyw|不用翻||ref/listen.sgml|
@@ -316,7 +316,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |261|383|MOD|14|0|pengyw|待翻译|待认领|ref/pg_recvlogical.sgml|
 |262|227|MOD|21|0|pengyw|待翻译|待认领|ref/pg_resetxlog.sgml|
 |263|907|MOD|23|10|pengyw|待翻译|待认领|ref/pg_restore.sgml|
-|264|242|NEW|242|0|新增|待翻译|待认领|ref/pg_rewind.sgml|
+|264|242|NEW|242|0|新增|翻译中|瀚高-韩悦悦|ref/pg_rewind.sgml|
 |265|234|MOD|20|0|pengyw|待翻译|待认领|ref/pg_xlogdump.sgml|
 |266|200|MOD|5|13|pengyw|待翻译|待认领|ref/pgarchivecleanup.sgml|
 |267|1184|MOD|148|0|pengyw|待翻译|待认领|ref/pgbench.sgml|
@@ -371,7 +371,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |316|4684|NEW|4684|0|新增|完成|瀚高-韩悦悦|release-9.5.sgml|
 |317|6657|相同|0|0|9.4.4|不用翻||release-old.sgml|
 |318|90|MOD|2|0|9.4.4|完成|Chenhuajun|release.sgml|
-|319|96|NEW|96|0|新增|待翻译|待认领|replication-origins.sgml|
+|319|96|NEW|96|0|新增|翻译中|瀚高-韩悦悦|replication-origins.sgml|
 |320|330|相同|0|0|pengyw|不用翻||rowtypes.sgml|
 |321|2468|MOD|29|0|pengyw|待翻译|待认领|rules.sgml|
 |322|2421|MOD|95|2|pengyw|待翻译|待认领|runtime.sgml|
@@ -388,14 +388,14 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |333|1025|MOD|164|0|pengyw|待翻译|待认领|storage.sgml|
 |334|2666|MOD|66|35|pengyw|待翻译|待认领|syntax.sgml|
 |335|835|相同|0|0|pengyw|不用翻||tablefunc.sgml|
-|336|301|NEW|301|0|新增|待翻译|待认领|tablesample-method.sgml|
+|336|301|NEW|301|0|新增|翻译中|瀚高-韩悦悦|tablesample-method.sgml|
 |337|71|相同|0|0|pengyw|不用翻||tcn.sgml|
 |338|42|相同|0|0|pengyw|不用翻||test-decoding.sgml|
 |339|3628|MOD|24|48|pengyw|待翻译|待认领|textsearch.sgml|
 |340|873|MOD|40|4|pengyw|待翻译|待认领|trigger.sgml|
 |341|203|相同|0|0|pengyw|不用翻||tsearch2.sgml|
-|342|63|NEW|63|0|新增|待翻译|待认领|tsm-system-rows.sgml|
-|343|65|NEW|65|0|新增|待翻译|待认领|tsm-system-time.sgml|
+|342|63|NEW|63|0|新增|翻译中|瀚高-韩悦悦|tsm-system-rows.sgml|
+|343|65|NEW|65|0|新增|翻译中|瀚高-韩悦悦|tsm-system-time.sgml|
 |344|1081|MOD|4|0|pengyw|待翻译|待认领|typeconv.sgml|
 |345|191|MOD|39|0|pengyw|待翻译|待认领|unaccent.sgml|
 |346|511|MOD|75|0|pengyw|待翻译|待认领|user-manag.sgml|
