@@ -99,11 +99,11 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |44|249|相同|0|0|pengyw|不用翻||file-fdw.sgml|
 |45|210|MOD|7|6|9.4.4|完成|Chenhujun|filelist.sgml|
 |46|18720|MOD|1239|57|pengyw|完成|HighGoDB-yinminmin|func.sgml|
-|47|238|MOD|11|0|pengyw|待翻译|待认领|fuzzystrmatch.sgml|
+|47|238|MOD|11|0|pengyw|翻译中|瀚高-韩悦悦|fuzzystrmatch.sgml|
 |48|336|相同|0|0|pengyw|不用翻||geqo.sgml|
-|49|935|MOD|19|0|pengyw|待翻译|待认领|gin.sgml|
-|50|1012|MOD|102|14|pengyw|待翻译|待认领|gist.sgml|
-|51|2330|MOD|49|0|pengyw|待翻译|待认领|high-availability.sgml|
+|49|935|MOD|19|0|pengyw|翻译中|瀚高-韩悦悦|gin.sgml|
+|50|1012|MOD|102|14|pengyw|翻译中|瀚高-韩悦悦|gist.sgml|
+|51|2330|MOD|49|0|pengyw|翻译中|瀚高-韩悦悦|high-availability.sgml|
 |52|222|相同|0|0|pengyw|不用翻||history.sgml|
 |53|655|MOD|42|0|pengyw|待翻译|待认领|hstore.sgml|
 |54|1142|MOD|8|0|pengyw|待翻译|待认领|indexam.sgml|
