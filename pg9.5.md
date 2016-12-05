@@ -16,7 +16,7 @@
 4.  9.5.3修改sgml的翻译  
    3.1 使用工具对比英文版9.5.3和英文版9.4.4中某个要翻译的sgml，看看做了哪些修改    
    3.2 把英文版9.5.3中的修改内容反映(翻译并合并)到github的sgml文件中。   
-   3.3 如果对应的9.4.4的sgml中有英文原文的注释(即翻译基线为“9.4.4”的sgml)，遵照之前翻译的格式约定，追加或更新英文注释；如果对应的9.4.4的sgml中没有英文原文的注释(即翻译基线为“pengyw”的sgml)，暂时不加，后面通过脚本自动生成。 
+   3.3 如果对应的9.4.4的sgml中有英文原文的注释(即翻译基线为“9.4.4”的sgml)，遵照之前翻译的格式约定，追加或更新英文注释；如果对应的9.4.4的sgml中没有英文原文的注释(即翻译基线为“pengyw”的sgml)，追加英文注释。 
    可以参考这个翻译好的alter_tablespace.sgml的例子:     
    https://github.com/postgres-cn/pgdoc-cn/pull/31/files    
    注)对比工具常用的有bcompare，WinMerge和Notepad++的compare插件等。  
@@ -99,24 +99,24 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |44|249|相同|0|0|pengyw|不用翻||file-fdw.sgml|
 |45|210|MOD|7|6|9.4.4|完成|Chenhujun|filelist.sgml|
 |46|18720|MOD|1239|57|pengyw|完成|HighGoDB-yinminmin|func.sgml|
-|47|238|MOD|11|0|pengyw|翻译中|瀚高-韩悦悦|fuzzystrmatch.sgml|
+|47|238|MOD|11|0|pengyw|完成|瀚高-韩悦悦|fuzzystrmatch.sgml|
 |48|336|相同|0|0|pengyw|不用翻||geqo.sgml|
-|49|935|MOD|19|0|pengyw|翻译中|瀚高-韩悦悦|gin.sgml|
-|50|1012|MOD|102|14|pengyw|翻译中|瀚高-韩悦悦|gist.sgml|
-|51|2330|MOD|49|0|pengyw|翻译中|瀚高-韩悦悦|high-availability.sgml|
+|49|935|MOD|19|0|pengyw|完成|瀚高-韩悦悦|gin.sgml|
+|50|1012|MOD|102|14|pengyw|完成|瀚高-韩悦悦|gist.sgml|
+|51|2330|MOD|49|0|pengyw|完成|瀚高-韩悦悦|high-availability.sgml|
 |52|222|相同|0|0|pengyw|不用翻||history.sgml|
-|53|655|MOD|42|0|pengyw|待翻译|待认领|hstore.sgml|
-|54|1142|MOD|8|0|pengyw|待翻译|待认领|indexam.sgml|
-|55|1264|MOD|48|4|pengyw|待翻译|待认领|indices.sgml|
+|53|655|MOD|42|0|pengyw|翻译中|瀚高-韩悦悦|hstore.sgml|
+|54|1142|MOD|8|0|pengyw|翻译中|瀚高-韩悦悦|indexam.sgml|
+|55|1264|MOD|48|4|pengyw|翻译中|瀚高-韩悦悦|indices.sgml|
 |56|69|相同|0|0|pengyw|不用翻||info.sgml|
-|57|6707|MOD|85|0|pengyw|待翻译|待认领|information_schema.sgml|
-|58|650|MOD|41|4|pengyw|待翻译|待认领|install-windows.sgml|
-|59|2924|MOD|26|33|pengyw|待翻译|待认领|installation.sgml|
+|57|6707|MOD|85|0|pengyw|翻译中|瀚高-韩悦悦|information_schema.sgml|
+|58|650|MOD|41|4|pengyw|翻译中|瀚高-韩悦悦|install-windows.sgml|
+|59|2924|MOD|26|33|pengyw|翻译中|瀚高-韩悦悦|installation.sgml|
 |60|131|相同|0|0|pengyw|不用翻||intagg.sgml|
 |61|341|相同|0|0|pengyw|不用翻||intarray.sgml|
 |62|161|相同|0|0|pengyw|不用翻||intro.sgml|
 |63|391|相同|0|0|pengyw|不用翻||isn.sgml|
-|64|572|MOD|47|0|pengyw|待翻译|待认领|json.sgml|
+|64|572|MOD|47|0|pengyw|翻译中|瀚高-韩悦悦|json.sgml|
 |65|5355|MOD|43|14|pengyw|待翻译|待认领|keywords.sgml|
 |66|48|相同|0|0|pengyw|不用翻||legal.sgml|
 |67|8399|MOD|173|4|pengyw|待翻译|待认领|libpq.sgml|
