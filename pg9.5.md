@@ -4,8 +4,9 @@
 
 ## 9.5的翻译基线
 1. 翻译源为PostgreSQL 9.5.3英文手册，可从源码包中提取[http://www.postgresql.org/ftp/source/v9.5.3/](http://www.postgresql.org/ftp/source/v9.5.3/)
-2. 以武汉大学的彭煜玮教授独自翻译的9.4.4和以翰高韩悦悦为主的社区志愿者翻译的9.4.4为基础，只翻译9.5.3和9.4.4有差异的地方。
+2. 以武汉大学的彭煜玮教授独自翻译的9.4.4和以瀚高韩悦悦为主的社区志愿者翻译的9.4.4为基础，只翻译9.5.3和9.4.4有差异的地方。
 3. 由于彭老师翻译的版本整体质量更好，翻译基线以彭老师的版本为主，彭老师版本中未翻译的部分采用当前的版本。基线详细参见后面的[作业分工及进度]
+4. 彭老师版本和瀚高版本的详细对比合并升级工作正在进行中，会以翻译为主，合并为辅同时进行。（合并工作可能会贯穿后面几个版本。）
 
 ## 9.5翻译项目管理上的约定
 1.  9.5的翻译文档(sgml)当前以master分支的形式存在    
@@ -134,38 +135,38 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |79|427|MOD|203|0|pengyw|完成|瀚高-韩悦悦|pageinspect.sgml|
 |80|62|相同|0|0|pengyw|不用翻||passwordcheck.sgml|
 |81|1631|MOD|40|0|pengyw|完成|瀚高-韩悦悦|perform.sgml|
-|82|191|MOD|7|0|pengyw|翻译中|瀚高-韩悦悦|pgbuffercache.sgml|
-|83|1420|MOD|27|0|pengyw|翻译中|瀚高-韩悦悦|pgcrypto.sgml|
+|82|191|MOD|7|0|pengyw|完成|瀚高-韩悦悦|pgbuffercache.sgml|
+|83|1420|MOD|27|0|pengyw|完成|瀚高-韩悦悦|pgcrypto.sgml|
 |84|126|相同|0|0|pengyw|不用翻||pgfreespacemap.sgml|
-|85|68|MOD|4|0|pengyw|翻译中|瀚高-韩悦悦|pgprewarm.sgml|
+|85|68|MOD|4|0|pengyw|完成|瀚高-韩悦悦|pgprewarm.sgml|
 |86|143|相同|0|0|pengyw|不用翻||pgrowlocks.sgml|
 |87|394|相同|0|0|pengyw|不用翻||pgstandby.sgml|
-|88|525|MOD|57|10|pengyw|翻译中|瀚高-韩悦悦|pgstatstatements.sgml|
-|89|513|MOD|152|0|pengyw|翻译中|瀚高-韩悦悦|pgstattuple.sgml|
-|90|326|MOD|3|0|pengyw|翻译中|瀚高-韩悦悦|pgtrgm.sgml|
-|91|451|MOD|1|0|pengyw|翻译中|瀚高-韩悦悦|planstats.sgml|
+|88|525|MOD|57|10|pengyw|完成|瀚高-韩悦悦|pgstatstatements.sgml|
+|89|513|MOD|152|0|pengyw|完成|瀚高-韩悦悦|pgstattuple.sgml|
+|90|326|MOD|3|0|pengyw|完成|瀚高-韩悦悦|pgtrgm.sgml|
+|91|451|MOD|1|0|pengyw|完成|瀚高-韩悦悦|planstats.sgml|
 |92|247|相同|0|0|pengyw|不用翻||plhandler.sgml|
 |93|1475|相同|0|0|9.4.4|不用翻||plperl.sgml|
-|94|5613|MOD|128|5|pengyw|翻译中|瀚高-韩悦悦|plpgsql.sgml|
-|95|1451|MOD|14|7|9.4.4|翻译中|瀚高-韩悦悦|plpython.sgml|
+|94|5613|MOD|128|5|pengyw|完成|瀚高-韩悦悦|plpgsql.sgml|
+|95|1451|MOD|14|7|9.4.4|完成|瀚高-韩悦悦|plpython.sgml|
 |96|840|相同|0|0|9.4.4|不用翻||pltcl.sgml|
-|97|566|MOD|122|0|pengyw|翻译中|瀚高-韩悦悦|postgres-fdw.sgml|
+|97|566|MOD|122|0|pengyw|完成|瀚高-韩悦悦|postgres-fdw.sgml|
 |98|280|MOD|4|0|9.4.4|完成|Chenhujun|postgres.sgml|
 |99|366|相同|0|0|pengyw|不用翻||problems.sgml|
-|100|5213|MOD|24|0|pengyw|待翻译|待认领|protocol.sgml|
-|101|2368|MOD|176|0|pengyw|待翻译|待认领|queries.sgml|
+|100|5213|MOD|24|0|pengyw|翻译中|瀚高-韩悦悦|protocol.sgml|
+|101|2368|MOD|176|0|pengyw|翻译中|瀚高-韩悦悦|queries.sgml|
 |102|880|相同|0|0|pengyw|不用翻||query.sgml|
-|103|525|MOD|39|14|pengyw|待翻译|待认领|rangetypes.sgml|
-|104|483|MOD|38|0|pengyw|待翻译|待认领|recovery-config.sgml|
+|103|525|MOD|39|14|pengyw|翻译中|瀚高-韩悦悦|rangetypes.sgml|
+|104|483|MOD|38|0|pengyw|翻译中|瀚高-韩悦悦|recovery-config.sgml|
 |105|100|相同|0|0|pengyw|不用翻||ref/abort.sgml|
 |106|206|MOD|13|0|pengyw|完成|Chenhujun|ref/allfiles.sgml|
-|107|203|MOD|2|0|pengyw|待翻译|待认领|ref/alter_aggregate.sgml|
-|108|127|MOD|1|0|pengyw|待翻译|待认领|ref/alter_collation.sgml|
-|109|127|MOD|1|0|pengyw|待翻译|待认领|ref/alter_conversion.sgml|
-|110|239|MOD|28|0|pengyw|待翻译|待认领|ref/alter_database.sgml|
+|107|203|MOD|2|0|pengyw|翻译中|瀚高-韩悦悦|ref/alter_aggregate.sgml|
+|108|127|MOD|1|0|pengyw|翻译中|瀚高-韩悦悦|ref/alter_collation.sgml|
+|109|127|MOD|1|0|pengyw|翻译中|瀚高-韩悦悦|ref/alter_conversion.sgml|
+|110|239|MOD|28|0|pengyw|翻译中|瀚高-韩悦悦|ref/alter_database.sgml|
 |111|221|相同|0|0|pengyw|不用翻||ref/alter_default_privileges.sgml|
-|112|348|MOD|4|0|pengyw|待翻译|待认领|ref/alter_domain.sgml|
-|113|105|MOD|1|0|pengyw|待翻译|待认领|ref/alter_event_trigger.sgml|
+|112|348|MOD|4|0|pengyw|翻译中|瀚高-韩悦悦|ref/alter_domain.sgml|
+|113|105|MOD|1|0|pengyw|翻译中|瀚高-韩悦悦|ref/alter_event_trigger.sgml|
 |114|329|MOD|21|0|pengyw|待翻译|待认领|ref/alter_extension.sgml|
 |115|188|MOD|1|0|pengyw|待翻译|待认领|ref/alter_foreign_data_wrapper.sgml|
 |116|576|MOD|190|10|pengyw|待翻译|待认领|ref/alter_foreign_table.sgml|
