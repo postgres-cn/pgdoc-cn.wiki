@@ -240,7 +240,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |184|141|相同|0|0|pengyw|不用翻||ref/create_tsdictionary.sgml|
 |185|153|相同|0|0|pengyw|不用翻||ref/create_tsparser.sgml|
 |186|126|相同|0|0|pengyw|不用翻||ref/create_tstemplate.sgml|
-|187|961|MOD|20|0|pengyw|完成|瀚高-韩悦悦|ref/create_type.sgml|
+|187|961|MOD|20|0|pengyw|完成(从彭老师9.6版本合并)|ChenHuajun|ref/create_type.sgml|
 |188|79|MOD|1|0|pengyw|完成|瀚高-韩悦悦|ref/create_user.sgml|
 |189|120|相同|0|0|pengyw|不用翻||ref/create_user_mapping.sgml|
 |190|491|MOD|7|0|pengyw|完成|瀚高-韩悦悦|ref/create_view.sgml|
@@ -300,7 +300,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |244|681|MOD|20|0|pengyw|完成|瀚高-韩悦悦|ref/grant.sgml|
 |245|168|NEW|168|0|新增|完成|瀚高-韩悦悦|ref/import_foreign_schema.sgml|
 |246|456|相同|0|0|pengyw|不用翻||ref/initdb.sgml|
-|247|709|MOD|494|0|pengyw|待翻译|待认领|ref/insert.sgml|
+|247|709|MOD|494|0|pengyw|完成(从彭老师9.6版本合并)||ref/insert.sgml|
 |248|136|相同|0|0|pengyw|不用翻||ref/listen.sgml|
 |249|79|相同|0|0|pengyw|不用翻||ref/load.sgml|
 |250|250|MOD|8|0|pengyw|完成|瀚高-韩悦悦|ref/lock.sgml|
@@ -398,7 +398,7 @@ http://blog.chinaunix.net/uid-20726500-id-5150100.html
 |342|63|NEW|63|0|新增|完成|瀚高-韩悦悦|tsm-system-rows.sgml|
 |343|65|NEW|65|0|新增|完成|瀚高-韩悦悦|tsm-system-time.sgml|
 |344|1081|MOD|4|0|pengyw|完成|瀚高-韩悦悦|typeconv.sgml|
-|345|191|MOD|39|0|pengyw|完成|瀚高-韩悦悦|unaccent.sgml|
+|345|191|MOD|39|0|pengyw|完成(从彭老师9.6版本合并)||unaccent.sgml|
 |346|511|MOD|75|0|pengyw|完成|韩悦悦|user-manag.sgml|
 |347|203|相同|0|0|pengyw|不用翻||uuid-ossp.sgml|
 |348|193|相同|0|0|pengyw|不用翻||vacuumlo.sgml|
