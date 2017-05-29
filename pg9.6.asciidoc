@@ -1,0 +1,48 @@
+# PostgreSQL9.6中文手册的翻译
+
+本页面对PostgreSQL9.6中文手册翻译的步骤和注意事项进行说明。
+
+## 9.6的翻译基线
+1. 社区版9.6的中文手册主要基于彭煜玮教授翻译的[《PostgreSQL 9.6.0 文档》](http://www.pengyuwei.net/PGDOC/960/index.html)
+2. Release Notes中9.6和9.5未变化的部分来自上一版的社区中文手册[《PostgreSQL 9.5.3 中文手册》](http://www.postgres.cn/docs/9.5)
+3. 小桥河西通过工具将英文原文作为注释自动添加到中文sgml上，以方便翻译校对和今后版本升级时和英文比对。
+    关于注释规则和自动注释工具的使用请参考[待写](ssddd)
+
+
+## 后续工作
+1. 部分中英文失配sgml文件的错漏修复    
+    在给中文手册添加注释时发现部分中文sgml文件和英文9.6.0的sgml不一致，缺失或多了一些内容，需要修正(这部分sgml未添加注释)。
+
+    处理状态:待处理，处理中，完成
+
+    |文件|任务认领|状态|
+    |----|------|----|
+    |config.sgml|  |待认领|
+    |create_view.sgml|  |待认领|
+    |func.sgml|  |待认领|
+    |high-availability.sgml|  |待认领|
+    |insert.sgml|  |待认领|
+    |libpq.sgml|  |待认领|
+    |maintenance.sgml|  |待认领|
+    |pg_resetxlog.sgml|  |待认领|
+    |spi.sgml|  |待认领|
+    |syntax.sgml|  |待认领|
+    |truncate.sgml|  |待认领|
+    |unaccent.sgml|  |待认领|
+
+2. 完成Release Notes中剩余未翻译部分
+
+    翻译状态:待翻译，翻译中，完成
+
+    |No|修改类型|A&M|DEL|翻译状态|翻译者|sgml|
+    |---|----|---|---|------|-------|---|
+    |1|MOD|342|53|待翻译||release-9.1.sgml|
+    |2|MOD|341|53|待翻译||release-9.2.sgml|
+    |3|MOD|490|74|待翻译||release-9.3.sgml|
+    |4|MOD|523|77|待翻译||release-9.4.sgml|
+    |5|MOD|1074|93|待翻译||release-9.5.sgml|
+    |6|MOD|3773|485|待翻译||release-9.6.sgml|
+
+3. 翻译词汇规范化
+4. 校对和翻译质量优化  
+   部分已经发现并在9.5上纠正的问题优先合并过了
