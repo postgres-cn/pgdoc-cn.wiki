@@ -14,28 +14,85 @@
 
         bgw_extra包含传递到后台工作者的额外数据。
 
-
 2. sgml文件中不要输入tab键，要用空格代替。
 
     在Linux下编译sgml时，如果有tab键会产生编译错误(Windows下的编译不会出错)。
     很多文本编辑器支持自动将输入的tab变换成4个空格，建议设置一下。
 
-3. 手工注释英文原文时，被注释的内容中如果包含"--"要变成"\&minus;-"否则编译不过。
+3. 翻译后的sgml文件将英文原文作为注释保留，以便校对。
+   英文原文注释可通过自动注释添加工具添加和删除。
 
-    比如:
 
-        <para>
-        ...
-           at <filename>`pg_config --sysconfdir`/pg_service.conf</filename> or in the directory
-        ...
-        </para>
+## 注释自动添加工具
 
-    加注释后就变成下面的样子:
+### 添加注释
 
-        <!--
-        <para>
-        ...
-           at <filename>`pg_config &minus;-sysconfdir`/pg_service.conf</filename> or in the directory
-        ...
-        </para>
-        -->
+添加注释的用法如下，支持单个sgml文件注释添加和目录递归的批量注释添加
+
+    tools\pgodc_add_commet.py <输入sgml> <注释源sgml> <输出sgml>
+
+为单个文件添加注释：
+
+    tools\pgodc_add_commet.py postgresql\doc\src\sgml\acronyms.sgml ..\postgresql-9.6.0\doc\src\sgml\acronyms.sgml ..\sgml_out\acronyms.sgml
+
+为批量文件添加注释:
+
+   tools\pgodc_add_commet.py postgresql\doc\src\sgml ..\postgresql-9.6.0\doc\src\sgml ..\sgml_out
+
+### 删除注释
+
+删除注释的用法类似
+
+    tools\pgodc_del_commet.py <输入sgml> <输出sgml>
+
+### 注释规则
+注释自动添加工具遵照以下注释规则
+
+1. 对sgml文件的以下tag整体添加注释
+
+    - title
+    - para
+    - simpara
+    - indexterm
+    - term
+    - titleabbrev
+    - row
+    - bookinfo
+    - remark
+    - programlisting
+    - screen
+    - literallayout
+    - refmeta
+    - refnamediv
+    - indexentry
+    - biblioentry
+    - cmdsynopsis
+    - synopsis
+
+    以上tag如果出现了嵌套，只处理层级最高的tag
+
+2. 将被注释的内容中'--'全部替换成'-&minus;'
+
+### 示例
+添加注释后的示例如下:
+
+    <!--==========================orignal english content==========================
+       <para>
+        This part describes the use of the <acronym>SQL</acronym> language
+        in <productname>PostgreSQL</productname>.  We start with
+        describing the general syntax of <acronym>SQL</acronym>, then
+        explain how to create the structures to hold data, how to populate
+        the database, and how to query it.  The middle part lists the
+        available data types and functions for use in
+        <acronym>SQL</acronym> commands.  The rest treats several
+        aspects that are important for tuning a database for optimal
+        performance.
+       </para>
+    ____________________________________________________________________________-->
+       <para>
+        这部份描述在<productname>PostgreSQL</productname>中<acronym>SQL</acronym>语言的使用。
+        我们从描述<acronym>SQL</acronym>的一般语法开始，然后解释如何创建保存数据的结构、
+        如何填充数据库以及如何查询它。中间的部分列出了在<acronym>SQL</acronym>命令中可用的数据类型和函数。
+        剩余的部分则留给对于调优数据性能的重要方面。
+       </para>
+
