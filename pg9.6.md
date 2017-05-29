@@ -6,7 +6,7 @@
 1. 社区版9.6的中文手册主要基于彭煜玮教授翻译的[《PostgreSQL 9.6.0 文档》](http://www.pengyuwei.net/PGDOC/960/index.html)
 2. Release Notes中9.6和9.5未变化的部分来自上一版的社区中文手册[《PostgreSQL 9.5.3 中文手册》](http://www.postgres.cn/docs/9.5)
 3. 小桥河西通过工具将英文原文作为注释自动添加到中文sgml上，以方便翻译校对和今后版本升级时和英文比对。
-    关于注释规则和自动注释工具的使用请参考[待写](ssddd)
+    关于注释规则和自动注释工具的使用，请参考[翻译的注意点](https://github.com/postgres-cn/pgdoc-cn/wiki/translating_rule)
 
 
 ## 后续工作
@@ -15,20 +15,22 @@
 
     处理状态:待处理，处理中，完成
 
-    |文件|任务认领|状态|
-    |----|------|----|
-    |config.sgml|  |待认领|
-    |create_view.sgml|  |待认领|
-    |func.sgml|  |待认领|
-    |high-availability.sgml|  |待认领|
-    |insert.sgml|  |待认领|
-    |libpq.sgml|  |待认领|
-    |maintenance.sgml|  |待认领|
-    |pg_resetxlog.sgml|  |待认领|
-    |spi.sgml|  |待认领|
-    |syntax.sgml|  |待认领|
-    |truncate.sgml|  |待认领|
-    |unaccent.sgml|  |待认领|
+	|文件|任务认领|状态|
+	|----|------|----|
+	|config.sgml|  |待认领|
+	|func.sgml|  |待认领|
+	|high-availability.sgml|  |待认领|
+	|libpq.sgml|  |待认领|
+	|maintenance.sgml|  |待认领|
+	|spi.sgml|  |待认领|
+	|syntax.sgml|  |待认领|
+	|unaccent.sgml|  |待认领|
+	|ref/create_view.sgml|  |待认领|
+	|ref/insert.sgml|  |待认领|
+	|ref/pg_resetxlog.sgml|  |待认领|
+	|ref/truncate.sgml|  |待认领|
+
+	差异细节请参考[issues 143](https://github.com/postgres-cn/pgdoc-cn/issues/143)
 
 2. 完成Release Notes中剩余未翻译部分
 
