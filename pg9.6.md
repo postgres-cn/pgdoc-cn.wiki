@@ -26,9 +26,9 @@
 	|syntax.sgml|  |待认领|
 	|unaccent.sgml|  |待认领|
 	|ref/create_view.sgml|  |待认领|
-	|ref/insert.sgml|  |待认领|
-	|ref/pg_resetxlog.sgml|  |待认领|
-	|ref/truncate.sgml|  |待认领|
+	|ref/insert.sgml|瀚高-韩悦悦|完成|
+	|ref/pg_resetxlog.sgml|瀚高-韩悦悦|修改中|
+	|ref/truncate.sgml|瀚高-韩悦悦|完成|
 
 	差异细节请参考[issues 143](https://github.com/postgres-cn/pgdoc-cn/issues/143)
 
@@ -38,12 +38,12 @@
 
     |No|修改类型|A&M|DEL|翻译状态|翻译者|sgml|
     |---|----|---|---|------|-------|---|
-    |1|MOD|342|53|翻译中|瀚高-韩悦悦|release-9.1.sgml|
-    |2|MOD|341|53|翻译中|瀚高-韩悦悦|release-9.2.sgml|
-    |3|MOD|490|74|翻译中|瀚高-韩悦悦|release-9.3.sgml|
-    |4|MOD|523|77|翻译中|瀚高-韩悦悦|release-9.4.sgml|
-    |5|MOD|1074|93|翻译中|瀚高-韩悦悦|release-9.5.sgml|
-    |6|MOD|3773|485|翻译中|瀚高-韩悦悦|release-9.6.sgml|
+    |1|MOD|342|53|完成|瀚高-韩悦悦|release-9.1.sgml|
+    |2|MOD|341|53|完成|瀚高-韩悦悦|release-9.2.sgml|
+    |3|MOD|490|74|完成|瀚高-韩悦悦|release-9.3.sgml|
+    |4|MOD|523|77|完成|瀚高-韩悦悦|release-9.4.sgml|
+    |5|MOD|1074|93|完成|瀚高-韩悦悦|release-9.5.sgml|
+    |6|MOD|3773|485|完成|瀚高-韩悦悦|release-9.6.sgml|
 
 3. 翻译词汇规范化
 4. 校对和翻译质量优化  
