@@ -17,17 +17,17 @@
 
 	|文件|任务认领|状态|
 	|----|------|----|
-	|config.sgml|  |待认领|
-	|func.sgml|  |待认领|
-	|high-availability.sgml|  |待认领|
-	|libpq.sgml|  |待认领|
-	|maintenance.sgml|  |待认领|
-	|spi.sgml|  |待认领|
-	|syntax.sgml|  |待认领|
-	|unaccent.sgml|  |待认领|
-	|ref/create_view.sgml|  |待认领|
+	|config.sgml|瀚高-韩悦悦|完成|
+	|func.sgml|瀚高-韩悦悦|完成|
+	|high-availability.sgml|瀚高-韩悦悦|完成|
+	|libpq.sgml|瀚高-韩悦悦|完成|
+	|maintenance.sgml|瀚高-韩悦悦|完成|
+	|spi.sgml|瀚高-韩悦悦|完成|
+	|syntax.sgml|瀚高-韩悦悦|完成|
+	|unaccent.sgml|瀚高-韩悦悦|完成|
+	|ref/create_view.sgml|瀚高-韩悦悦|完成|
 	|ref/insert.sgml|瀚高-韩悦悦|完成|
-	|ref/pg_resetxlog.sgml|瀚高-韩悦悦|修改中|
+	|ref/pg_resetxlog.sgml|瀚高-韩悦悦|完成|
 	|ref/truncate.sgml|瀚高-韩悦悦|完成|
 
 	差异细节请参考[issues 143](https://github.com/postgres-cn/pgdoc-cn/issues/143)
