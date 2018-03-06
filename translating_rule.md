@@ -96,3 +96,20 @@
         剩余的部分则留给对于调优数据性能的重要方面。
        </para>
 
+### TAG不匹配的处理
+添加注释时，如果目标sgml和原始sgml的tag不匹配，工具`pgdoc_add_commet.py`会报错,比如:
+```
+[pgdoc@nodex ~]$ python3 ./gitrep/pgdoc-cn/tools/pgdoc_add_commet.py configxx.sgml /tmp/config.sgml config.sgml_new
+config.sgml: skip for error:source sgml "config.sgml" and comment sgml "/tmp/config.sgml" does not match
+```
+
+可以通过日志文件找到不匹配的tag
+```
+[pgdoc@i-yh5e8qjy ~]$ diff config.sgml.srctags config.sgml.commenttags
+727c727
+<                 varlistentry id="guc-min-parallel-table_scan-size" xreflabel="min_parallel_table_scan_size"
+---
+>                 varlistentry id="guc-min-parallel-table-scan-size" xreflabel="min_parallel_table_scan_size"
+```
+
+config.sgml.srctags中内容是sgml文件的tag结构，如果查看每个tag对应的行号可以查看`config.sgml.srctags_detail`
