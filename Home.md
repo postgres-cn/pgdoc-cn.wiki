@@ -8,4 +8,4 @@
 * [术语表](https://github.com/postgres-cn/pgdoc-cn/wiki/Glossary)
 
 # PostgreSQL 文章的翻译
-* [PostgreSQL 文章的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg_artice)
+* [PostgreSQL 文章的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg_article)
