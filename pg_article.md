@@ -23,3 +23,4 @@
 |NO|文章(标题&URL地址)|翻译状态|提交者|翻译者|备注|
 |---|----------------|------|-------|-----|---|
 |1|[test](http:/xxx.xxx.xxx/yyyy.html)|待翻译|yyy|xxx||
+|2|[Who Contributed to PostgreSQL Development in 2018?](https://rhaas.blogspot.com/2019/01/who-contributed-to-postgresql.html)|待翻译|francs|xxx||
