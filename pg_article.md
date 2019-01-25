@@ -19,8 +19,10 @@
 ## 2. 翻译任务列表
 
 翻译状态:待翻译，翻译中，完成
+备注：大多数国外技术文章需翻墙
 
 |NO|文章(标题&URL地址)|翻译状态|提交者|翻译者|是否已投稿？|
 |---|----------------|------|-------|-----|---|
 |1|[test](http:/xxx.xxx.xxx/yyyy.html)|待翻译|yyy|xxx||
 |2|[Who Contributed to PostgreSQL Development in 2018?](https://rhaas.blogspot.com/2019/01/who-contributed-to-postgresql.html)|待翻译|francs|xxx||
+|2|How Much maintenance_work_mem Do I Need?](https://rhaas.blogspot.com/2019/01/how-much-maintenanceworkmem-do-i-need.html)|待翻译|francs|xxx||
