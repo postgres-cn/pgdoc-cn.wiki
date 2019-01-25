@@ -25,4 +25,4 @@
 |---|----------------|------|-------|-----|---|
 |1|[test](http:/xxx.xxx.xxx/yyyy.html)|待翻译|yyy|xxx||
 |2|[Who Contributed to PostgreSQL Development in 2018?](https://rhaas.blogspot.com/2019/01/who-contributed-to-postgresql.html)|待翻译|francs|xxx||
-|2|How Much maintenance_work_mem Do I Need?](https://rhaas.blogspot.com/2019/01/how-much-maintenanceworkmem-do-i-need.html)|待翻译|francs|xxx||
+|2|[How Much maintenance_work_mem Do I Need?](https://rhaas.blogspot.com/2019/01/how-much-maintenanceworkmem-do-i-need.html)|待翻译|francs|xxx||
