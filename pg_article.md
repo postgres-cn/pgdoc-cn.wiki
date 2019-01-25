@@ -25,5 +25,5 @@
 |NO|文章(标题&URL地址)|翻译状态|提交者|提交日期|翻译者|翻译日期|是否已投稿？|
 |---|----------------|------|-------|-------|-------|-----|---|
 |1|[The Curious Case of Split WAL Files](http://richyen.com/replication/postgres/2019/01/22/split_wal_files.html)|待翻译|francs|2018-01-24|xxx|||
-|2|[Who Contributed to PostgreSQL Development in 2018?](https://rhaas.blogspot.com/2019/01/who-contributed-to-postgresql.html)|待翻译|2018-01-25|xxx|||
-|2|[How Much maintenance_work_mem Do I Need?](https://rhaas.blogspot.com/2019/01/how-much-maintenanceworkmem-do-i-need.html)|待翻译|2018-01-25|xxx|||
+|2|[Who Contributed to PostgreSQL Development in 2018?](https://rhaas.blogspot.com/2019/01/who-contributed-to-postgresql.html)|待翻译|francs|2018-01-25|xxx|||
+|2|[How Much maintenance_work_mem Do I Need?](https://rhaas.blogspot.com/2019/01/how-much-maintenanceworkmem-do-i-need.html)|待翻译|francs|2018-01-25|xxx|||
