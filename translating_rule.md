@@ -29,21 +29,21 @@
 
 添加注释的用法如下，支持单个sgml文件注释添加和目录递归的批量注释添加
 
-    tools\pgodc_add_commet.py <输入sgml> <注释源sgml> <输出sgml>
+    python3 tools\pgodc_add_commet.py <输入sgml> <注释源sgml> <输出sgml>
 
 为单个文件添加注释：
 
-    tools\pgodc_add_commet.py postgresql\doc\src\sgml\acronyms.sgml ..\postgresql-9.6.0\doc\src\sgml\acronyms.sgml ..\sgml_out\acronyms.sgml
+    python3 tools\pgodc_add_commet.py postgresql\doc\src\sgml\acronyms.sgml ..\postgresql-9.6.0\doc\src\sgml\acronyms.sgml ..\sgml_out\acronyms.sgml
 
 为批量文件添加注释:
 
-   tools\pgodc_add_commet.py postgresql\doc\src\sgml ..\postgresql-9.6.0\doc\src\sgml ..\sgml_out
+   python3 tools\pgodc_add_commet.py postgresql\doc\src\sgml ..\postgresql-9.6.0\doc\src\sgml ..\sgml_out
 
 ### 删除注释
 
 删除注释的用法类似
 
-    tools\pgodc_del_commet.py <输入sgml> <输出sgml>
+    python3 tools\pgodc_del_commet.py <输入sgml> <输出sgml>
 
 ### 注释规则
 注释自动添加工具遵照以下注释规则
