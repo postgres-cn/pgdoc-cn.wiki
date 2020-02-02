@@ -29,7 +29,7 @@
 
 添加注释的用法如下，支持单个sgml文件注释添加和目录递归的批量注释添加
 
-    python3 tools\pgodc_add_commet.py <输入sgml> <注释源sgml> <输出sgml>
+    python3 tools\pgdoc_add_commet.py <输入sgml> <注释源sgml> <输出sgml>
 
 为单个文件添加注释：
 
