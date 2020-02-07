@@ -25,21 +25,21 @@
 
 更新文档修改日期
 
-	cd postgresql-11.2
-	echo sed -e 's/\$\{updatedate\}/'`date +%Y-%m-%d`'/' -i doc/src/sgml/pgdoccn-notes.sgml|sh
+    cd postgresql-11.2
+    echo sed -e 's/\$\{updatedate\}/'`date +%Y-%m-%d`'/' -i doc/src/sgml/pgdoccn-notes.sgml|sh
 	
 ## 3. 编译HTML手册
 
-	./configure
-	cd doc/src/sgml
-	make html
-	mv html PostgreSQL11.2-CN-HTML-v1.0
+    ./configure
+    cd doc/src/sgml
+    make html
+    mv html PostgreSQL11.2-CN-HTML-v1.0
     tar cfz PostgreSQL11.2-CN-HTML-v1.0.tar.gz PostgreSQL11.2-CN-HTML-v1.0
 ## 4. 编译PDF手册
 
     make postgres-A4.fo
     sed -e 's/font-family="/font-family="SimSun,/g' -i postgres-A4.fo
-    ccp ../../../../pgdoc-cn/tools/fo2pdf/{fopcfg.xml,simsun.ttc,simsun.xml} ./
+    cp ../../../../pgdoc-cn/tools/fo2pdf/{fopcfg.xml,simsun.ttc,simsun.xml} ./
     ADDITIONAL_OPTIONS="-Xms1600m" fop -fo postgres-A4.fo -pdf postgres-A4.pdf -c fopcfg.xml
     mv postgres-A4.pdf PostgreSQL11.2-CN-v1.0.pdf
 
