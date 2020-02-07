@@ -6,5 +6,6 @@
 * [PostgreSQL 10中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg10)
 * [PostgreSQL 11中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg11)
 * [翻译的注意事项](https://github.com/postgres-cn/pgdoc-cn/wiki/translating_rule)
+* [PostgreSQL离线手册发布步骤](https://github.com/postgres-cn/pgdoc-cn/wiki/PostgreSQL%E7%A6%BB%E7%BA%BF%E6%89%8B%E5%86%8C%E5%8F%91%E5%B8%83%E6%AD%A5%E9%AA%A4)
 * [术语表](https://github.com/postgres-cn/pgdoc-cn/wiki/Glossary)
 
