@@ -46,4 +46,4 @@
 ## 5. 编译EPUB手册
 
     make epub
-    mv postgres.sgml.epub PostgreSQL11.2-CN-v1.0.epub
+    mv postgres.epub PostgreSQL11.2-CN-v1.0.epub
