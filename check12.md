@@ -857,7 +857,7 @@ Part | 维护者
 747 | [ROLLBACK TO SAVEPOINT](http://www.postgres.cn/docs/12/sql-rollback-to.html) | [en](https://www.postgresql.org/docs/12/sql-rollback-to.html) | 64 | 6440 | ref/rollback_to.sgml | 待认领 |  |  |  | 
 748 | [SAVEPOINT](http://www.postgres.cn/docs/12/sql-savepoint.html) | [en](https://www.postgresql.org/docs/12/sql-savepoint.html) | 49 | 5753 | ref/savepoint.sgml | 待认领 |  |  |  | 
 749 | [SECURITY LABEL](http://www.postgres.cn/docs/12/sql-security-label.html) | [en](https://www.postgresql.org/docs/12/sql-security-label.html) | 80 | 10073 | ref/security_label.sgml | 待认领 |  |  |  | 
-750 | [SELECT](http://www.postgres.cn/docs/12/sql-select.html) | [en](https://www.postgresql.org/docs/12/sql-select.html) | 1251 | 96704 | ref/select.sgml | 待认领 |  |  |  | 
+750 | [SELECT](http://www.postgres.cn/docs/12/sql-select.html) | [en](https://www.postgresql.org/docs/12/sql-select.html) | 1251 | 96704 | ref/select.sgml | 检查中 | jingsam |  |  | 
 751 | [SELECT INTO](http://www.postgres.cn/docs/12/sql-selectinto.html) | [en](https://www.postgresql.org/docs/12/sql-selectinto.html) | 60 | 8123 | ref/select_into.sgml | 待认领 |  |  |  | 
 752 | [SET](http://www.postgres.cn/docs/12/sql-set.html) | [en](https://www.postgresql.org/docs/12/sql-set.html) | 130 | 12057 | ref/set.sgml | 待认领 |  |  |  | 
 753 | [SET CONSTRAINTS](http://www.postgres.cn/docs/12/sql-set-constraints.html) | [en](https://www.postgresql.org/docs/12/sql-set-constraints.html) | 60 | 6432 | ref/set_constraints.sgml | 待认领 |  |  |  | 
