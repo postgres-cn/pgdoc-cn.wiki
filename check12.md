@@ -108,14 +108,14 @@ Part | 维护者
 
 编号 | 章节  | 英文 | 行数 | 大小(Byte) | 源文件 | 状态 | 检查者 | issue | 修正者 | pr
 ----- | ---- | ---- | ---- | ------ | ------- | ------- | ------- | ------- | ------- | -------
-1 | [PostgreSQL 12.2 手册](http://www.postgres.cn/docs/12/index.html) | [en](https://www.postgresql.org/docs/12/index.html) | 11 | 13427 | postgres.sgml | 待认领 |  |  |  | 
-2 | [版权声明](http://www.postgres.cn/docs/12/legalnotice.html) | [en](https://www.postgresql.org/docs/12/legalnotice.html) | 39 | 3069 | legal.sgml | 待认领 |  |  |  | 
-3 | [前言](http://www.postgres.cn/docs/12/preface.html) | [en](https://www.postgresql.org/docs/12/preface.html) | 22 | 5861 | intro.sgml | 待认领 |  |  |  | 
-4 | [1. 何为PostgreSQL？](http://www.postgres.cn/docs/12/intro-whatis.html) | [en](https://www.postgresql.org/docs/12/intro-whatis.html) | 14 | 3856 | intro.sgml | 待认领 |  |  |  | 
-5 | [2. PostgreSQL简史](http://www.postgres.cn/docs/12/history.html) | [en](https://www.postgresql.org/docs/12/history.html) | 40 | 11153 | history.sgml | 待认领 |  |  |  | 
-6 | [3. 约定](http://www.postgres.cn/docs/12/notation.html) | [en](https://www.postgresql.org/docs/12/notation.html) | 8 | 3276 | notation.sgml | 待认领 |  |  |  | 
-7 | [4. 进一步的信息](http://www.postgres.cn/docs/12/resources.html) | [en](https://www.postgresql.org/docs/12/resources.html) | 14 | 3979 | info.sgml | 待认领 |  |  |  | 
-8 | [5. 缺陷报告指南](http://www.postgres.cn/docs/12/bug-reporting.html) | [en](https://www.postgresql.org/docs/12/bug-reporting.html) | 83 | 17882 | problems.sgml | 待认领 |  |  |  | 
+1 | [PostgreSQL 12.2 手册](http://www.postgres.cn/docs/12/index.html) | [en](https://www.postgresql.org/docs/12/index.html) | 11 | 13427 | postgres.sgml | 检查中 | ChenHuajun |  |  | 
+2 | [版权声明](http://www.postgres.cn/docs/12/legalnotice.html) | [en](https://www.postgresql.org/docs/12/legalnotice.html) | 39 | 3069 | legal.sgml | 检查中 | ChenHuajun |  |  | 
+3 | [前言](http://www.postgres.cn/docs/12/preface.html) | [en](https://www.postgresql.org/docs/12/preface.html) | 22 | 5861 | intro.sgml | 检查中 | ChenHuajun |  |  | 
+4 | [1. 何为PostgreSQL？](http://www.postgres.cn/docs/12/intro-whatis.html) | [en](https://www.postgresql.org/docs/12/intro-whatis.html) | 14 | 3856 | intro.sgml | 检查中 | ChenHuajun |  |  | 
+5 | [2. PostgreSQL简史](http://www.postgres.cn/docs/12/history.html) | [en](https://www.postgresql.org/docs/12/history.html) | 40 | 11153 | history.sgml | 检查中 | ChenHuajun |  |  | 
+6 | [3. 约定](http://www.postgres.cn/docs/12/notation.html) | [en](https://www.postgresql.org/docs/12/notation.html) | 8 | 3276 | notation.sgml | 检查中 | ChenHuajun |  |  | 
+7 | [4. 进一步的信息](http://www.postgres.cn/docs/12/resources.html) | [en](https://www.postgresql.org/docs/12/resources.html) | 14 | 3979 | info.sgml | 检查中 | ChenHuajun |  |  | 
+8 | [5. 缺陷报告指南](http://www.postgres.cn/docs/12/bug-reporting.html) | [en](https://www.postgresql.org/docs/12/bug-reporting.html) | 83 | 17882 | problems.sgml | 检查中 | ChenHuajun |  |  | 
 9 | [部分 I. 教程](http://www.postgres.cn/docs/12/tutorial.html) | [en](https://www.postgresql.org/docs/12/tutorial.html) | 6 | 5394 | postgres.sgml | 待认领 |  |  |  | 
 10 | [第 1 章 从头开始](http://www.postgres.cn/docs/12/tutorial-start.html) | [en](https://www.postgresql.org/docs/12/tutorial-start.html) | 2 | 2591 | start.sgml | 待认领 |  |  |  | 
 11 | [1.1. 安装](http://www.postgres.cn/docs/12/tutorial-install.html) | [en](https://www.postgresql.org/docs/12/tutorial-install.html) | 10 | 4204 | start.sgml | 待认领 |  |  |  | 
