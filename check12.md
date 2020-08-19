@@ -367,12 +367,12 @@ Part | 维护者
 257 | [26.3. 故障转移](http://www.postgres.cn/docs/12/warm-standby-failover.html) | [en](https://www.postgresql.org/docs/12/warm-standby-failover.html) | 18 | 5998 | high-availability.sgml | 待认领 |  |  |  | 
 258 | [26.4. 日志传送的替代方法](http://www.postgres.cn/docs/12/log-shipping-alternative.html) | [en](https://www.postgresql.org/docs/12/log-shipping-alternative.html) | 48 | 10462 | high-availability.sgml | 待认领 |  |  |  | 
 259 | [26.5. 热备](http://www.postgres.cn/docs/12/hot-standby.html) | [en](https://www.postgresql.org/docs/12/hot-standby.html) | 236 | 35527 | high-availability.sgml | 待认领 |  |  |  | 
-260 | [第 27 章 监控数据库活动](http://www.postgres.cn/docs/12/monitoring.html) | [en](https://www.postgresql.org/docs/12/monitoring.html) | 6 | 5103 | monitoring.sgml | 待认领 |  |  |  | 
-261 | [27.1. 标准 Unix 工具](http://www.postgres.cn/docs/12/monitoring-ps.html) | [en](https://www.postgresql.org/docs/12/monitoring-ps.html) | 44 | 6949 | monitoring.sgml | 待认领 |  |  |  | 
-262 | [27.2. 统计收集器](http://www.postgres.cn/docs/12/monitoring-stats.html) | [en](https://www.postgresql.org/docs/12/monitoring-stats.html) | 291 | 117237 | monitoring.sgml | 待认领 |  |  |  | 
-263 | [27.3. 查看锁](http://www.postgres.cn/docs/12/monitoring-locks.html) | [en](https://www.postgresql.org/docs/12/monitoring-locks.html) | 14 | 3577 | monitoring.sgml | 待认领 |  |  |  | 
-264 | [27.4. 进度报告](http://www.postgres.cn/docs/12/progress-reporting.html) | [en](https://www.postgresql.org/docs/12/progress-reporting.html) | 120 | 23637 | monitoring.sgml | 待认领 |  |  |  | 
-265 | [27.5. 动态追踪](http://www.postgres.cn/docs/12/dynamic-trace.html) | [en](https://www.postgresql.org/docs/12/dynamic-trace.html) | 110 | 29374 | monitoring.sgml | 待认领 |  |  |  | 
+260 | [第 27 章 监控数据库活动](http://www.postgres.cn/docs/12/monitoring.html) | [en](https://www.postgresql.org/docs/12/monitoring.html) | 6 | 5103 | monitoring.sgml | 检查中 | ChenHuajun |  |  | 
+261 | [27.1. 标准 Unix 工具](http://www.postgres.cn/docs/12/monitoring-ps.html) | [en](https://www.postgresql.org/docs/12/monitoring-ps.html) | 44 | 6949 | monitoring.sgml | 检查中 | ChenHuajun |  |  | 
+262 | [27.2. 统计收集器](http://www.postgres.cn/docs/12/monitoring-stats.html) | [en](https://www.postgresql.org/docs/12/monitoring-stats.html) | 291 | 117237 | monitoring.sgml | 检查中 | ChenHuajun |  |  | 
+263 | [27.3. 查看锁](http://www.postgres.cn/docs/12/monitoring-locks.html) | [en](https://www.postgresql.org/docs/12/monitoring-locks.html) | 14 | 3577 | monitoring.sgml | 检查中 | ChenHuajun |  |  | 
+264 | [27.4. 进度报告](http://www.postgres.cn/docs/12/progress-reporting.html) | [en](https://www.postgresql.org/docs/12/progress-reporting.html) | 120 | 23637 | monitoring.sgml | 检查中 | ChenHuajun |  |  | 
+265 | [27.5. 动态追踪](http://www.postgres.cn/docs/12/dynamic-trace.html) | [en](https://www.postgresql.org/docs/12/dynamic-trace.html) | 110 | 29374 | monitoring.sgml | 检查中 | ChenHuajun|  |  | 
 266 | [第 28 章 监控磁盘使用](http://www.postgres.cn/docs/12/diskusage.html) | [en](https://www.postgresql.org/docs/12/diskusage.html) | 4 | 2595 | diskusage.sgml | 待认领 |  |  |  | 
 267 | [28.1. 判断磁盘用量](http://www.postgres.cn/docs/12/disk-usage.html) | [en](https://www.postgresql.org/docs/12/disk-usage.html) | 62 | 5708 | diskusage.sgml | 待认领 |  |  |  | 
 268 | [28.2. 磁盘满失败](http://www.postgres.cn/docs/12/disk-full.html) | [en](https://www.postgresql.org/docs/12/disk-full.html) | 10 | 3295 | diskusage.sgml | 待认领 |  |  |  | 
@@ -397,12 +397,12 @@ Part | 维护者
 287 | [31.2. 什么时候会用JIT？](http://www.postgres.cn/docs/12/jit-decision.html) | [en](https://www.postgresql.org/docs/12/jit-decision.html) | 39 | 7103 | jit.sgml | 待认领 |  |  |  | 
 288 | [31.3. 配置](http://www.postgres.cn/docs/12/jit-configuration.html) | [en](https://www.postgresql.org/docs/12/jit-configuration.html) | 8 | 3493 | jit.sgml | 待认领 |  |  |  | 
 289 | [31.4. 可扩展性](http://www.postgres.cn/docs/12/jit-extensibility.html) | [en](https://www.postgresql.org/docs/12/jit-extensibility.html) | 24 | 5686 | jit.sgml | 待认领 |  |  |  | 
-290 | [第 32 章 回归测试](http://www.postgres.cn/docs/12/regress.html) | [en](https://www.postgresql.org/docs/12/regress.html) | 4 | 4673 | regress.sgml | 待认领 |  |  |  | 
-291 | [32.1. 运行测试](http://www.postgres.cn/docs/12/regress-run.html) | [en](https://www.postgresql.org/docs/12/regress-run.html) | 150 | 17310 | regress.sgml | 待认领 |  |  |  | 
-292 | [32.2. 测试评估](http://www.postgres.cn/docs/12/regress-evaluation.html) | [en](https://www.postgresql.org/docs/12/regress-evaluation.html) | 52 | 12977 | regress.sgml | 待认领 |  |  |  | 
-293 | [32.3. 变体比较文件](http://www.postgres.cn/docs/12/regress-variant.html) | [en](https://www.postgresql.org/docs/12/regress-variant.html) | 27 | 6502 | regress.sgml | 待认领 |  |  |  | 
-294 | [32.4. TAP 测试](http://www.postgres.cn/docs/12/regress-tap.html) | [en](https://www.postgresql.org/docs/12/regress-tap.html) | 25 | 4343 | regress.sgml | 待认领 |  |  |  | 
-295 | [32.5. 测试覆盖检查](http://www.postgres.cn/docs/12/regress-coverage.html) | [en](https://www.postgresql.org/docs/12/regress-coverage.html) | 25 | 3562 | regress.sgml | 待认领 |  |  |  | 
+290 | [第 32 章 回归测试](http://www.postgres.cn/docs/12/regress.html) | [en](https://www.postgresql.org/docs/12/regress.html) | 4 | 4673 | regress.sgml | 检查中 | ChenHuajun |  |  | 
+291 | [32.1. 运行测试](http://www.postgres.cn/docs/12/regress-run.html) | [en](https://www.postgresql.org/docs/12/regress-run.html) | 150 | 17310 | regress.sgml | 检查中 | ChenHuajun |  |  | 
+292 | [32.2. 测试评估](http://www.postgres.cn/docs/12/regress-evaluation.html) | [en](https://www.postgresql.org/docs/12/regress-evaluation.html) | 52 | 12977 | regress.sgml | 检查中 | ChenHuajun |  |  | 
+293 | [32.3. 变体比较文件](http://www.postgres.cn/docs/12/regress-variant.html) | [en](https://www.postgresql.org/docs/12/regress-variant.html) | 27 | 6502 | regress.sgml | 检查中 | ChenHuajun |  |  | 
+294 | [32.4. TAP 测试](http://www.postgres.cn/docs/12/regress-tap.html) | [en](https://www.postgresql.org/docs/12/regress-tap.html) | 25 | 4343 | regress.sgml | 检查中 | ChenHuajun |  |  | 
+295 | [32.5. 测试覆盖检查](http://www.postgres.cn/docs/12/regress-coverage.html) | [en](https://www.postgresql.org/docs/12/regress-coverage.html) | 25 | 3562 | regress.sgml | 检查中 | ChenHuajun |  |  | 
 296 | [部分 IV. 客户端接口](http://www.postgres.cn/docs/12/client-interfaces.html) | [en](https://www.postgresql.org/docs/12/client-interfaces.html) | 4 | 16113 | postgres.sgml | 待认领 |  |  |  | 
 297 | [第 33 章 libpq - C 库](http://www.postgres.cn/docs/12/libpq.html) | [en](https://www.postgresql.org/docs/12/libpq.html) | 10 | 8596 | libpq.sgml | 待认领 |  |  |  | 
 298 | [33.1. 数据库连接控制函数](http://www.postgres.cn/docs/12/libpq-connect.html) | [en](https://www.postgresql.org/docs/12/libpq-connect.html) | 450 | 60377 | libpq.sgml | 待认领 |  |  |  | 
@@ -1019,11 +1019,11 @@ Part | 维护者
 909 | [52.8. 错误和通知消息域](http://www.postgres.cn/docs/12/protocol-error-fields.html) | [en](https://www.postgresql.org/docs/12/protocol-error-fields.html) | 80 | 8556 | protocol.sgml | 待认领 |  |  |  | 
 910 | [52.9. 逻辑复制消息格式](http://www.postgres.cn/docs/12/protocol-logicalrep-message-formats.html) | [en](https://www.postgresql.org/docs/12/protocol-logicalrep-message-formats.html) | 281 | 12728 | protocol.sgml | 待认领 |  |  |  | 
 911 | [52.10. 自协议2.0以来的变化总结](http://www.postgres.cn/docs/12/protocol-changes.html) | [en](https://www.postgresql.org/docs/12/protocol-changes.html) | 30 | 6353 | protocol.sgml | 待认领 |  |  |  | 
-912 | [第 53 章 PostgreSQL编码习惯](http://www.postgres.cn/docs/12/source.html) | [en](https://www.postgresql.org/docs/12/source.html) | 2 | 2754 | sources.sgml | 待认领 |  |  |  | 
-913 | [53.1. 格式化](http://www.postgres.cn/docs/12/source-format.html) | [en](https://www.postgresql.org/docs/12/source-format.html) | 37 | 4786 | sources.sgml | 待认领 |  |  |  | 
-914 | [53.2. 在服务器中报告错误](http://www.postgres.cn/docs/12/error-message-reporting.html) | [en](https://www.postgresql.org/docs/12/error-message-reporting.html) | 97 | 16409 | sources.sgml | 待认领 |  |  |  | 
-915 | [53.3. 错误消息风格指导](http://www.postgres.cn/docs/12/error-style-guide.html) | [en](https://www.postgresql.org/docs/12/error-style-guide.html) | 144 | 16499 | sources.sgml | 待认领 |  |  |  | 
-916 | [53.4. 其他编码习惯](http://www.postgres.cn/docs/12/source-conventions.html) | [en](https://www.postgresql.org/docs/12/source-conventions.html) | 61 | 7153 | sources.sgml | 待认领 |  |  |  | 
+912 | [第 53 章 PostgreSQL编码习惯](http://www.postgres.cn/docs/12/source.html) | [en](https://www.postgresql.org/docs/12/source.html) | 2 | 2754 | sources.sgml | 检查中 | ChenHuajun |  |  | 
+913 | [53.1. 格式化](http://www.postgres.cn/docs/12/source-format.html) | [en](https://www.postgresql.org/docs/12/source-format.html) | 37 | 4786 | sources.sgml | 检查中 | ChenHuajun |  |  | 
+914 | [53.2. 在服务器中报告错误](http://www.postgres.cn/docs/12/error-message-reporting.html) | [en](https://www.postgresql.org/docs/12/error-message-reporting.html) | 97 | 16409 | sources.sgml | 检查中 | ChenHuajun |  |  | 
+915 | [53.3. 错误消息风格指导](http://www.postgres.cn/docs/12/error-style-guide.html) | [en](https://www.postgresql.org/docs/12/error-style-guide.html) | 144 | 16499 | sources.sgml | 检查中 | ChenHuajun|  |  | 
+916 | [53.4. 其他编码习惯](http://www.postgres.cn/docs/12/source-conventions.html) | [en](https://www.postgresql.org/docs/12/source-conventions.html) | 61 | 7153 | sources.sgml | 检查中 | ChenHuajun |  |  | 
 917 | [第 54 章 本国语言支持](http://www.postgres.cn/docs/12/nls.html) | [en](https://www.postgresql.org/docs/12/nls.html) | 2 | 3156 | nls.sgml | 待认领 |  |  |  | 
 918 | [54.1. 给翻译者](http://www.postgres.cn/docs/12/nls-translator.html) | [en](https://www.postgresql.org/docs/12/nls-translator.html) | 82 | 13927 | nls.sgml | 待认领 |  |  |  | 
 919 | [54.2. 给编程者](http://www.postgres.cn/docs/12/nls-programmer.html) | [en](https://www.postgresql.org/docs/12/nls-programmer.html) | 93 | 9759 | nls.sgml | 待认领 |  |  |  | 
