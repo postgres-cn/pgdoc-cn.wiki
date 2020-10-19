@@ -397,12 +397,12 @@ Part | 维护者
 287 | [31.2. 什么时候会用JIT？](http://www.postgres.cn/docs/12/jit-decision.html) | [en](https://www.postgresql.org/docs/12/jit-decision.html) | 39 | 7103 | jit.sgml | 待认领 |  |  |  | 
 288 | [31.3. 配置](http://www.postgres.cn/docs/12/jit-configuration.html) | [en](https://www.postgresql.org/docs/12/jit-configuration.html) | 8 | 3493 | jit.sgml | 待认领 |  |  |  | 
 289 | [31.4. 可扩展性](http://www.postgres.cn/docs/12/jit-extensibility.html) | [en](https://www.postgresql.org/docs/12/jit-extensibility.html) | 24 | 5686 | jit.sgml | 待认领 |  |  |  | 
-290 | [第 32 章 回归测试](http://www.postgres.cn/docs/12/regress.html) | [en](https://www.postgresql.org/docs/12/regress.html) | 4 | 4673 | regress.sgml | 检查中 | ChenHuajun |  |  | 
-291 | [32.1. 运行测试](http://www.postgres.cn/docs/12/regress-run.html) | [en](https://www.postgresql.org/docs/12/regress-run.html) | 150 | 17310 | regress.sgml | 检查中 | ChenHuajun |  |  | 
-292 | [32.2. 测试评估](http://www.postgres.cn/docs/12/regress-evaluation.html) | [en](https://www.postgresql.org/docs/12/regress-evaluation.html) | 52 | 12977 | regress.sgml | 检查中 | ChenHuajun |  |  | 
-293 | [32.3. 变体比较文件](http://www.postgres.cn/docs/12/regress-variant.html) | [en](https://www.postgresql.org/docs/12/regress-variant.html) | 27 | 6502 | regress.sgml | 检查中 | ChenHuajun |  |  | 
-294 | [32.4. TAP 测试](http://www.postgres.cn/docs/12/regress-tap.html) | [en](https://www.postgresql.org/docs/12/regress-tap.html) | 25 | 4343 | regress.sgml | 检查中 | ChenHuajun |  |  | 
-295 | [32.5. 测试覆盖检查](http://www.postgres.cn/docs/12/regress-coverage.html) | [en](https://www.postgresql.org/docs/12/regress-coverage.html) | 25 | 3562 | regress.sgml | 检查中 | ChenHuajun |  |  | 
+290 | [第 32 章 回归测试](http://www.postgres.cn/docs/12/regress.html) | [en](https://www.postgresql.org/docs/12/regress.html) | 4 | 4673 | regress.sgml | 完成 | ChenHuajun |  | ChenHuajun | #319
+291 | [32.1. 运行测试](http://www.postgres.cn/docs/12/regress-run.html) | [en](https://www.postgresql.org/docs/12/regress-run.html) | 150 | 17310 | regress.sgml | 完成 | ChenHuajun |  | ChenHuajun | #319
+292 | [32.2. 测试评估](http://www.postgres.cn/docs/12/regress-evaluation.html) | [en](https://www.postgresql.org/docs/12/regress-evaluation.html) | 52 | 12977 | regress.sgml | 完成 | ChenHuajun |  | ChenHuajun | #319
+293 | [32.3. 变体比较文件](http://www.postgres.cn/docs/12/regress-variant.html) | [en](https://www.postgresql.org/docs/12/regress-variant.html) | 27 | 6502 | regress.sgml | 完成 | ChenHuajun |  | ChenHuajun | #319
+294 | [32.4. TAP 测试](http://www.postgres.cn/docs/12/regress-tap.html) | [en](https://www.postgresql.org/docs/12/regress-tap.html) | 25 | 4343 | regress.sgml | 完成 | ChenHuajun |  | ChenHuajun | #319
+295 | [32.5. 测试覆盖检查](http://www.postgres.cn/docs/12/regress-coverage.html) | [en](https://www.postgresql.org/docs/12/regress-coverage.html) | 25 | 3562 | regress.sgml | 完成 | ChenHuajun |  | ChenHuajun | #319
 296 | [部分 IV. 客户端接口](http://www.postgres.cn/docs/12/client-interfaces.html) | [en](https://www.postgresql.org/docs/12/client-interfaces.html) | 4 | 16113 | postgres.sgml | 待认领 |  |  |  | 
 297 | [第 33 章 libpq - C 库](http://www.postgres.cn/docs/12/libpq.html) | [en](https://www.postgresql.org/docs/12/libpq.html) | 10 | 8596 | libpq.sgml | 待认领 |  |  |  | 
 298 | [33.1. 数据库连接控制函数](http://www.postgres.cn/docs/12/libpq-connect.html) | [en](https://www.postgresql.org/docs/12/libpq-connect.html) | 450 | 60377 | libpq.sgml | 待认领 |  |  |  | 
