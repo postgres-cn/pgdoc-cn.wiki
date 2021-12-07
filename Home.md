@@ -7,6 +7,7 @@
 * [PostgreSQL 11中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg11)
 * [PostgreSQL 12中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg12)
 * [PostgreSQL 13中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg13)
+* [PostgreSQL 14中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg14)
 
 ## 校对项目
 * [PostgreSQL 9.3.1 中文手册的翻译校对](https://github.com/postgres-cn/pgdoc-cn/wiki/check9.3)
