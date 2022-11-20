@@ -1,4 +1,8 @@
 # PostgreSQL 手册的翻译
+
+## 如何参与文档翻译
+* [如何参与文档翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E%E6%96%87%E6%A1%A3%E7%BF%BB%E8%AF%91)
+
 ## 翻译项目
 * [PostgreSQL 9.4中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg9.4)
 * [PostgreSQL 9.5中文手册的翻译](https://github.com/postgres-cn/pgdoc-cn/wiki/pg9.5)
